@@ -37,7 +37,11 @@ export function shotSpread(game,a) {
   const leverage=gun.pellets>1 ? .78 : 1
   return (gun.spread + ammo.bloom + moving*game.config.movePenalty*leverage) * (a.focus?.52:1) * game.config.spreadScale
 }
-export function fire(game,a,wants,aim=a.angle) {
+function comparePosition(a,b) {
+  return a.x-b.x||a.y-b.y||a.angle-b.angle||a.id-b.id
+}
+
+function traceShot(game,a,wants,aim=a.angle) {
   const [gun,ammo,weapon]=gunOf(game,a)
   if (!wants) {
     ammo.held=false
@@ -70,7 +74,8 @@ export function fire(game,a,wants,aim=a.angle) {
     for (const enemy of game.actors) {
       if (!enemy.alive || enemy.id === a.id) continue
       const hit=circleRay(a,d,enemy,.31)
-      if (hit < far-1e-7) {
+      if (hit < far-1e-7 ||
+          target && Math.abs(hit-far)<=1e-7 && comparePosition(enemy,target)<0) {
         far=hit
         target=enemy
       }
@@ -86,12 +91,35 @@ export function fire(game,a,wants,aim=a.angle) {
     hits.set(target,(hits.get(target)??0)+damage)
   }
   game.emit('shot',{actor:a.id,side:a.side,x:a.x,y:a.y,muzzle,aim,weapon,rays})
-  for (const [target,damage] of hits) {
-    target.hp=Math.max(0,target.hp-damage)
-    target.hitAt=time
-    game.emit('hit',{actor:a.id,target:target.id,side:a.side,x:target.x,y:target.y,damage})
-    if (target.hp<=0) game.kill(target,a,weapon)
+  return {source:a,weapon,hits}
+}
+
+export function resolveFire(game,intents) {
+  // Geometry fixes the RNG assignment for eligible shots independently of actor-array order.
+  intents.sort((a,b)=>comparePosition(a.actor,b.actor))
+  const damageByTarget=new Map()
+  for(const {actor,wants,aim} of intents){
+    const shot=traceShot(game,actor,wants,aim)
+    if(!shot)continue
+    for(const [target,damage] of shot.hits){
+      const contributions=damageByTarget.get(target)??[]
+      contributions.push({source:shot.source,weapon:shot.weapon,damage})
+      damageByTarget.set(target,contributions)
+    }
   }
+  const deaths=[]
+  for(const [target,contributions] of damageByTarget){
+    target.hp=Math.max(0,target.hp-contributions.reduce((total,hit)=>total+hit.damage,0))
+    target.hitAt=game.time
+    for(const {source,damage} of contributions){
+      game.emit('hit',{actor:source.id,target:target.id,side:source.side,x:target.x,y:target.y,damage})
+    }
+    if(target.hp>0)continue
+    contributions.sort((a,b)=>b.damage-a.damage||
+      dist(a.source,target)-dist(b.source,target)||comparePosition(a.source,b.source))
+    deaths.push({target,credit:contributions[0]})
+  }
+  for(const {target,credit} of deaths)game.kill(target,credit.source,credit.weapon)
 }
 export function separate(a,actors,move) {
   let x=move.x
