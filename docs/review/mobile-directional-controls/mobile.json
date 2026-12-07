@@ -1,0 +1,153 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "checks": [
+    {
+      "name": "Neutral contact, proportional speed, backward fire, immediate stop, and heading-independent camera",
+      "partialSpeed": 1.9475326148610073,
+      "retreatShotAim": 0,
+      "steadyCamera": {
+        "x": 0,
+        "y": 3.0651658767772503,
+        "w": 43,
+        "h": 19.8696682464455
+      }
+    },
+    {
+      "name": "Sidestep shooting, pointer cancel, reload, focus and weapon switching"
+    },
+    {
+      "name": "Visible actors change at the wall and cone; turning leaves the camera centered"
+    },
+    {
+      "name": "Landscape fills 640 × 360",
+      "buttons": [
+        {
+          "id": "touch-stick",
+          "x": 14,
+          "y": 261,
+          "w": 82,
+          "h": 82
+        },
+        {
+          "id": "touch-fire",
+          "x": 534,
+          "y": 249,
+          "w": 92,
+          "h": 92
+        },
+        {
+          "id": "touch-reload",
+          "x": 482,
+          "y": 298,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-focus",
+          "x": 580,
+          "y": 197,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-slot",
+          "x": 482,
+          "y": 248,
+          "w": 44,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "name": "Landscape fills 844 × 390",
+      "buttons": [
+        {
+          "id": "touch-stick",
+          "x": 14,
+          "y": 291,
+          "w": 82,
+          "h": 82
+        },
+        {
+          "id": "touch-fire",
+          "x": 738,
+          "y": 279,
+          "w": 92,
+          "h": 92
+        },
+        {
+          "id": "touch-reload",
+          "x": 686,
+          "y": 328,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-focus",
+          "x": 784,
+          "y": 227,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-slot",
+          "x": 686,
+          "y": 278,
+          "w": 44,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "name": "Landscape fills 800 × 360",
+      "buttons": [
+        {
+          "id": "touch-stick",
+          "x": 14,
+          "y": 261,
+          "w": 82,
+          "h": 82
+        },
+        {
+          "id": "touch-fire",
+          "x": 694,
+          "y": 249,
+          "w": 92,
+          "h": 92
+        },
+        {
+          "id": "touch-reload",
+          "x": 642,
+          "y": 298,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-focus",
+          "x": 740,
+          "y": 197,
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "touch-slot",
+          "x": 642,
+          "y": 248,
+          "w": 44,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "name": "Native fullscreen, missing-API viewport fallback, and portrait pause/resume"
+    },
+    {
+      "name": "Touch pickup, interrupted and completed plant/defuse, and interaction overrides firing"
+    }
+  ],
+  "faults": []
+}

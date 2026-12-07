@@ -1,0 +1,48 @@
+
+> project-t120@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ 48 mirrored legal same-step lethal duels fire both shots and score once (21.500859ms)
+✔ aggregated fire awards one kill to the largest contributor regardless of intent order (0.912554ms)
+✔ one shotgun shot can damage separate targets with individual pellet sums (0.88448ms)
+✔ death cancels plant, drops carrier once, and the round resolves only once (0.946972ms)
+✔ death cancels last-step defuse and the existing fuse deadline wins (0.538008ms)
+✔ after plant a dead T team does not by itself end the round; double death awards it to T (0.538578ms)
+✔ directional fire preserves all bearings and has a separate engage and release threshold (4.172703ms)
+✔ right stick can urgently reverse facing and only fires once the pawn and ray agree (0.304631ms)
+✔ release eases into walking, stays put at rest, and takes the shortest arc (1.285576ms)
+✔ real simulation fires east while moving west, and faces back only after release (6.611299ms)
+✔ full mobile view is proportionate, stable on turn and still uses cone and wall visibility (0.946859ms)
+✔ cone includes 60° boundary and respects angular wrap and camera bounds (15.153741ms)
+✔ corners, multiple occluders, and continuous movement switch visibility correctly (2.752192ms)
+✔ wall sweeps prevent tunneling and diagonal input preserves speed (9.670579ms)
+✔ hitscan blind shot still hits, wall stops shot, and teammates block without taking damage (2.711483ms)
+✔ actual rifle damage, rate, and kill timing match each preset (7.354025ms)
+✔ reload can be canceled by switching and only transfers available rounds (3.013954ms)
+✔ dropped bomb pickup, plant cancellation, death and no through-wall interaction (2.264215ms)
+✔ plant cutoff and independent fuse enforce round priority (4.131053ms)
+✔ defuse completion at fuse boundary wins and operator handoff resets progress (3.053893ms)
+✔ team intel uses independent expiring snapshots, and round sharing resets (1.496356ms)
+✔ moving an unseen opponent behind a roof does not change AI decision (2.732103ms)
+✔ AI observes before reaction delay and loses fire when sight disappears (35.928416ms)
+✔ spawn, defenses, routes and multiple gates are collision-safe and connected (78.990472ms)
+✔ after four rounds sides exchange, scores persist, and five wins closes match (643.885013ms)
+✔ valid player commands influence roles while opposing team receives no command (0.808805ms)
+✔ direct mapping is continuous through 360° with distinct neutral and fire zones (4.683923ms)
+✔ hysteresis keeps firing across the entry threshold and stops below the exit threshold (0.377911ms)
+✔ walking/aim authority and both release variants leave two hands independent (0.875625ms)
+✔ native viewport expands width without distortion and K0 preserves 16:9 offset and clamp (0.598884ms)
+✔ K1 never moves with heading and K2 delays a bounded soft shift after turning (2.211773ms)
+✔ one deterministic arena and seed for all fixtures, with real occlusion and simulation collision (23.027603ms)
+✔ radial analog returns zero in dead zone, then proportional and capped amplitude (2.123696ms)
+✔ same drag mapping handles micro corrections, large turns and configurable vertical input (0.393511ms)
+✔ analog share scales core movement and leaves keyboard speed and heading intact (7.147346ms)
+✔ human and AI competing for the same device use one core operator (90.109597ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 969.504269
