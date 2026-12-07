@@ -38,10 +38,16 @@ try{
   assert.match(await page.locator('h1').textContent(),/移动端战斗联合审查/)
   const assets=await page.locator('main [href], main [src], [poster]').evaluateAll(nodes=>
     [...new Set(nodes.flatMap(n=>['href','src','poster'].map(a=>n.getAttribute(a))).filter(a=>a&&!a.includes(':')))])
-  for(const asset of assets){
-    const response=await context.request.head(new URL(asset,review).href)
-    assert.ok(response.ok(),asset+' '+response.status())
-  }
+  const statuses=await page.evaluate(async links=>{
+    const results=[]
+    for(let start=0;start<links.length;start+=6){
+      const batch=links.slice(start,start+6)
+      const group=await Promise.all(batch.map(async link=>[link,(await fetch(link,{method:'HEAD'})).status]))
+      results.push(...group)
+    }
+    return results
+  },assets)
+  for(const [asset,status] of statuses)assert.ok(status>=200&&status<300,asset+' '+status)
   const playable=await page.locator('video').first().evaluate(movie=>new Promise(resolve=>{
     if(movie.readyState>=1){resolve({duration:movie.duration,width:movie.videoWidth});return}
     movie.onloadedmetadata=()=>resolve({duration:movie.duration,width:movie.videoWidth})

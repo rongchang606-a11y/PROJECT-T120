@@ -1,0 +1,15 @@
+Runtime Git commit: a2eeca5e12c946f748721fc4eaf5f62c7193f5c6
+Site source commit: 225ecf6a7b85c9e3630ec83f334aee442742c136
+Published deployment: appgdep_6b16d59d5f5c8191bb6ca5e0351e5cb9
+Audience: public
+anonymous HTTP 200 byte-identical index.html
+anonymous HTTP 200 byte-identical T120.html
+anonymous HTTP 200 byte-identical assets/index-CK_Gi4s2.js
+anonymous HTTP 200 byte-identical assets/index-D8z8ArMv.css
+anonymous HTTP 200 byte-identical review/index.html
+anonymous HTTP 200 byte-identical review/media/g01-comparison.mp4
+anonymous HTTP 200 byte-identical review/data/g01.json
+Protected refs after research branch publication
+a54b5771d8f79a0770b3777d7df04c28e33adc02	refs/heads/main
+391db3351ce396e67154086c9f7bcc3761a0631c	refs/tags/v0.1-baseline
+b96a5646bb394e056c0d875f3818812613cae02f	refs/tags/v0.1-baseline^{}

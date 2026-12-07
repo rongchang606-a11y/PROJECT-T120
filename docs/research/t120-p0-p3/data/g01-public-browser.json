@@ -1,0 +1,43 @@
+{
+  "origin": "https://project-t120-combat-candidate.rongchang606.chatgpt.site/",
+  "chromium": "156.0.8078.79",
+  "reports": [
+    {
+      "path": "/",
+      "map": "物流枢纽 · 穿仓",
+      "http": 200,
+      "touchControls": true,
+      "debug": false
+    },
+    {
+      "path": "/?p0=A",
+      "map": "物流枢纽 · 近景",
+      "http": 200,
+      "touchControls": true,
+      "debug": false
+    },
+    {
+      "path": "/?p0=B",
+      "map": "联运站 · 双庭",
+      "http": 200,
+      "touchControls": true,
+      "debug": false
+    },
+    {
+      "path": "/?p0=C",
+      "map": "物流枢纽 · 穿仓",
+      "http": 200,
+      "touchControls": true,
+      "debug": false
+    }
+  ],
+  "review": {
+    "path": "/review/",
+    "http": 200,
+    "linksChecked": 39,
+    "comparison": {
+      "duration": 3.08,
+      "width": 1716
+    }
+  }
+}
