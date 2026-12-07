@@ -5,6 +5,7 @@ import { cool, equip, reload, resolveFire, separate, stock } from './combat.js'
 import { canInteract, dropBomb, newBomb, planted, roundResult, updateBomb } from './objective.js'
 import { observe } from './intel.js'
 import { botAction, newTactics, teamTick } from './ai.js'
+import { TACTIC_PROFILES } from './tactical-play.js'
 
 export const STEP = 1/60
 export const CALLS = { A:'前往 A 点',B:'前往 B 点',group:'集合',hold:'坚守',follow:'跟随我',retreat:'撤退' }
@@ -12,7 +13,7 @@ const names = [['01','翼盾','回声','北辰','雷达'],['01','黑砂','烬火
 const weapons = ['rifle','smg','rifle','shotgun','sniper']
 
 export class Game {
-  constructor({preset='B',settings,side='CT',weapon='rifle',seed=120,bots=false,map=depot}={}) {
+  constructor({preset='B',settings,side='CT',weapon='rifle',seed=120,bots=false,map=depot,researchTactics=false}={}) {
     this.config=settings ?? config(preset)
     this.map=map
     this.seed=seed
@@ -20,6 +21,8 @@ export class Game {
     this.side=side
     this.weapon=weapon
     this.bots=bots
+    this.researchTactics=researchTactics===true?'full':researchTactics
+    this.teamProfile=Object.hasOwn(TACTIC_PROFILES,this.researchTactics)?TACTIC_PROFILES[this.researchTactics]:null
     this.time=0
     this.round=1
     this.scores=[0,0]

@@ -73,6 +73,10 @@ function indoor(){
     spawn:Object.fromEntries(Object.entries(depot.spawn).map(([side,spawns])=>[side,spawns.map(p)])),
     sites:Object.fromEntries(Object.entries(depot.sites).map(([id,q])=>[id,{...rect(q),pin:p(q.pin),gates:q.gates.map(p)}])),
     defense:depot.defense.map(d=>({...d,at:p(d.at),look:p(d.look)})),
+    postPlant:{
+      A:points([[12.5,24.5],[21.4,22.8],[12,14.4],[21.5,26.8],[15.8,18.7]]).map(p),
+      B:points([[51,18.8],[54.5,24.2],[58.5,25.8],[50.1,28],[55,21.1]]).map(p)
+    },
     routes:{
       A:[depot.routes.A[0],points([[32.1,47],[32.6,31.2],[33.1,24.6],[24,22.2],[22,22.2]])].map(line=>line.map(p)),
       B:[depot.routes.B[0],points([[43,48],[47,42],[48.7,32.9],[49,26.8]])].map(line=>line.map(p))

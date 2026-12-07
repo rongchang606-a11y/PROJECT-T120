@@ -8,11 +8,15 @@ import { config, PLAYER_RADIUS } from '../../../../src/config.js'
 
 const mode=process.argv[2]??'p0'
 const out=process.argv[3]??'docs/research/t120-p0-p3/data/'+mode+'.json'
-const seedSet=[17,42,73,120,122,131,177,227]
+const seedSet=mode==='heldout'?[233,251,269,307,349,389,427,461]:[17,42,73,120,122,131,177,227]
 const selected=process.env.T120_SELECTED_SPACE??'A'
+const finalProfile=process.env.T120_TACTIC_PROFILE??'support'
 const cohorts=mode==='p0'?Object.entries(SPACES).map(([name,map])=>({name,map,tactics:false})):
+  mode==='ablation'?['spacing','cover','support'].map(tactics=>({name:tactics,map:SPACES[selected],tactics})):
+  mode==='heldout'?[false,'spacing','alternating'].map(tactics=>({name:tactics||'C',map:SPACES[selected],tactics})):
+  mode==='route'?['alternating'].map(tactics=>({name:tactics,map:SPACES[selected],tactics})):
   [{name:'公开基准',map:SPACES.base,tactics:false},{name:'同地图基线',map:SPACES[selected],tactics:false},
-   {name:'P3 候选',map:SPACES[selected],tactics:true}]
+   {name:'P3 候选',map:SPACES[selected],tactics:finalProfile}]
 const aspect=858/396
 const cfg=config('B')
 const fmt=n=>Number(n.toFixed(3))

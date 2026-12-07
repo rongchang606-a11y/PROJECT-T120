@@ -13,6 +13,7 @@ import { KeyboardMouse } from './input.js'
 import { TOUCH_DEFAULTS } from './touch.js'
 import { CombatTouch, MOBILE_FIRE_DEFAULTS } from './combat-touch.js'
 import { bindMobileViewport } from './mobile-viewport.js'
+import { SniperView, objectiveLabel, TACTIC_PROFILES } from './tactical-play.js'
 
 const $ = id=>document.getElementById(id)
 const menu=$('menu')
@@ -23,6 +24,11 @@ const renderer=new Renderer(field,$('radar'),$('brief-map'))
 const query=new URLSearchParams(location.search)
 const p0=query.has('p0')
 const enhanced=!p0&&query.get('feedback')!=='base'
+const tacticOption=query.get('tactics')
+const tactical=!p0&&tacticOption!=='base'
+const defaultTactics='alternating'
+const tacticProfile=Object.hasOwn(TACTIC_PROFILES,tacticOption)?tacticOption:defaultTactics
+const scope=new SniperView()
 const sound=new Sound({enhanced})
 const input=new KeyboardMouse(field,()=>Boolean(document.querySelector('dialog[open]'))||!$('commands').hidden||!$('scoreboard').hidden)
 const touchMode=matchMedia('(pointer:coarse)').matches
@@ -108,7 +114,8 @@ changeMap()
 function start(map=SPACES[activeSpace],{bots=false,preserveDebug=false}={}){
   for(const d of document.querySelectorAll('dialog[open]'))d.close()
   if(!preserveDebug)Object.assign(debug,{omni:false,paths:false,states:false})
-  game=new Game({map,settings:structuredClone(settings),side:map.id==='range'?'CT':selection.side,weapon:selection.weapon,seed:selection.seed,bots})
+  game=new Game({map,settings:structuredClone(settings),side:map.id==='range'?'CT':selection.side,weapon:selection.weapon,seed:selection.seed,bots,researchTactics:tactical&&map.space==='C'?tacticProfile:false})
+  scope.reset()
   focusIndex=0
   renderer.view=null
   renderer.intel=[]
@@ -189,7 +196,7 @@ function refreshHud(a) {
   set('score-t',game.scores[game.teamFor('T')])
   set('round-num','回合 '+round)
   set('clock',formatClock(pre?game.phaseEnd-now:lit?b.deadline-now:game.roundDeadline-now))
-  set('clock-label',pre?'准备阶段':lit?b.site+' 点 · 已安装':result?'回合结算':'回合剩余')
+  set('clock-label',(tactical&&objectiveLabel(game,a))||(pre?'准备阶段':lit?b.site+' 点 · 已安装':result?'回合结算':'回合剩余'))
   $('clock').parentElement.classList.toggle('urgent',lit)
   for(const side of ['CT','T']){
     hudHtml('alive-'+side.toLowerCase(),game.actors.filter(p=>p.side===side).map(p=>'<i class="'+(p.alive?'':'lost')+'"></i>').join(''))
@@ -201,7 +208,8 @@ function refreshHud(a) {
   set('health-value',Math.ceil(a.hp))
   $('health-bar').style.width=a.hp+'%'
   $('health-bar').style.background=a.side==='CT'?'var(--ct)':'var(--t)'
-  const [gun,ammo]=gunOf(game,a)
+  const [gun,ammo,activeGun]=gunOf(game,a)
+  if(touch)set('touch-focus',tactical&&p.alive&&activeGun==='sniper'?(scope.amount>1?'观察中':'狙击观察'):'精瞄')
   set('gun-name',gun.model+' / '+gun.name)
   set('ammo-now',ammo.mag)
   set('ammo-stock','/ '+ammo.reserve)
@@ -230,7 +238,7 @@ function refreshHud(a) {
     else if(b.operator===p.id) {
       const limit=b.state==='planting'?game.config.limits.plant:game.config.limits.defuse
       desc=(b.state==='planting'?'正在安装':'正在拆除')+' <progress value="'+b.progress+'" max="'+limit+'"></progress>'
-    } else if(action) desc=(touch?'':'<kbd>E</kbd> ')+{plant:'按住安装',defuse:'按住拆除',pickup:'拾取装置'}[action]
+    } else if(action) desc=tactical&&action==='defuse'&&b.deadline-now<game.config.limits.defuse?'剩余时间不足以拆除':(touch?'':'<kbd>E</kbd> ')+{plant:'按住安装',defuse:'按住拆除',pickup:'拾取装置'}[action]
     else if(ammo.reloadAt) desc='正在换弹 <progress value="'+(gun.reload-ammo.reloadAt+now)+'" max="'+gun.reload+'"></progress>'
     else if(!ammo.mag&&ammo.reserve)desc=touch?'换弹':'<kbd>R</kbd> 换弹'
   }
@@ -415,6 +423,12 @@ function repaint(t){
         const p=game.player
         const active=p.alive&&game.phase==='live'&&!game.bots
         const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p),STEP):input.read(active)
+        if(touch&&tactical){
+          const stable=active&&action.focus&&p.loadout[action.slot??p.slot]==='sniper'&&(action.moveScale??0)<.04&&!action.interact
+          scope.step(stable,action.angle??p.angle,STEP)
+          viewOptions.offsetX=scope.x
+          viewOptions.offsetY=scope.y
+        }
         game.step(action,STEP,viewOptions)
         if(touch&&active&&(!game.player.alive||game.phase!=='live'))touch.clear()
         accumulator-=STEP
@@ -429,6 +443,11 @@ function repaint(t){
       renderer.resolutionScale=touch.options.renderScale
     }
     const pointer=touch?touch.pointer(game.player,playable&&!paused):{...input.pointer,active:input.pointer.active&&playable}
+    if(viewOptions){
+      if(a!==game.player||!game.player.alive||game.phase!=='live')scope.reset()
+      viewOptions.offsetX=scope.x
+      viewOptions.offsetY=scope.y
+    }
     const presentation=touch?{view:camera(a,game.map,mobileZoom,viewOptions),shade:'#10191f88',enhanced}:{enhanced}
     renderer.draw(game,a,debug,pointer,presentation)
     if(!paused)sound.process(game,a,enhanced?e=>
@@ -450,6 +469,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({map:game.map.space??game.map.id,enhanced,phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
+    state:()=>game&&({map:game.map.space??game.map.id,enhanced,tactics:game.researchTactics,scope:scope.amount,phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
   }
 }

@@ -1,10 +1,15 @@
 import { angle, camera, clamp, clearLine, dist, visible, wrap } from './geometry.js'
 
+export function currentContact(game,observer,id,view=camera(observer,game.map,game.config.zoom)){
+  const target=game.actors[id]
+  if(!target?.alive||target.side===observer.side||!visible(observer,target,game.map,game.config.fov,view))return null
+  return {id:target.id,x:target.x,y:target.y,at:game.time,by:observer.id}
+}
 export function observe(game, actor, view = camera(actor,game.map,game.config.zoom)) {
   const seen = []
   for (const enemy of game.actors) {
-    if (!enemy.alive || enemy.side === actor.side || !visible(actor,enemy,game.map,game.config.fov,view)) continue
-    const snapshot = {id:enemy.id,x:enemy.x,y:enemy.y,at:game.time,by:actor.id}
+    const snapshot=currentContact(game,actor,enemy.id,view)
+    if(!snapshot)continue
     game.intel[actor.side].set(enemy.id,snapshot)
     seen.push(snapshot)
   }

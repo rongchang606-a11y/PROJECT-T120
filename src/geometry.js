@@ -94,8 +94,8 @@ export function camera(observer, map, zoom = 1, options) {
   const head = lead ? direction(observer.angle) : {x:0,y:0}
   const minX = Math.min(w/2, map.w/2)
   const minY = Math.min(h/2, map.h/2)
-  const x = clamp(observer.x + head.x * lead,minX,map.w-minX)
-  const y = clamp(observer.y + head.y * lead,minY,map.h-minY)
+  const x = clamp(observer.x + head.x * lead+(options?.offsetX??0),minX,map.w-minX)
+  const y = clamp(observer.y + head.y * lead+(options?.offsetY??0),minY,map.h-minY)
   return { x:x-w/2, y:y-h/2, w, h }
 }
 export function onScreen(q, view) {

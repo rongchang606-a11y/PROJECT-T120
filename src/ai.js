@@ -1,8 +1,9 @@
 import { angle, camera, clamp, clearLine, direction, dist, free, offset, unit, visible, wrap } from './geometry.js'
 import { gunOf } from './combat.js'
-import { observe, soundBearing, tracks } from './intel.js'
+import { currentContact, observe, soundBearing, tracks } from './intel.js'
 import { canInteract, planted } from './objective.js'
-import { path } from './nav.js'
+import { path,pathLength } from './nav.js'
+import { trailSpacing } from './tactical-play.js'
 
 export function newTactics(game) {
   const a = game.rng()<.5?'A':'B'
@@ -12,7 +13,10 @@ const rings = [[-3.4,-2.1],[3.4,-2.3],[-2.4,2.8],[3,2.6],[0,-4.2]]
 const shifts = [[0,1],[1,0],[0,-1],[-1,0],[1,1],[-1,1],[1,-1],[-1,-1]]
 const nonHuman = (game,a) => game.bots||a.id!==0
 function roleCandidate(game,side,where) {
-  return game.actors.filter(a=>a.alive&&a.side===side&&nonHuman(game,a)).sort((a,b)=>dist(a,where)-dist(b,where))[0]?.id
+  const options=game.actors.filter(a=>a.alive&&a.side===side&&nonHuman(game,a))
+  if(!game.teamProfile?.path)return options.sort((a,b)=>dist(a,where)-dist(b,where))[0]?.id
+  const routes=options.map(a=>({id:a.id,walk:pathLength(game.map,a,where)}))
+  return routes.sort((a,b)=>a.walk-b.walk||a.id-b.id)[0]?.id
 }
 function siteFor(game,p) {
   return dist(p,game.map.sites.A.pin)<dist(p,game.map.sites.B.pin)?'A':'B'
@@ -115,7 +119,8 @@ function goto(game,a,goal,dt,mode,look=null) {
   if (b.breakUntil>game.time) movement=unit(movement.x-movement.y*b.breakSign,movement.y+movement.x*b.breakSign)
   const facing=look ? angle(a,look) : angle(a,next)
   b.guardAngle=facing
-  return {...movement,angle:aimTo(a,facing,dt,5.0)}
+  const moveScale=game.teamProfile?.spacing?trailSpacing(game,a,movement):undefined
+  return {...movement,moveScale,angle:aimTo(a,facing,dt,5.0)}
 }
 function destination(game,a) {
   const {bomb,tactics,map}=game
@@ -125,7 +130,8 @@ function destination(game,a) {
   if (planted(bomb)) {
     const pin=map.sites[bomb.site].pin
     if (a.side==='T') {
-      const post=formation(game,bomb.position,a.index)
+      const reserved=game.teamProfile?.cover?map.postPlant?.[bomb.site]?.[a.index]:undefined
+      const post=reserved??formation(game,bomb.position,a.index)
       const entrance=map.sites[bomb.site].gates[a.index%map.sites[bomb.site].gates.length]
       if(call && dist(call,bomb.position)<8) {
         if(call.key==='hold'&&dist(a,bomb.position)<8){
@@ -141,7 +147,7 @@ function destination(game,a) {
           if(free(fallback,.43,map))return {goal:formation(game,fallback,a.index,.61),look:entrance,mode:'撤至装置内侧'}
         }
       }
-      return {goal:post,look:entrance,mode:'装置掩护'}
+      return {goal:post,look:entrance,mode:reserved?'分区守点':'装置掩护'}
     }
     if (dist(a,bomb.position)<10 && visible(a,bomb.position,map,game.config.fov,camera(a,map,game.config.zoom))) {
       tactics.heardBomb={...bomb.position}
@@ -195,7 +201,8 @@ function destination(game,a) {
   }
   const plan=tactics.T
   const slot=a.index===2||a.index===4?1:0
-  const route=map.routes[plan.site][slot]
+  const lane=game.teamProfile?.alternate&&game.round%2===0?1-slot:slot
+  const route=map.routes[plan.site][lane]
   if (b.epoch!==plan.epoch) {
     b.epoch=plan.epoch
     b.waypoint=plan.epoch?route.length-1:0
@@ -252,8 +259,7 @@ export function botAction(game,a,dt) {
     const want=angle(a,b.target)
     const bearing=aimTo(a,want,dt,5.4*difficulty)
     const distance=dist(a,b.target)
-    const actual=game.actors[b.target.id]
-    const confirmed=actual?.alive&&visible(a,actual,game.map,game.config.fov,camera(a,game.map,game.config.zoom))
+    const confirmed=currentContact(game,a,b.target.id)
     if (ammo.reloadAt || !ammo.mag) {
       if (!ammo.reloadAt && !ammo.reserve && a.slot===0) return {slot:1,angle:bearing}
       b.cover=now<(b.coverUntil??0)?b.cover:cover(game,a,b.target)
