@@ -171,3 +171,15 @@ html:has(body.touch-mode.playing),.touch-mode.playing {overflow:hidden;overscrol
   .touch-mode #menu .hero-copy {margin-block:9px}
   .touch-mode #menu .brief-stat {min-height:58px}
 }
+
+@media (max-height:330px) and (orientation:landscape) {
+  .touch-mode:not(.research-p0) #play .killfeed {
+    right:calc(var(--safe-right) + 68px);
+    max-width:min(31vw,156px);
+  }
+  .touch-mode:not(.research-p0) #play .killfeed div {
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+}
