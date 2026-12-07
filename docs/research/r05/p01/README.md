@@ -20,4 +20,4 @@
 
 触控适配层 `src/touch.js` 仅发出移动向量和幅度、转向、开火、精瞄、换弹、切换和交互请求。拾取、安装与拆除继续使用统一的有效性、站定和竞争规则。原界面及布局改动集中于 `index.html`、`src/app.js`、`src/touch.css`。核心仅接收可选幅度，渲染仅增加同角度标记和可选光栅倍率。试验包括 [纯输入与核心回归](mobile-unit.log)，源码为 [touch.test.mjs](../../../../tests/touch.test.mjs)。
 
-联合候选的浏览器证据、开发命令、真机检查与限制见 [验证入口](VALIDATION.md)。
+联合候选的浏览器证据、开发命令、真机检查与限制见 [联合候选验证入口](https://github.com/rongchang606-a11y/PROJECT-T120/blob/integration/r05-p01-mobile-candidate/docs/research/r05/p01/VALIDATION.md)。
