@@ -10,7 +10,8 @@ PROJECT T120 是移动 Web 优先的 2D 横屏俯视角轻战术竞技射击项�
 | 冻结标签 | `v0.1-baseline` |
 | 标签指向的基准提交 | `b96a5646bb394e056c0d875f3818812613cae02f` |
 | R00 范围 | 知识体系、研发规范和交接验证，独立审查通过。交付分支 `research/r00-project-foundation` |
-| 当前联合候选 | P01A、P01B、R05-P01 已交付，待独立审查与用户真机体验。 [移动端档案](../research/r05/p01/README.md) [后续路线](11_NEXT_STEPS.md) |
+| 当前移动对照 | 用户暂定认可的双摇杆版，提交 `01d58164185504fbcd1fe610120c86057d3f8122`。 [公开对照](https://project-t120-mobile-dual-stick.rongchang606.chatgpt.site/) |
+| 当前联合候选 | P0–P3 / G01 独立研发分支，待独立审查与实体手机验收。 [交接](../research/t120-p0-p3/README.md) [公开 HTML 审查](https://project-t120-combat-candidate.rongchang606.chatgpt.site/review/) |
 
 关键约束为单人加九名 AI 的 5v5、120° 角色朝向视野、建筑遮挡、移动 Web 优先。当前产品范围排除主动技能、经济、真实联网、局外成长及商业化功能。原生 Canvas 2D、JavaScript ES Modules、Vite、Web Audio 为本阶段技术基线。 [产品基线](01_PRODUCT_BASELINE.md) [公开试玩](https://project-t120-logistics.rongchang606.chatgpt.site)
 

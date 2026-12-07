@@ -1,0 +1,325 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "elapsedMode": "8× autoplay",
+  "checks": [
+    {
+      "name": "Full T start match in mobile Chromium",
+      "side": "T",
+      "seed": 131,
+      "scores": [
+        3,
+        5
+      ],
+      "rounds": [
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 1,
+          "winner": "CT",
+          "team": 1,
+          "reason": "defused",
+          "duration": 35.033,
+          "contact": 9.683,
+          "plant": "A",
+          "survivors": [
+            7,
+            9
+          ],
+          "stalls": 0,
+          "tactics": "A"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 2,
+          "winner": "CT",
+          "team": 1,
+          "reason": "defused",
+          "duration": 35.183,
+          "contact": 8.517,
+          "plant": "A",
+          "survivors": [
+            7,
+            8
+          ],
+          "stalls": 0,
+          "tactics": "A"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 3,
+          "winner": "CT",
+          "team": 1,
+          "reason": "defused",
+          "duration": 35.7,
+          "contact": 8.517,
+          "plant": "B",
+          "survivors": [
+            5
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 4,
+          "winner": "T",
+          "team": 0,
+          "reason": "elimination_planted",
+          "duration": 26.217,
+          "contact": 8.717,
+          "plant": "A",
+          "survivors": [
+            0,
+            2
+          ],
+          "stalls": 0,
+          "tactics": "A"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 5,
+          "winner": "CT",
+          "team": 0,
+          "reason": "defused",
+          "duration": 34.833,
+          "contact": 8.517,
+          "plant": "A",
+          "survivors": [
+            2,
+            3
+          ],
+          "stalls": 1,
+          "tactics": "A"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 6,
+          "winner": "T",
+          "team": 1,
+          "reason": "elimination_planted",
+          "duration": 25.833,
+          "contact": 8.417,
+          "plant": "B",
+          "survivors": [
+            7,
+            9
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 7,
+          "winner": "CT",
+          "team": 0,
+          "reason": "defused",
+          "duration": 41.2,
+          "contact": 8.517,
+          "plant": "A",
+          "survivors": [
+            2,
+            3
+          ],
+          "stalls": 0,
+          "tactics": "A"
+        },
+        {
+          "seed": 131,
+          "preset": "B",
+          "round": 8,
+          "winner": "T",
+          "team": 1,
+          "reason": "elimination_planted",
+          "duration": 28.9,
+          "contact": 8.417,
+          "plant": "B",
+          "survivors": [
+            7,
+            8
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        }
+      ]
+    },
+    {
+      "name": "Full CT start match in mobile Chromium",
+      "side": "CT",
+      "seed": 120,
+      "scores": [
+        4,
+        5
+      ],
+      "rounds": [
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 1,
+          "winner": "T",
+          "team": 1,
+          "reason": "elimination_planted",
+          "duration": 34.75,
+          "contact": 8.517,
+          "plant": "B",
+          "survivors": [
+            7
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 2,
+          "winner": "T",
+          "team": 1,
+          "reason": "elimination_planted",
+          "duration": 24.333,
+          "contact": 8.417,
+          "plant": "B",
+          "survivors": [
+            5,
+            7,
+            8,
+            9
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 3,
+          "winner": "CT",
+          "team": 0,
+          "reason": "defused",
+          "duration": 37.667,
+          "contact": 9.683,
+          "plant": "A",
+          "survivors": [
+            2,
+            3,
+            4
+          ],
+          "stalls": 0,
+          "tactics": "A"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 4,
+          "winner": "CT",
+          "team": 0,
+          "reason": "defused",
+          "duration": 33.85,
+          "contact": 8.417,
+          "plant": "B",
+          "survivors": [
+            0
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 5,
+          "winner": "CT",
+          "team": 1,
+          "reason": "defused",
+          "duration": 40.8,
+          "contact": 8.517,
+          "plant": "B",
+          "survivors": [
+            5
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 6,
+          "winner": "T",
+          "team": 0,
+          "reason": "elimination_planted",
+          "duration": 24.25,
+          "contact": 8.417,
+          "plant": "B",
+          "survivors": [
+            1,
+            2,
+            4
+          ],
+          "stalls": 0,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 7,
+          "winner": "T",
+          "team": 0,
+          "reason": "elimination_planted",
+          "duration": 36.65,
+          "contact": 8.517,
+          "plant": "B",
+          "survivors": [
+            0,
+            1,
+            2
+          ],
+          "stalls": 1,
+          "tactics": "B"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 8,
+          "winner": "CT",
+          "team": 1,
+          "reason": "defused",
+          "duration": 36.8,
+          "contact": 9.6,
+          "plant": "A",
+          "survivors": [
+            7,
+            8,
+            9
+          ],
+          "stalls": 2,
+          "tactics": "A"
+        },
+        {
+          "seed": 120,
+          "preset": "B",
+          "round": 9,
+          "winner": "CT",
+          "team": 1,
+          "reason": "elimination",
+          "duration": 19.5,
+          "contact": 9.683,
+          "plant": null,
+          "survivors": [
+            7,
+            8,
+            9
+          ],
+          "stalls": 2,
+          "tactics": "A"
+        }
+      ]
+    }
+  ],
+  "faults": []
+}

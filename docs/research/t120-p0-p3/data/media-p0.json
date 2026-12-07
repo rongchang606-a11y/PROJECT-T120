@@ -1,0 +1,686 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": {
+    "width": 858,
+    "height": 396
+  },
+  "capture": "1× Chromium mobile touch with a staged contact. MP4 trimmed to active play; no audio.",
+  "raw": [
+    {
+      "name": "p0-A",
+      "map": "A",
+      "pose": [
+        30,
+        13.1,
+        40
+      ],
+      "setupSec": 6.647,
+      "armed": 5.599999999999985,
+      "visibleAt": true,
+      "state": {
+        "time": 7.116666666666647,
+        "view": {
+          "x": 3.799332576774276,
+          "y": 8.665726671069129,
+          "w": 39.63414634146341,
+          "h": 18.29268292682927
+        },
+        "player": false,
+        "enhanced": false,
+        "tactics": false,
+        "events": [
+          {
+            "type": "shot",
+            "t": 5.116666666666654,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.249999999999987,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.633333333333319,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.633333333333319,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 5.649999999999985,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.649999999999985,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.7666666666666515,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.7666666666666515,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 5.783333333333318,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.783333333333318,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.899999999999984,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.899999999999984,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "kill",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "target": 0,
+            "weapon": "rifle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "p0-B",
+      "map": "B",
+      "pose": [
+        24,
+        12.5,
+        34.5
+      ],
+      "setupSec": 4.684,
+      "armed": 7.033333333333314,
+      "visibleAt": true,
+      "state": {
+        "time": 8.700000000000012,
+        "view": {
+          "x": 7.350419935378216,
+          "y": 3.1312767260441774,
+          "w": 39,
+          "h": 18
+        },
+        "player": true,
+        "enhanced": false,
+        "tactics": false,
+        "events": [
+          {
+            "type": "shot",
+            "t": 5.116666666666654,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.116666666666654,
+            "actor": 5,
+            "target": 1
+          },
+          {
+            "type": "shot",
+            "t": 5.249999999999987,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.649999999999985,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.783333333333318,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.783333333333318,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "shot",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "shot",
+            "t": 6.049999999999984,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.049999999999984,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 6.183333333333317,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.183333333333317,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "shot",
+            "t": 6.3166666666666496,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.3166666666666496,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "shot",
+            "t": 6.449999999999982,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.449999999999982,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "kill",
+            "t": 6.449999999999982,
+            "actor": 5,
+            "target": 4,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.583333333333315,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.716666666666648,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.849999999999981,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.983333333333314,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.09999999999998,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.116666666666647,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.233333333333313,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.24999999999998,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.366666666666646,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 7.366666666666646,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 7.383333333333312,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.499999999999979,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 7.499999999999979,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 7.516666666666645,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 7.516666666666645,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 7.6333333333333115,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.649999999999978,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.766666666666644,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 7.766666666666644,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 7.783333333333311,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 7.899999999999977,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 7.899999999999977,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "kill",
+            "t": 7.899999999999977,
+            "actor": 0,
+            "target": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 8.033333333333312,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 8.166666666666652,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 8.299999999999992,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 8.433333333333332,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 8.566666666666672,
+            "actor": 0,
+            "weapon": "rifle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "p0-C",
+      "map": "C",
+      "pose": [
+        30,
+        14,
+        41
+      ],
+      "setupSec": 5.258,
+      "armed": 6.1499999999999835,
+      "visibleAt": true,
+      "state": {
+        "time": 7.583333333333312,
+        "view": {
+          "x": 2.9099266035844806,
+          "y": 11.556454785195656,
+          "w": 40.289256198347104,
+          "h": 18.59504132231405
+        },
+        "player": false,
+        "enhanced": false,
+        "tactics": false,
+        "events": [
+          {
+            "type": "shot",
+            "t": 5.116666666666654,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.249999999999987,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.249999999999987,
+            "actor": 5,
+            "target": 1
+          },
+          {
+            "type": "shot",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.3833333333333195,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.516666666666652,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 5.649999999999985,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 5.649999999999985,
+            "actor": 5,
+            "target": 4
+          },
+          {
+            "type": "shot",
+            "t": 5.783333333333318,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 5.916666666666651,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.049999999999984,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.16666666666665,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.16666666666665,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 6.183333333333317,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.299999999999983,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.3166666666666496,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.433333333333316,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.433333333333316,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 6.449999999999982,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.566666666666649,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.583333333333315,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.583333333333315,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 6.6999999999999815,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.6999999999999815,
+            "actor": 0,
+            "target": 5
+          },
+          {
+            "type": "shot",
+            "t": 6.716666666666648,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.716666666666648,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "shot",
+            "t": 6.833333333333314,
+            "actor": 0,
+            "weapon": "rifle"
+          },
+          {
+            "type": "shot",
+            "t": 6.849999999999981,
+            "actor": 5,
+            "weapon": "rifle"
+          },
+          {
+            "type": "hit",
+            "t": 6.849999999999981,
+            "actor": 5,
+            "target": 0
+          },
+          {
+            "type": "kill",
+            "t": 6.849999999999981,
+            "actor": 5,
+            "target": 0,
+            "weapon": "rifle"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>PROJECT T120 · P0–P3 联合审查</title>
+<style>
+:root{font:16px/1.65 system-ui,sans-serif;color:#18353d;background:#edf0eb;--green:#226049;--paper:#f8faf5;--line:#c7d2ca}
+*{box-sizing:border-box}body{margin:0}a{color:var(--green);text-underline-offset:.24em}a:hover{color:#366d59}a:focus-visible{outline:3px solid #b9762d;outline-offset:4px}
+header{background:#173a42;color:#fbf8e9;padding:3.6rem max(6vw,1rem) 2.9rem}header p{max-width:43rem;color:#d4e7dc}header a{color:#152d35}
+h1,h2,h3,p{margin:.65em 0}h1{font-size:clamp(2.25rem,6vw,4rem);line-height:1.14;letter-spacing:-.045em;margin:.15em 0 .35em}h2{font-size:clamp(1.55rem,4vw,2.4rem);line-height:1.25;letter-spacing:-.025em}h3{font-size:1.09rem}.project{font:700 .93rem system-ui;letter-spacing:.14em;color:#acc7b9}
+.action{display:inline-block;background:#e2b975;border:1px solid #e2b975;color:#152d35;border-radius:.3rem;padding:.48rem .8rem;font-weight:700;text-decoration:none;margin:.25em .25em .25em 0}
+nav{display:flex;gap:.8rem 1.55rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:.9rem max(6vw,1rem);background:var(--paper);font-weight:650}
+main{max-width:1280px;padding:0 max(4vw,1rem) 4rem;margin:0 auto}section{padding:2.35rem 0;border-bottom:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}
+.card,figure{background:var(--paper);border:1px solid var(--line);margin:0;border-radius:.35rem;overflow:hidden}.card>div,figcaption{padding:.65rem .9rem}.interval{color:#426368}.meta{font: .82rem/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+img,video{width:100%;display:block;object-fit:contain;height:auto;background:#233a42}audio{width:100%}.raw{display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;margin:.9rem 0}.sheet{overflow:auto}table{border-collapse:collapse;width:100%;background:var(--paper);margin:.45rem 0}th,td{padding:.62rem .85rem;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}thead{background:#dce6dd}li{margin-block:.3rem}
+</style>
+<header>
+  <p class="project">PROJECT T120</p>
+  <h1>移动端战斗联合审查</h1>
+  <p>C 穿仓地图、四种横屏布局回归、固定事件射击反馈对照，以及 5v5 爆破联合候选。当前等待独立审查和实体手机验收。</p>
+  <a class="action" href="https://project-t120-combat-candidate.rongchang606.chatgpt.site/">打开综合候选</a>
+  <a class="action" href="https://project-t120-mobile-dual-stick.rongchang606.chatgpt.site/">打开对照基准</a>
+</header>
+<nav aria-label="研究阶段">
+  <a href="#comparison">基准对照</a><a href="#p0">P0 战斗空间</a><a href="#p1">P1 操作</a><a href="#p2">P2 战斗反馈</a><a href="#p3">P3 战术</a><a href="#g01">G01 回归</a>
+</nav>
+<main>
+<section id="comparison">
+  <h2>基准与联合候选</h2>
+  <p>左右为同类双指遭遇场景，在各自地图布置。Chromium 模拟手机横屏，视频不含音轨。P2 独立音轨见下。</p>
+  <figure><video controls playsinline preload="metadata" poster="media/g01-final.png" src="media/g01-comparison.mp4"></video><figcaption>左侧为公开双摇杆基准，右侧为 C 穿仓 G01 候选。两侧均使用真实游戏画面和 HUD。</figcaption></figure>
+  <div class="raw"><a href="media/g01-base.mp4">基准原片</a><a href="media/g01-final.mp4">候选原片</a><a href="data/media-g01.json">录像输入与记录</a><a href="data/baseline-verification.log">公开基准文件校验</a></div>
+</section>
+<section id="p0">
+  <h2>P0 · 战斗空间</h2>
+  <p>八个站位的平均屋顶占比从公开基准的 21.99% 降至 C 的 4.69%。同倍率复测为 20.74% 和 4.56%。保留双爆破点和可遮挡的室内外穿行。</p>
+  <div class="grid">
+    <article class="card"><video controls playsinline preload="none" poster="media/p0-A.png" src="media/p0-A.mp4"></video><div><h3>A · 原图近景</h3><p>原物流枢纽布局，手机 1.23 倍取景。</p><a href="https://project-t120-combat-candidate.rongchang606.chatgpt.site/?p0=A">试玩 A</a></div></article>
+    <article class="card"><video controls playsinline preload="none" poster="media/p0-B.png" src="media/p0-B.mp4"></video><div><h3>B · 紧凑双庭</h3><p>58 × 48 m 双庭结构，转点较短，队友更易重叠。</p><a href="https://project-t120-combat-candidate.rongchang606.chatgpt.site/?p0=B">试玩 B</a></div></article>
+    <article class="card"><video controls playsinline preload="none" poster="media/p0-C.png" src="media/p0-C.mp4"></video><div><h3>C · 室内穿行</h3><p>三座多门仓库引入室内路线。入选临时研究基线。</p><a href="https://project-t120-combat-candidate.rongchang606.chatgpt.site/?p0=C">试玩 C</a></div></article>
+  </div>
+  <p class="interval">三条直达链接均使用 P0 的观察、反馈和 AI 设置。</p>
+  <figure><img width="1536" height="724" loading="lazy" src="media/p0-geometry.png" alt="A、B、C 同比例平面图和手机镜头框"><figcaption>同米制比例。地图结构来自游戏配置，白色虚线是手机镜头在 CT 出生首采样位的范围。</figcaption></figure>
+  <div class="raw"><a href="P0.md">P0 报告</a><a href="data/p0.json">空间采样及 64 场完整模拟</a><a href="data/media-p0.json">P0 录像记录</a></div>
+</section>
+<section id="p1">
+  <h2>P1 · 双摇杆与横屏</h2>
+  <p>保留移动、射击接管和松手恢复朝向。修正 640 × 288 横屏上击杀栏压住精瞄键的问题，随后复测四种画幅、双指后撤射击和竖转横恢复。</p>
+  <div class="grid">
+    <figure><img loading="lazy" src="media/p1-before.png" alt="修正前短横屏击杀栏与精瞄按钮相交"><figcaption>修正前</figcaption></figure>
+    <figure><img loading="lazy" src="media/p1-after.png" alt="修正后短横屏精瞄按钮留出独立区域"><figcaption>修正后</figcaption></figure>
+  </div>
+  <div class="raw"><a href="P1.md">P1 报告</a><a href="data/p1.json">四画幅与触控日志</a></div>
+</section>
+<section id="p2">
+  <h2>P2 · 射击与反馈</h2>
+  <p>两版在同一固定场景内产生完全相同的射击、伤害及击杀事件。优化版使用短命中确认、分武器火光和音色、轻量受击角标。点击下方音轨可直接比较。</p>
+  <div class="grid">
+    <figure><img loading="lazy" src="media/p2-base-hit.png" alt="基础版固定场景命中截图"><figcaption>基础版 <audio controls preload="none" src="media/p2-base.wav" aria-label="基础版合成枪声"></audio></figcaption></figure>
+    <figure><img loading="lazy" src="media/p2-enhanced-hit.png" alt="优化版固定场景命中截图"><figcaption>优化版 <audio controls preload="none" src="media/p2-enhanced.wav" aria-label="优化版合成枪声"></audio></figcaption></figure>
+  </div>
+  <div class="raw"><a href="P2.md">P2 报告</a><a href="data/p2.json">固定事件和音量数据</a><a href="https://project-t120-combat-candidate.rongchang606.chatgpt.site/?feedback=base">同地图基础反馈试玩</a></div>
+</section>
+<section id="p3">
+  <h2>P3 · 观察、路线与植弹残局</h2>
+  <p>SR-100 精瞄稳定后沿朝向前望，使用同一 120° 视野和建筑遮挡判定。AI 只能用当下可见的目标触发开火。联合候选在偶数回合交换同一进攻点的两条路线，保留原队友软避让。</p>
+  <div class="grid">
+    <figure><img loading="lazy" src="media/p3-scope-off.png" alt="SR-100 普通观察下的手机镜头"><figcaption>普通观察</figcaption></figure>
+    <figure><img loading="lazy" src="media/p3-scope-on.png" alt="SR-100 稳定精瞄后沿朝向前望"><figcaption>稳住精瞄后，前望最多 6.5 m</figcaption></figure>
+  </div>
+  <div class="raw"><a href="P3.md">P3 报告</a><a href="data/weapons.json">五枪 200 次固定距离实验</a><a href="data/ablation.json">AI 拆项数据</a><a href="data/heldout.json">留出种子</a></div>
+</section>
+<section id="g01">
+  <h2>G01 · 联合复验</h2>
+  <p>自动化验证覆盖 5v5 完赛、同一步命中仲裁、手机交互、视野边界和攻防换边。模拟中的胜率、拥堵和引爆频率用于审查选项，实体设备及真人对局仍待体验。</p>
+  <div class="raw"><a href="G01.md">G01 报告与审查事项</a><a href="data/g01.json">联合逐回合模拟</a><a href="data/g01-browser.json">触控、显隐、装置及帧时间</a><a href="data/g01-unit.log">单元回归</a><a href="data/g01-matches.json">浏览器完整赛局</a><a href="media/g01-full-matches.webm">双阵营完整赛局录屏 · 8×</a></div>
+  <p class="meta">操作对照 01d58164185504fbcd1fe610120c86057d3f8122<br>空间档案 0980933abe93079241bb965c82ba8c869abccfd2<br>综合运行源码 a2eeca5e12c946f748721fc4eaf5f62c7193f5c6</p>
+  <div class="raw"><a href="README.md">完整交接</a><a href="https://github.com/rongchang606-a11y/PROJECT-T120/tree/research/t120-p0-p3-autonomous">GitHub 研究分支</a></div>
+</section>
+</main>
+</html>

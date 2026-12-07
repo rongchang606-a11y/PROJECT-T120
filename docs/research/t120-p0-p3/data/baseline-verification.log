@@ -1,0 +1,11 @@
+Controls research commit 01d58164185504fbcd1fe610120c86057d3f8122
+Combat space archival commit 0980933abe93079241bb965c82ba8c869abccfd2
+Runtime source/build configuration diff: empty
+HTTP 200, exact bytes, sha256 6a2217573b7e8f1da8245b23491d31325264d55c71b70598e7c5f8a362926fb9  index.html
+HTTP 200, exact bytes, sha256 5a5e7dd3016e58fd0270ab920ac1ed3db86c2169289992ba67a3048b31d8b3b9  T120.html
+HTTP 200, exact bytes, sha256 d4bfe40ba65eedf004359b3c9af147254e70d930018aafdd95e6e496af4ae157  assets/index-DMx_uUD0.css
+HTTP 200, exact bytes, sha256 a56b6bc6cb8176b61079d755b91d683e82324cd44460abc1e95f28b6ceeaa2fd  assets/index-FqgZ4Jsr.js
+Protected refs before final branch push
+a54b5771d8f79a0770b3777d7df04c28e33adc02	refs/heads/main
+391db3351ce396e67154086c9f7bcc3761a0631c	refs/tags/v0.1-baseline
+b96a5646bb394e056c0d875f3818812613cae02f	refs/tags/v0.1-baseline^{}
