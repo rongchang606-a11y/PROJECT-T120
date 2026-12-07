@@ -2,7 +2,7 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#101517">
     <meta name="description" content="PROJECT T120 · 5v5 俯视角战术射击原型">
     <title>PROJECT T120 · 物流枢纽</title>
@@ -45,7 +45,7 @@
       </section>
 
       <section id="play" hidden aria-label="战场">
-        <div class="play-top"><span><i></i><b id="stage-name">物流枢纽</b> <em id="mode-label">5v5 双点爆破</em></span><div><button id="sound-toggle" aria-pressed="true">音效 开</button><button id="pause-btn"><kbd>ESC</kbd> 暂停</button></div></div>
+        <div class="play-top"><span><i></i><b id="stage-name">物流枢纽</b> <em id="mode-label">5v5 双点爆破</em></span><div><button id="touch-range" class="touch-only" hidden>枪械</button><button id="touch-next" class="touch-only" hidden>切换观战</button><button id="touch-settings-open" class="touch-only">触控</button><button id="sound-toggle" aria-pressed="true">音效 开</button><button id="pause-btn"><kbd>ESC</kbd> 暂停</button></div></div>
         <div class="stage" id="stage">
           <canvas id="field" aria-label="俯视角战场"></canvas>
           <div class="hud" id="hud">
@@ -74,6 +74,15 @@
           </div>
           <div class="stage-panel" id="scoreboard" hidden><div class="phase-box board"><small>TAB / 战绩</small><strong>对局数据</strong><div id="board-list"></div></div></div>
         </div>
+        <div id="touch-layer" hidden aria-label="战斗触控">
+          <button id="touch-stick" data-touch="stick" aria-label="移动摇杆"><i></i></button>
+          <button id="touch-fire" data-touch="fire" aria-label="射击，支持拖动转向">射击</button>
+          <button id="touch-reload" data-touch="reload">换弹</button>
+          <button id="touch-focus" data-touch="focus" aria-pressed="false">精瞄</button>
+          <button id="touch-slot" data-touch="slot">手枪</button>
+          <button id="touch-interact" data-touch="interact" hidden></button>
+        </div>
+        <div class="touch-only" id="touch-rotate"><b>请横屏继续</b><span>战斗已暂停</span></div>
         <div class="game-bottom"><div><span><kbd>W A S D</kbd> 移动</span><span><kbd>R</kbd> 换弹</span><span><kbd>E</kbd> 装置</span><button id="order-btn"><kbd>Q</kbd> 指令</button><span><kbd>TAB</kbd> 战绩</span></div><div><button id="range-weapons-btn" hidden>枪械</button><button id="debug-open"><kbd>F2</kbd> 调试</button></div></div>
       </section>
     </main>
@@ -103,6 +112,13 @@
         <div><dt>切换观战队友</dt><dd>← / →</dd></div><div><dt>调试面板</dt><dd>F2</dd></div>
       </dl>
       <p class="fine">视野朝向跟随准星。雷达上的空心标记为最后已知敌情。听到枪声、脚步时，战场只提示大致方向。</p>
+    </div></dialog>
+    <dialog id="touch-settings"><div class="dialog-content">
+      <div class="dialog-top"><span>移动 Web / 触控候选</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+      <h2>触控设置</h2>
+      <p>左侧摇杆移动，右侧横拖转向。按住射击键并拖动可同时瞄准和开火。装置按钮出现时轻点拾取，长按安装或拆除。</p>
+      <div id="touch-options"></div>
+      <div class="action-row"><button type="button" id="touch-defaults" class="secondary">恢复默认</button><button type="button" class="primary close">返回</button></div>
     </div></dialog>
     <dialog id="pause"><div class="dialog-content narrow">
       <div class="dialog-top"><span>比赛暂停 / ESC</span><button class="square close" type="button" aria-label="继续">×</button></div>

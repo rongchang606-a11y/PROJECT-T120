@@ -1,0 +1,140 @@
+.touch-only,#touch-layer {display:none}
+.touch-mode .touch-only {display:inline-flex}
+.touch-mode #touch-rotate {display:none}
+.touch-mode .hero-copy {max-width:350px}
+.touch-mode .hero-actions button,.touch-mode .nav-item,
+.touch-mode .select-grid button,.touch-mode dialog .square {min-height:44px}
+.touch-mode dialog .square {min-width:44px}
+.touch-mode.playing {overflow:hidden;overscroll-behavior:none;min-width:0}
+.touch-mode.playing .masthead,.touch-mode #play .game-bottom {display:none}
+.touch-mode.playing .shell {margin:0;padding:0;width:auto}
+.touch-mode #play {
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-right:env(safe-area-inset-right,0px);
+  --safe-bottom:env(safe-area-inset-bottom,0px);
+  --safe-left:env(safe-area-inset-left,0px);
+  position:fixed;
+  inset:var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  padding-top:38px;
+  display:grid;
+  place-items:center;
+  overscroll-behavior:none;
+  touch-action:none;
+  user-select:none;
+  background:#0b1114;
+}
+.touch-mode #play .stage {
+  width:min(100%, calc((100dvh - var(--safe-top) - var(--safe-bottom) - 38px)*16 / 9));
+  border:0;
+}
+.touch-mode .play-top {
+  position:absolute;
+  inset:0 8px auto;
+  min-height:38px;
+  z-index:5;
+}
+.touch-mode .play-top em,.touch-mode .play-top kbd {display:none}
+.touch-mode .play-top>div {gap:5px}
+.touch-mode .play-top button {
+  display:inline-grid;
+  place-items:center;
+  min-width:52px;
+  min-height:44px;
+  padding:0 5px;
+}
+.touch-mode #play .radar {width:clamp(64px,12cqw,112px)}
+.touch-mode #play .radar-bottom span:first-child,.touch-mode #play .slots {display:none}
+.touch-mode #play .health {left:max(1.65%, calc(102px - (100dvw - 100cqw) / 2))}
+.touch-mode #play .ammo {right:max(1.65%, calc(174px - (100dvw - 100cqw) / 2))}
+.touch-mode #play .phase-box button {min-height:44px}
+.touch-mode #touch-layer {
+  display:block;
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:var(--touch-opacity);
+  z-index:4;
+}
+#touch-layer button {
+  position:absolute;
+  display:grid;
+  place-items:center;
+  pointer-events:auto;
+  touch-action:none;
+  color:#f3efe8;
+  min-height:44px;
+  min-width:44px;
+  border:1px solid #a0b2b8;
+  border-radius:10px;
+  background:#182329df;
+  font:700 12px var(--mono);
+}
+#touch-layer button:active,#touch-layer button[aria-pressed="true"],#touch-layer button.held {
+  background:#55412c;
+  border-color:#ffd1a1;
+}
+#touch-layer #touch-stick {
+  left:14px;
+  bottom:17px;
+  width:var(--stick-size);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#132023a8;
+  box-shadow:inset 0 0 0 9px #52708022;
+}
+#touch-stick i {
+  width:43%;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#80abb681;
+  border:1px solid #bdd8dd;
+  transform:translate(var(--stick-x,0),var(--stick-y,0));
+  pointer-events:none;
+}
+#touch-layer #touch-fire {
+  right:14px;
+  bottom:19px;
+  width:var(--fire-size);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#3d2620e8;
+  border:2px solid #ffc29e;
+}
+#touch-layer.firing #touch-fire {background:#995533}
+#touch-focus {right:16px;bottom:calc(27px + var(--fire-size))}
+#touch-reload {right:calc(22px + var(--fire-size));bottom:18px}
+#touch-slot {right:calc(22px + var(--fire-size));bottom:68px}
+#touch-layer #touch-interact {
+  right:calc(72px + var(--fire-size));
+  bottom:72px;
+  color:#ffd5a2;
+  border-color:#ffc28f;
+}
+#touch-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px;margin:14px 0}
+#touch-options label {display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px;font-size:12px}
+#touch-options input {grid-column:1/-1;width:100%;min-width:0;accent-color:var(--accent)}
+#touch-options output {font-family:var(--mono);color:var(--accent)}
+#touch-settings p {font-size:13px}
+#touch-settings .action-row {display:flex;justify-content:space-between;gap:8px}
+@media (orientation:portrait) {
+  .touch-mode #play {grid-template-rows:1fr}
+  .touch-mode #touch-rotate {
+    display:grid;
+    position:absolute;
+    z-index:6;
+    inset:48px 0 0;
+    background:#10191aec;
+    align-content:center;
+    justify-items:center;
+    gap:12px;
+    text-align:center;
+  }
+}
+@media (max-height:460px) and (orientation:landscape) {
+  .touch-mode #menu .hero {height:auto;min-height:285px}
+  .touch-mode #menu .hero-content {padding-block:18px}
+  .touch-mode #menu h1 {margin-block:14px;font-size:clamp(46px,9vw,92px)}
+  .touch-mode #menu .hero-actions {margin-top:14px}
+  .touch-mode #menu .hero-copy {margin-block:9px}
+  .touch-mode #menu .brief-stat {min-height:58px}
+}

@@ -1,4 +1,5 @@
 import './style.css'
+import './touch.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
 import { camera, dist } from './geometry.js'
@@ -8,6 +9,7 @@ import { gunOf } from './combat.js'
 import { Renderer } from './render.js'
 import { Sound } from './audio.js'
 import { KeyboardMouse } from './input.js'
+import { TouchControls, TOUCH_DEFAULTS } from './touch.js'
 
 const $ = id=>document.getElementById(id)
 const menu=$('menu')
@@ -17,6 +19,10 @@ const field=$('field')
 const renderer=new Renderer(field,$('radar'),$('brief-map'))
 const sound=new Sound()
 const input=new KeyboardMouse(field,()=>Boolean(document.querySelector('dialog[open]'))||!$('commands').hidden||!$('scoreboard').hidden)
+const touchMode=matchMedia('(pointer:coarse)').matches
+const portrait=matchMedia('(orientation:portrait)')
+const touch=touchMode?new TouchControls(play,input.blocked):null
+document.body.classList.toggle('touch-mode',touchMode)
 const debug={omni:false,paths:false,states:false}
 const reasons={defused:'装置已拆除',exploded:'装置已引爆',elimination_planted:'CT 全员阵亡 / 装置已安装',elimination:'敌方全员阵亡',time:'进攻时间耗尽'}
 const bombNames={unplanted:'装置待命',carried:'装置携带中',dropped:'装置掉落',planting:'安装中',planted:'装置已安装',defusing:'拆除中',defused:'已拆除',exploded:'已引爆'}
@@ -38,6 +44,7 @@ function set(id,value){const node=$(id);if(node.textContent!==String(value))node
 function toggle(id,show){$(id).hidden=!show}
 function dialog(id){
   input.clear()
+  touch?.clear()
   if(id==='debug'){openDebug();return}
   $(id).showModal()
 }
@@ -82,6 +89,8 @@ function start(map=depot,{bots=false,preserveDebug=false}={}){
   renderer.view=null
   renderer.intel=[]
   input.clear()
+  touch?.clear()
+  accumulator=0
   nextHud=0
   play.hidden=false
   menu.hidden=true
@@ -89,6 +98,7 @@ function start(map=depot,{bots=false,preserveDebug=false}={}){
   $('goto-menu').classList.remove('active')
   $('goto-range').classList.toggle('active',map.id==='range')
   $('range-weapons-btn').hidden=map.id!=='range'
+  $('touch-range').hidden=map.id!=='range'
   $('order-btn').disabled=map.id==='range'
   toggle('commands',false)
   toggle('scoreboard',false)
@@ -103,6 +113,7 @@ function goMenu() {
   for(const d of document.querySelectorAll('dialog[open]'))d.close()
   game=null
   input.clear()
+  touch?.clear()
   play.hidden=true
   menu.hidden=false
   document.body.classList.remove('playing')
@@ -191,13 +202,13 @@ function refreshHud(a) {
   const action=canInteract(game.map,b,p)
   let desc=''
   if(game.phase==='live'){
-    if(!p.alive) desc=a===p?'等待下一回合':'观战 · '+a.name+'  <kbd>←</kbd> <kbd>→</kbd>'
+    if(!p.alive) desc=a===p?'等待下一回合':'观战 · '+a.name+(touch?'':'  <kbd>←</kbd> <kbd>→</kbd>')
     else if(b.operator===p.id) {
       const limit=b.state==='planting'?game.config.limits.plant:game.config.limits.defuse
       desc=(b.state==='planting'?'正在安装':'正在拆除')+' <progress value="'+b.progress+'" max="'+limit+'"></progress>'
-    } else if(action) desc='<kbd>E</kbd> '+{plant:'按住安装',defuse:'按住拆除',pickup:'拾取装置'}[action]
+    } else if(action) desc=(touch?'':'<kbd>E</kbd> ')+{plant:'按住安装',defuse:'按住拆除',pickup:'拾取装置'}[action]
     else if(ammo.reloadAt) desc='正在换弹 <progress value="'+(gun.reload-ammo.reloadAt+now)+'" max="'+gun.reload+'"></progress>'
-    else if(!ammo.mag&&ammo.reserve)desc='<kbd>R</kbd> 换弹'
+    else if(!ammo.mag&&ammo.reserve)desc=touch?'换弹':'<kbd>R</kbd> 换弹'
   }
   toggle('mid-info',!!desc)
   hudHtml('mid-info',desc)
@@ -289,8 +300,8 @@ $('goto-menu').onclick=goMenu
 $('goto-range').onclick=()=>start(range)
 $('range-start').onclick=()=>start(range)
 $('range-weapons-btn').onclick=()=>dialog('lab')
-$('help-open').onclick=()=>dialog('help')
-$('help-footer').onclick=()=>dialog('help')
+$('help-open').onclick=()=>dialog(touch?'touch-settings':'help')
+$('help-footer').onclick=()=>dialog(touch?'touch-settings':'help')
 $('pause-btn').onclick=()=>dialog('pause')
 $('resume').onclick=()=>$('pause').close()
 $('restart').onclick=()=>start(game.map,{bots:game.bots})
@@ -302,6 +313,34 @@ $('sound-toggle').onclick=()=>{
   if(sound.enabled)sound.unlock()
   $('sound-toggle').setAttribute('aria-pressed',sound.enabled)
   set('sound-toggle',sound.enabled?'音效 开':'音效 关')
+}
+if(touch){
+  const controls=[
+    ['sensitivity','转向灵敏度',.45,1.8,.05],['turnDeadZone','转向死区 (px)',0,8,1],
+    ['verticalTurn','纵向转向权重',0,.35,.05],['radius','摇杆半径 (px)',26,49,1],
+    ['moveDeadZone','摇杆死区',.04,.30,.02],['moveSensitivity','摇杆灵敏度',.6,1.6,.05],
+    ['fireSize','射击按钮 (px)',52,80,2],['opacity','控件透明度',.45,1,.01],
+    ['renderScale','渲染分辨率',.55,1,.05]
+  ]
+  const options=$('touch-options')
+  function drawTouchOptions(){
+    options.innerHTML=controls.map(([key,label,min,max,step])=>
+      '<label>'+label+'<output>'+touch.options[key]+'</output><input type="range" data-option="'+key+
+      '" min="'+min+'" max="'+max+'" step="'+step+'" value="'+touch.options[key]+'"></label>').join('')
+  }
+  options.addEventListener('input',e=>{
+    const key=e.target.dataset.option
+    if(!key)return
+    touch.options[key]=Number(e.target.value)
+    e.target.previousElementSibling.value=e.target.value
+    touch.updateStyle()
+  })
+  $('touch-defaults').onclick=()=>{Object.assign(touch.options,TOUCH_DEFAULTS);touch.updateStyle();drawTouchOptions()}
+  $('touch-settings-open').onclick=()=>dialog('touch-settings')
+  $('touch-range').onclick=()=>dialog('lab')
+  $('touch-next').onclick=()=>{focusIndex++;nextHud=0}
+  portrait.addEventListener('change',()=>touch.clear())
+  drawTouchOptions()
 }
 for(const element of document.querySelectorAll('dialog'))element.addEventListener('close',()=>{input.clear();syncSelection()})
 window.addEventListener('keydown',e=>{
@@ -339,21 +378,31 @@ function repaint(t){
   const delta=Math.min(.1,(t-frame)/1000)
   frame=t
   if(game){
-    const paused=!!document.querySelector('dialog[open]')
+    const paused=!!document.querySelector('dialog[open]')||!!touch&&(portrait.matches||document.hidden)
     if(!paused){
       if(delta>.034) qaStats.long++
       qaStats.max=Math.max(qaStats.max,delta)
       qaStats.frames++
       accumulator+=delta*speed
       while(accumulator+1e-9>=STEP){
-        const action=input.read(game.player,renderer.view??camera(game.player,game.map,game.config.zoom),game.player.alive&&game.phase==='live'&&!game.bots)
+        const p=game.player
+        const active=p.alive&&game.phase==='live'&&!game.bots
+        const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p)):
+          input.read(p,renderer.view??camera(p,game.map,game.config.zoom),active)
         game.step(action)
+        if(touch&&active&&(!game.player.alive||game.phase!=='live'))touch.clear()
         accumulator-=STEP
         qaStats.steps++
       }
-    }
+    } else if(touch)accumulator=0
     const a=observer()
-    const pointer={...input.pointer,active:input.pointer.active&&game.player.alive&&!input.blocked()&&game.phase==='live'&&!game.bots}
+    const playable=game.player.alive&&!input.blocked()&&game.phase==='live'&&!game.bots
+    if(touch){
+      touch.sync(playable&&!paused,playable&&!paused?canInteract(game.map,game.bomb,game.player):null,
+        !paused&&!game.player.alive&&a!==game.player&&game.phase==='live',game.player.slot)
+      renderer.resolutionScale=touch.options.renderScale
+    }
+    const pointer=touch?touch.pointer(game.player,playable&&!paused):{...input.pointer,active:input.pointer.active&&playable}
     renderer.draw(game,a,debug,pointer)
     if(!paused)sound.process(game,a)
     if(t>nextHud||game.time<lastHud){
@@ -373,6 +422,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view})
+    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view})
   }
 }

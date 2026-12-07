@@ -1,6 +1,6 @@
 import { config, PLAYER_RADIUS } from './config.js'
 import { depot } from './map.js'
-import { angle, dist, random, slide, unit } from './geometry.js'
+import { angle, clamp, dist, random, slide, unit } from './geometry.js'
 import { cool, equip, fire, reload, separate, stock } from './combat.js'
 import { canInteract, dropBomb, newBomb, planted, roundResult, updateBomb } from './objective.js'
 import { observe } from './intel.js'
@@ -154,7 +154,8 @@ export class Game {
       a.recoil=Math.max(0,a.recoil-dt*1.8)
       const move=unit(action.x??0,action.y??0)
       const active=Boolean(action.x||action.y)
-      const max=this.config.speed*(action.quiet?.49:1)*(a.focus?.58:1)
+      const intensity=Number.isFinite(action.moveScale)?clamp(action.moveScale,0,1):1
+      const max=intensity*this.config.speed*(action.quiet?.49:1)*(a.focus?.58:1)
       const old={x:a.x,y:a.y}
       if (active) {
         const separated=separate(a,this.actors,move)

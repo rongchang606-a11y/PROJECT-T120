@@ -9,8 +9,8 @@ function pathShape(g,list) {
   list.forEach((p,index)=>index?g.lineTo(p.x,p.y):g.moveTo(p.x,p.y))
   g.closePath()
 }
-function size(canvas) {
-  const px=Math.min(window.devicePixelRatio||1,2)
+function size(canvas,resolutionScale=1) {
+  const px=Math.min(window.devicePixelRatio||1,2)*resolutionScale
   const w=Math.round(canvas.clientWidth*px)
   const h=Math.round(canvas.clientHeight*px)
   if(w&&h&&(canvas.width!==w||canvas.height!==h)){
@@ -130,7 +130,7 @@ export class Renderer {
     g.fillStyle=vignette;g.fillRect(0,0,w,h)
   }
   draw(game,observer,debug={},pointer=null) {
-    const [w,h]=size(this.field)
+    const [w,h]=size(this.field,this.resolutionScale)
     const g=this.field.getContext('2d')
     const view=camera(observer,game.map,game.config.zoom)
     this.view=view
@@ -183,7 +183,7 @@ export class Renderer {
     }
     g.restore()
     if(pointer?.active) {
-      const aim={x:view.x+pointer.x*view.w,y:view.y+pointer.y*view.h}
+      const aim=pointer.world??{x:view.x+pointer.x*view.w,y:view.y+pointer.y*view.h}
       const player=game.player
       const hit=game.events.some(e=>e.type==='hit'&&e.actor===player.id&&game.time-e.t<.12&&see(e))
       g.strokeStyle=hit?'#ffb678':'#eff4e6'
