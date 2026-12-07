@@ -1,0 +1,1346 @@
+[
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 1,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 2,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 3,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 4,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 5,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 6,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 7,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 8,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 9,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 10,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 11,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": false,
+    "seed": 12,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 1,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 2,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 3,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 4,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 5,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 6,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 7,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 8,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 9,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 10,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 11,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "CT",
+    "mirror": true,
+    "seed": 12,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      1,
+      0
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 1,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 2,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 3,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 4,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 5,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 6,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 7,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 8,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 9,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 10,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 11,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": false,
+    "seed": 12,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      0,
+      5
+    ],
+    "kills": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 1,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 2,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 3,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 4,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 5,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 6,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 7,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 8,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 9,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 10,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 11,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  },
+  {
+    "side": "T",
+    "mirror": true,
+    "seed": 12,
+    "eligible": [
+      true,
+      true
+    ],
+    "shots": [
+      5,
+      0
+    ],
+    "kills": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "winner": "CT"
+  }
+]

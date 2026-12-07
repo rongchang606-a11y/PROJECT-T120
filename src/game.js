@@ -1,7 +1,7 @@
 import { config, PLAYER_RADIUS } from './config.js'
 import { depot } from './map.js'
 import { angle, dist, random, slide, unit } from './geometry.js'
-import { cool, equip, fire, reload, separate, stock } from './combat.js'
+import { cool, equip, reload, resolveFire, separate, stock } from './combat.js'
 import { canInteract, dropBomb, newBomb, planted, roundResult, updateBomb } from './objective.js'
 import { observe } from './intel.js'
 import { botAction, newTactics, teamTick } from './ai.js'
@@ -171,12 +171,14 @@ export class Game {
       if(action.reload) reload(this,a)
     }
     if (this.player.alive&&!this.bots&&!range) observe(this,this.player)
+    const intents=[]
     for (const a of this.actors) {
       if (!a.alive) continue
       const action=actions[a.id]??{}
       const armed=!(action.interact && canInteract(this.map,this.bomb,a))
-      fire(this,a,action.fire&&armed,action.shotAngle??a.angle)
+      intents.push({actor:a,wants:action.fire&&armed,aim:action.shotAngle??a.angle})
     }
+    resolveFire(this,intents)
     if (!range) {
       const wasPlanted=planted(this.bomb)
       updateBomb(this,actions,dt)
