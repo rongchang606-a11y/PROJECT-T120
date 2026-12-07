@@ -1,0 +1,220 @@
+
+> project-t120@0.1.0 simulate
+> node scripts/simulate.mjs
+
+{
+  "primary": {
+    "rounds": 271,
+    "CT": 152,
+    "T": 119,
+    "meanSeconds": 34.41,
+    "plants": 219,
+    "defuse": 100,
+    "explosions": 4,
+    "firstContact": [
+      7.25,
+      8.48,
+      10.683
+    ],
+    "contact6to12": 271,
+    "reasons": {
+      "elimination_planted": 115,
+      "elimination": 52,
+      "defused": 100,
+      "exploded": 4
+    },
+    "reroutes": 124,
+    "roundsWithExtendedReroutes": 0,
+    "anomalies": 0
+  },
+  "variants": {
+    "A": {
+      "rounds": 91,
+      "CT": 57,
+      "T": 34,
+      "meanSeconds": 36.4,
+      "plants": 75,
+      "defuse": 41,
+      "explosions": 3,
+      "firstContact": [
+        7.6,
+        8.86,
+        10.683
+      ],
+      "contact6to12": 91,
+      "reasons": {
+        "elimination_planted": 31,
+        "elimination": 16,
+        "defused": 41,
+        "exploded": 3
+      },
+      "reroutes": 22,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "B": {
+      "rounds": 89,
+      "CT": 54,
+      "T": 35,
+      "meanSeconds": 34.9,
+      "plants": 74,
+      "defuse": 39,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.59,
+        10.017
+      ],
+      "contact6to12": 89,
+      "reasons": {
+        "defused": 39,
+        "elimination_planted": 35,
+        "elimination": 15
+      },
+      "reroutes": 35,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "C": {
+      "rounds": 91,
+      "CT": 41,
+      "T": 50,
+      "meanSeconds": 31.94,
+      "plants": 70,
+      "defuse": 20,
+      "explosions": 1,
+      "firstContact": [
+        7.25,
+        7.97,
+        9.35
+      ],
+      "contact6to12": 91,
+      "reasons": {
+        "elimination": 21,
+        "defused": 20,
+        "elimination_planted": 49,
+        "exploded": 1
+      },
+      "reroutes": 67,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/B": {
+      "rounds": 48,
+      "CT": 30,
+      "T": 18,
+      "meanSeconds": 36.71,
+      "plants": 43,
+      "defuse": 25,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.7,
+        10.017
+      ],
+      "contact6to12": 48,
+      "reasons": {
+        "defused": 25,
+        "elimination_planted": 18,
+        "elimination": 5
+      },
+      "reroutes": 23,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/speed-A": {
+      "rounds": 49,
+      "CT": 26,
+      "T": 23,
+      "meanSeconds": 35.41,
+      "plants": 38,
+      "defuse": 15,
+      "explosions": 0,
+      "firstContact": [
+        7.6,
+        8.97,
+        10.683
+      ],
+      "contact6to12": 49,
+      "reasons": {
+        "defused": 15,
+        "elimination": 11,
+        "elimination_planted": 23
+      },
+      "reroutes": 12,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/rifle-A": {
+      "rounds": 45,
+      "CT": 29,
+      "T": 16,
+      "meanSeconds": 35.17,
+      "plants": 40,
+      "defuse": 24,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.72,
+        10.017
+      ],
+      "contact6to12": 45,
+      "reasons": {
+        "defused": 24,
+        "elimination_planted": 16,
+        "elimination": 5
+      },
+      "reroutes": 15,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/movement-A": {
+      "rounds": 47,
+      "CT": 27,
+      "T": 20,
+      "meanSeconds": 35.67,
+      "plants": 39,
+      "defuse": 19,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.88,
+        10.017
+      ],
+      "contact6to12": 47,
+      "reasons": {
+        "defused": 19,
+        "elimination": 8,
+        "elimination_planted": 20
+      },
+      "reroutes": 15,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/ai-A": {
+      "rounds": 46,
+      "CT": 24,
+      "T": 22,
+      "meanSeconds": 33.81,
+      "plants": 41,
+      "defuse": 19,
+      "explosions": 1,
+      "firstContact": [
+        7.483,
+        8.58,
+        10.017
+      ],
+      "contact6to12": 46,
+      "reasons": {
+        "defused": 19,
+        "elimination_planted": 21,
+        "elimination": 5,
+        "exploded": 1
+      },
+      "reroutes": 12,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    }
+  },
+  "timing": 25790.9
+}

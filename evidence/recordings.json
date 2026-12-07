@@ -1,0 +1,79 @@
+[
+  {
+    "file": "round-T.webm",
+    "viewport": [
+      1280,
+      800
+    ],
+    "side": "T",
+    "seed": 131,
+    "speed": 2,
+    "mode": "浏览器自动对局",
+    "round": {
+      "seed": 131,
+      "preset": "B",
+      "round": 1,
+      "winner": "T",
+      "team": 0,
+      "reason": "elimination_planted",
+      "duration": 33.167,
+      "contact": 9.933,
+      "plant": "A",
+      "survivors": [
+        0,
+        2,
+        4
+      ],
+      "stalls": 0,
+      "tactics": "A"
+    }
+  },
+  {
+    "file": "round-CT.webm",
+    "viewport": [
+      1280,
+      800
+    ],
+    "side": "CT",
+    "seed": 122,
+    "speed": 2,
+    "mode": "浏览器自动对局",
+    "round": {
+      "seed": 122,
+      "preset": "B",
+      "round": 1,
+      "winner": "CT",
+      "team": 0,
+      "reason": "defused",
+      "duration": 40.817,
+      "contact": 7.483,
+      "plant": "B",
+      "survivors": [
+        0
+      ],
+      "stalls": 0,
+      "tactics": "B"
+    }
+  },
+  {
+    "file": "range-and-command.webm",
+    "viewport": [
+      1280,
+      800
+    ],
+    "speed": 1,
+    "mode": "浏览器键鼠脚本",
+    "shots": {
+      "smg": 12,
+      "shotgun": 2,
+      "sniper": 1,
+      "rifle": 13
+    },
+    "command": "A",
+    "presets": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+]

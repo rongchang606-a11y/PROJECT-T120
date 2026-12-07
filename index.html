@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101517">
+    <meta name="description" content="PROJECT T120 · 5v5 俯视角战术射击原型">
+    <title>PROJECT T120 · 物流枢纽</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="topbar">
+        <button class="brand" id="brand" aria-label="PROJECT T120 主菜单"><i class="brand-icon" aria-hidden="true"></i><b>PROJECT <em>T120</em></b></button>
+        <nav aria-label="游戏导航">
+          <button class="nav-item active" id="goto-menu">行动简报</button>
+          <button class="nav-item" id="goto-range">战斗实验场</button>
+        </nav>
+        <div class="header-right"><span class="version"><i></i> V0.1 <span>／</span> 原型版本</span><button class="square" id="help-open" aria-label="操作指南" title="操作指南">?</button></div>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="menu" aria-label="行动简报">
+        <div class="hero">
+          <canvas id="brief-map" aria-hidden="true"></canvas>
+          <div class="frame-marks" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><i></i> 单人战术演习 <span>//</span> OFFLINE</div>
+            <h1><span>PROJECT</span><strong>T120<span class="title-dot">.</span></strong></h1>
+            <p class="hero-sub">双点爆破<span> / </span>物流枢纽</p>
+            <p class="hero-copy">占领路线，掌握视野。与 AI 小队协同，完成攻防任务。</p>
+            <div class="hero-actions">
+              <button class="primary" id="deploy">开始行动 <b aria-hidden="true">↗</b></button>
+              <button class="secondary" id="range-start">战斗实验场 <b aria-hidden="true">→</b></button>
+            </div>
+          </div>
+          <div class="map-label"><span>作战地图 <i></i> SECTOR 01</span><strong>物流枢纽</strong><small>LOGISTICS HUB <i></i> 72 × 64 M</small></div>
+        </div>
+        <div class="brief-strip" aria-label="任务参数">
+          <div class="brief-stat"><span class="stat-icon cross-icon" aria-hidden="true">⌖</span><div><span>任务模式</span><strong>5v5 双点爆破</strong></div></div>
+          <div class="brief-stat"><span class="stat-icon arc-icon" aria-hidden="true">◔</span><div><span>角色视野</span><strong>120° 建筑遮挡</strong></div></div>
+          <div class="brief-stat"><span class="stat-icon" aria-hidden="true">◷</span><div><span>回合规则</span><strong>90 秒 · 先胜五局</strong></div></div>
+          <button class="brief-stat stat-button" id="preset-open"><span class="stat-icon" aria-hidden="true">≋</span><div><span>战斗预设</span><strong id="menu-preset">B / 均衡</strong></div><b aria-hidden="true">↗</b></button>
+        </div>
+        <footer class="footer"><span>PROJECT T120 <i></i> 物流枢纽</span><button id="help-footer"><kbd>?</kbd> 操作指南</button></footer>
+      </section>
+
+      <section id="play" hidden aria-label="战场">
+        <div class="play-top"><span><i></i><b id="stage-name">物流枢纽</b> <em id="mode-label">5v5 双点爆破</em></span><div><button id="sound-toggle" aria-pressed="true">音效 开</button><button id="pause-btn"><kbd>ESC</kbd> 暂停</button></div></div>
+        <div class="stage" id="stage">
+          <canvas id="field" aria-label="俯视角战场"></canvas>
+          <div class="hud" id="hud">
+            <div class="score" id="score">
+              <div class="score-side ct"><small>CT / 防守</small><b id="score-ct">0</b><div id="alive-ct" class="pips"></div></div>
+              <div class="score-center"><small id="round-num">回合 01</small><strong id="clock">1:30</strong><span id="clock-label">准备阶段</span></div>
+              <div class="score-side t"><small>T / 进攻</small><b id="score-t">0</b><div id="alive-t" class="pips"></div></div>
+            </div>
+            <div class="radar"><div class="radar-top">战术雷达 <span>N ↑</span></div><canvas id="radar" aria-label="队友与最后已知敌情"></canvas><div class="radar-bottom"><span>◇ 敌情</span><span id="objective-state">装置待命</span></div></div>
+            <div id="killfeed" class="killfeed"></div>
+            <div class="health"><small id="player-tag">CT / 防守方</small><div><span>✚</span><b id="health-value">100</b></div><div class="meter"><i id="health-bar"></i></div></div>
+            <div class="ammo"><small id="gun-name">AR-34 / 步枪</small><div><b id="ammo-now">25</b><span id="ammo-stock">/ 100</span></div><div class="slots"><kbd id="slot1" class="on">1 主武器</kbd><kbd id="slot2">2 手枪</kbd></div></div>
+            <div class="mid-info" id="mid-info" hidden></div>
+            <div class="direction" id="direction" hidden><span></span><i>⌃</i></div>
+            <div class="command-toast" id="command-toast" hidden></div>
+            <div class="stage-debug" id="stage-debug" hidden></div>
+          </div>
+          <div class="stage-panel" id="ready" hidden>
+            <div class="phase-box"><small id="phase-kicker">ROUND 01 / PREP</small><strong id="phase-title">回合准备</strong><p id="phase-detail"></p><div id="prep-weapons"></div></div>
+          </div>
+          <div class="stage-panel" id="result-panel" hidden>
+            <div class="phase-box"><small id="result-kicker"></small><strong id="result-title"></strong><p id="result-detail"></p><div id="match-actions" hidden><button id="restart" class="primary">重新开始 <b>↗</b></button><button class="secondary return">主菜单</button></div></div>
+          </div>
+          <div class="stage-panel interactive" id="commands" hidden>
+            <div class="phase-box"><small>战术电台 / Q</small><strong>发出指令</strong><div id="command-list"></div><p>交火与装置任务优先。</p></div>
+          </div>
+          <div class="stage-panel" id="scoreboard" hidden><div class="phase-box board"><small>TAB / 战绩</small><strong>对局数据</strong><div id="board-list"></div></div></div>
+        </div>
+        <div class="game-bottom"><div><span><kbd>W A S D</kbd> 移动</span><span><kbd>R</kbd> 换弹</span><span><kbd>E</kbd> 装置</span><button id="order-btn"><kbd>Q</kbd> 指令</button><span><kbd>TAB</kbd> 战绩</span></div><div><button id="range-weapons-btn" hidden>枪械</button><button id="debug-open"><kbd>F2</kbd> 调试</button></div></div>
+      </section>
+    </main>
+
+    <dialog id="setup">
+      <form class="dialog-content" id="setup-form">
+        <div class="dialog-top"><span>物流枢纽 / 5V5</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+        <h2>行动配置</h2>
+        <fieldset><legend>初始阵营</legend><div class="select-grid sides" id="side-select">
+          <button type="button" data-side="CT" class="selected"><b>CT</b><span>防守方</span></button>
+          <button type="button" data-side="T"><b>T</b><span>进攻方</span></button>
+        </div></fieldset>
+        <fieldset><legend>主武器 <small>副武器固定为 P12</small></legend><div class="select-grid guns" id="weapon-select"></div></fieldset>
+        <fieldset><legend>战斗预设</legend><div class="select-grid presets" id="setup-presets"></div></fieldset>
+        <button class="primary wide" type="submit">进入战场 <b>↗</b></button>
+      </form>
+    </dialog>
+    <dialog id="help"><div class="dialog-content">
+      <div class="dialog-top"><span>PC / 键鼠</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+      <h2>操作指南</h2>
+      <dl class="controls">
+        <div><dt>移动</dt><dd>W A S D</dd></div><div><dt>转向 / 瞄准</dt><dd>鼠标移动</dd></div>
+        <div><dt>射击</dt><dd>鼠标左键</dd></div><div><dt>精确瞄准</dt><dd>鼠标右键</dd></div>
+        <div><dt>静步</dt><dd>SHIFT</dd></div><div><dt>换弹</dt><dd>R</dd></div>
+        <div><dt>拾取 / 按住安装或拆除</dt><dd>E</dd></div><div><dt>切换武器</dt><dd>1 / 2</dd></div>
+        <div><dt>战术指令</dt><dd>Q</dd></div><div><dt>战绩 / 暂停</dt><dd>TAB / ESC</dd></div>
+        <div><dt>切换观战队友</dt><dd>← / →</dd></div><div><dt>调试面板</dt><dd>F2</dd></div>
+      </dl>
+      <p class="fine">视野朝向跟随准星。雷达上的空心标记为最后已知敌情。听到枪声、脚步时，战场只提示大致方向。</p>
+    </div></dialog>
+    <dialog id="pause"><div class="dialog-content narrow">
+      <div class="dialog-top"><span>比赛暂停 / ESC</span><button class="square close" type="button" aria-label="继续">×</button></div>
+      <h2>暂停</h2><button id="resume" class="primary wide">继续行动 <b>→</b></button>
+      <button id="restart-pause" class="secondary wide">重开比赛</button><button class="secondary wide return">返回主菜单</button>
+    </div></dialog>
+    <dialog id="lab"><div class="dialog-content narrow">
+      <div class="dialog-top"><span>武器实验 / 射击场</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+      <h2>选择武器</h2><div class="select-grid guns" id="lab-weapons"></div>
+    </div></dialog>
+    <dialog id="debug"><div class="dialog-content">
+      <div class="dialog-top"><span>DEV / F2</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+      <h2>战斗调试</h2>
+      <div class="select-grid presets" id="debug-presets"></div>
+      <div id="tuning"></div>
+      <div class="debug-options"><label><input id="omni" type="checkbox"> 全知视角</label><label><input id="paths" type="checkbox"> 导航路径</label><label><input id="states" type="checkbox"> AI 与装置状态</label><label><input id="autoplay" type="checkbox"> 自动对局</label></div>
+      <label class="seed-row">随机种子 <input id="seed" type="number" min="0" max="4294967295" value="120"></label>
+      <button class="secondary wide" id="debug-reset">应用设置并重置</button>
+    </div></dialog>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

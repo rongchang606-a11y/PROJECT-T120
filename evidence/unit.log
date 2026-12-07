@@ -1,0 +1,27 @@
+
+> project-t120@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ cone includes 60° boundary and respects angular wrap and camera bounds (5.459351ms)
+✔ corners, multiple occluders, and continuous movement switch visibility correctly (1.39088ms)
+✔ wall sweeps prevent tunneling and diagonal input preserves speed (3.873317ms)
+✔ hitscan blind shot still hits, wall stops shot, and teammates block without taking damage (1.193448ms)
+✔ actual rifle damage, rate, and kill timing match each preset (3.363983ms)
+✔ reload can be canceled by switching and only transfers available rounds (2.461034ms)
+✔ dropped bomb pickup, plant cancellation, death and no through-wall interaction (1.327273ms)
+✔ plant cutoff and independent fuse enforce round priority (2.565216ms)
+✔ defuse completion at fuse boundary wins and operator handoff resets progress (1.070215ms)
+✔ team intel uses independent expiring snapshots, and round sharing resets (0.965625ms)
+✔ moving an unseen opponent behind a roof does not change AI decision (3.261089ms)
+✔ AI observes before reaction delay and loses fire when sight disappears (28.797846ms)
+✔ spawn, defenses, routes and multiple gates are collision-safe and connected (35.076603ms)
+✔ after four rounds sides exchange, scores persist, and five wins closes match (502.293959ms)
+✔ valid player commands influence roles while opposing team receives no command (0.714929ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 725.972598

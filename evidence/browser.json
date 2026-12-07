@@ -1,0 +1,197 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "checks": [
+    {
+      "name": "菜单、配置与独立射击场"
+    },
+    {
+      "name": "键鼠移动、挡弹、射击、换弹中断和切枪",
+      "horizontal": 4.499999999999957,
+      "diagonal": 4.500000000000066
+    },
+    {
+      "name": "实验场换狙击枪与精确瞄准击杀"
+    },
+    {
+      "name": "三预设、显式调试、战术指令无误射、战绩和暂停"
+    },
+    {
+      "name": "浏览器采样时段",
+      "wallSeconds": 3.8,
+      "frames": 227,
+      "lateFrames": 0,
+      "steps": 229
+    },
+    {
+      "name": "生产构建完整浏览器对局、第四回合换边、完赛与重开",
+      "rounds": 8,
+      "scores": [
+        5,
+        3
+      ]
+    },
+    {
+      "name": "窄屏菜单与浏览器错误检查"
+    },
+    {
+      "name": "单文件 HTML 通过 HTTP 运行且无独立资产请求"
+    }
+  ],
+  "faults": [],
+  "match": {
+    "seed": 131,
+    "startSide": "T",
+    "scores": [
+      5,
+      3
+    ],
+    "rounds": [
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 1,
+        "winner": "T",
+        "team": 0,
+        "reason": "elimination_planted",
+        "duration": 33.167,
+        "contact": 9.933,
+        "plant": "A",
+        "survivors": [
+          0,
+          2,
+          4
+        ],
+        "stalls": 0,
+        "tactics": "A"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 2,
+        "winner": "CT",
+        "team": 1,
+        "reason": "defused",
+        "duration": 38.067,
+        "contact": 7.483,
+        "plant": "B",
+        "survivors": [
+          5
+        ],
+        "stalls": 0,
+        "tactics": "B"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 3,
+        "winner": "T",
+        "team": 0,
+        "reason": "elimination_planted",
+        "duration": 39.1,
+        "contact": 7.483,
+        "plant": "B",
+        "survivors": [
+          0,
+          1,
+          2
+        ],
+        "stalls": 0,
+        "tactics": "B"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 4,
+        "winner": "T",
+        "team": 0,
+        "reason": "elimination_planted",
+        "duration": 27,
+        "contact": 10.017,
+        "plant": "A",
+        "survivors": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "stalls": 0,
+        "tactics": "A"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 5,
+        "winner": "CT",
+        "team": 0,
+        "reason": "defused",
+        "duration": 37.617,
+        "contact": 7.483,
+        "plant": "B",
+        "survivors": [
+          0
+        ],
+        "stalls": 0,
+        "tactics": "B"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 6,
+        "winner": "T",
+        "team": 1,
+        "reason": "elimination_planted",
+        "duration": 28.933,
+        "contact": 7.483,
+        "plant": "B",
+        "survivors": [
+          6,
+          7,
+          9
+        ],
+        "stalls": 0,
+        "tactics": "B"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 7,
+        "winner": "T",
+        "team": 1,
+        "reason": "elimination_planted",
+        "duration": 27.433,
+        "contact": 10.017,
+        "plant": "A",
+        "survivors": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "stalls": 2,
+        "tactics": "A"
+      },
+      {
+        "seed": 131,
+        "preset": "B",
+        "round": 8,
+        "winner": "CT",
+        "team": 0,
+        "reason": "defused",
+        "duration": 38.7,
+        "contact": 7.483,
+        "plant": "B",
+        "survivors": [
+          0
+        ],
+        "stalls": 0,
+        "tactics": "B"
+      }
+    ]
+  }
+}

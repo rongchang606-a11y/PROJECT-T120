@@ -1,0 +1,16 @@
+{
+  "url": "https://project-t120-logistics.rongchang606.chatgpt.site",
+  "status": "succeeded",
+  "access": "public",
+  "verified": {
+    "method": "curl without cookies or authorization, inherited Cloud proxy",
+    "httpStatus": 200,
+    "htmlJsCssMatchLocal": true,
+    "sha256": {
+      "index.html": "52599794c325c47fa3dd33fdc4dcd06fe36cd1ac0be89571d2fa80fb98d0cf93",
+      "assets/index-C6W_TYJM.js": "11274366d8d4bc84b2f7e0b28cf908e65fdc7f3ca9d94a6b7920bac199ceaee7",
+      "assets/index-BNDJLiEC.css": "5abfb38e095eba4877bd46b096e4d83f1526f4bee39ec4653f78eee2bbea612c"
+    }
+  },
+  "releaseCommit": "110d163b6fadb003213080e9059bfc3bff13a5d0"
+}

@@ -1,0 +1,91 @@
+{
+  "chromium": "156.0.8078.79",
+  "input": "Playwright keyboard and mouse",
+  "build": {
+    "index.html": "52599794c325c47fa3dd33fdc4dcd06fe36cd1ac0be89571d2fa80fb98d0cf93",
+    "assets/index-C6W_TYJM.js": "11274366d8d4bc84b2f7e0b28cf908e65fdc7f3ca9d94a6b7920bac199ceaee7",
+    "assets/index-BNDJLiEC.css": "5abfb38e095eba4877bd46b096e4d83f1526f4bee39ec4653f78eee2bbea612c"
+  },
+  "entries": [
+    {
+      "filename": "vision-and-five-weapons.webm",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "speed": 1,
+      "details": {
+        "preset": "B",
+        "seed": 120,
+        "checkpoints": {
+          "blocked": 2.01,
+          "peek": 4.73,
+          "turned": 6.32
+        },
+        "weapons": {
+          "pistol": {
+            "t": 10.11,
+            "shots": 5
+          },
+          "smg": {
+            "t": 12.91,
+            "shots": 13
+          },
+          "rifle": {
+            "t": 15.61,
+            "shots": 9
+          },
+          "shotgun": {
+            "t": 18.39,
+            "shots": 2
+          },
+          "sniper": {
+            "t": 21.24,
+            "shots": 1
+          }
+        }
+      }
+    },
+    {
+      "filename": "team-command.webm",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "speed": 1,
+      "details": {
+        "preset": "B",
+        "command": "B",
+        "order": 6.36,
+        "reassigned": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "teammates": [
+          {
+            "slot": 1,
+            "distanceMoved": 8.64,
+            "modeAfter": "指令支援"
+          },
+          {
+            "slot": 2,
+            "distanceMoved": 14.83,
+            "modeAfter": "指令支援"
+          },
+          {
+            "slot": 3,
+            "distanceMoved": 15.67,
+            "modeAfter": "指令支援"
+          },
+          {
+            "slot": 4,
+            "distanceMoved": 13.6,
+            "modeAfter": "指令支援"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "map": [
+    72,
+    64
+  ],
+  "preset": "B",
+  "speed": 4.5,
+  "gates": {
+    "A": [
+      {
+        "gate": "A1",
+        "point": {
+          "x": 12,
+          "y": 28.6
+        },
+        "ct": 6.6,
+        "t": 9.21,
+        "ctLead": 2.61
+      },
+      {
+        "gate": "A2",
+        "point": {
+          "x": 22.7,
+          "y": 15
+        },
+        "ct": 2.67,
+        "t": 11.06,
+        "ctLead": 8.39
+      }
+    ],
+    "B": [
+      {
+        "gate": "B1",
+        "point": {
+          "x": 49,
+          "y": 27.5
+        },
+        "ct": 5.27,
+        "t": 9.11,
+        "ctLead": 3.84
+      },
+      {
+        "gate": "B2",
+        "point": {
+          "x": 56.5,
+          "y": 15.9
+        },
+        "ct": 4.4,
+        "t": 11.35,
+        "ctLead": 6.96
+      },
+      {
+        "gate": "B3",
+        "point": {
+          "x": 61.5,
+          "y": 23.8
+        },
+        "ct": 6.35,
+        "t": 8.95,
+        "ctLead": 2.61
+      }
+    ]
+  },
+  "defense": [
+    {
+      "side": "A",
+      "slot": 1,
+      "seconds": 4.98
+    },
+    {
+      "side": "A",
+      "slot": 2,
+      "seconds": 4.56
+    },
+    {
+      "side": "B",
+      "slot": 3,
+      "seconds": 4.3
+    },
+    {
+      "side": "B",
+      "slot": 4,
+      "seconds": 7.43
+    },
+    {
+      "side": "mid",
+      "slot": 5,
+      "seconds": 4.79
+    }
+  ],
+  "rotate": {
+    "meters": 46.19,
+    "seconds": 10.26
+  }
+}

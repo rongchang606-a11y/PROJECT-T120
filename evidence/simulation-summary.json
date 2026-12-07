@@ -1,0 +1,754 @@
+{
+  "primary": {
+    "rounds": 271,
+    "CT": 152,
+    "T": 119,
+    "meanSeconds": 34.41,
+    "plants": 219,
+    "defuse": 100,
+    "explosions": 4,
+    "firstContact": [
+      7.25,
+      8.48,
+      10.683
+    ],
+    "contact6to12": 271,
+    "reasons": {
+      "elimination_planted": 115,
+      "elimination": 52,
+      "defused": 100,
+      "exploded": 4
+    },
+    "reroutes": 124,
+    "roundsWithExtendedReroutes": 0,
+    "anomalies": 0
+  },
+  "variants": {
+    "A": {
+      "rounds": 91,
+      "CT": 57,
+      "T": 34,
+      "meanSeconds": 36.4,
+      "plants": 75,
+      "defuse": 41,
+      "explosions": 3,
+      "firstContact": [
+        7.6,
+        8.86,
+        10.683
+      ],
+      "contact6to12": 91,
+      "reasons": {
+        "elimination_planted": 31,
+        "elimination": 16,
+        "defused": 41,
+        "exploded": 3
+      },
+      "reroutes": 22,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "B": {
+      "rounds": 89,
+      "CT": 54,
+      "T": 35,
+      "meanSeconds": 34.9,
+      "plants": 74,
+      "defuse": 39,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.59,
+        10.017
+      ],
+      "contact6to12": 89,
+      "reasons": {
+        "defused": 39,
+        "elimination_planted": 35,
+        "elimination": 15
+      },
+      "reroutes": 35,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "C": {
+      "rounds": 91,
+      "CT": 41,
+      "T": 50,
+      "meanSeconds": 31.94,
+      "plants": 70,
+      "defuse": 20,
+      "explosions": 1,
+      "firstContact": [
+        7.25,
+        7.97,
+        9.35
+      ],
+      "contact6to12": 91,
+      "reasons": {
+        "elimination": 21,
+        "defused": 20,
+        "elimination_planted": 49,
+        "exploded": 1
+      },
+      "reroutes": 67,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/B": {
+      "rounds": 48,
+      "CT": 30,
+      "T": 18,
+      "meanSeconds": 36.71,
+      "plants": 43,
+      "defuse": 25,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.7,
+        10.017
+      ],
+      "contact6to12": 48,
+      "reasons": {
+        "defused": 25,
+        "elimination_planted": 18,
+        "elimination": 5
+      },
+      "reroutes": 23,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/speed-A": {
+      "rounds": 49,
+      "CT": 26,
+      "T": 23,
+      "meanSeconds": 35.41,
+      "plants": 38,
+      "defuse": 15,
+      "explosions": 0,
+      "firstContact": [
+        7.6,
+        8.97,
+        10.683
+      ],
+      "contact6to12": 49,
+      "reasons": {
+        "defused": 15,
+        "elimination": 11,
+        "elimination_planted": 23
+      },
+      "reroutes": 12,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/rifle-A": {
+      "rounds": 45,
+      "CT": 29,
+      "T": 16,
+      "meanSeconds": 35.17,
+      "plants": 40,
+      "defuse": 24,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.72,
+        10.017
+      ],
+      "contact6to12": 45,
+      "reasons": {
+        "defused": 24,
+        "elimination_planted": 16,
+        "elimination": 5
+      },
+      "reroutes": 15,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/movement-A": {
+      "rounds": 47,
+      "CT": 27,
+      "T": 20,
+      "meanSeconds": 35.67,
+      "plants": 39,
+      "defuse": 19,
+      "explosions": 0,
+      "firstContact": [
+        7.483,
+        8.88,
+        10.017
+      ],
+      "contact6to12": 47,
+      "reasons": {
+        "defused": 19,
+        "elimination": 8,
+        "elimination_planted": 20
+      },
+      "reroutes": 15,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    },
+    "control/ai-A": {
+      "rounds": 46,
+      "CT": 24,
+      "T": 22,
+      "meanSeconds": 33.81,
+      "plants": 41,
+      "defuse": 19,
+      "explosions": 1,
+      "firstContact": [
+        7.483,
+        8.58,
+        10.017
+      ],
+      "contact6to12": 46,
+      "reasons": {
+        "defused": 19,
+        "elimination_planted": 21,
+        "elimination": 5,
+        "exploded": 1
+      },
+      "reroutes": 12,
+      "roundsWithExtendedReroutes": 0,
+      "anomalies": 0
+    }
+  },
+  "ttk": {
+    "A": 0.26666666666666666,
+    "B": 0.5333333333333333,
+    "C": 0.9302325581395349
+  },
+  "bench": {
+    "steps": 1270722,
+    "elapsedMs": 25790.9,
+    "perMatch": [
+      {
+        "variant": "A",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 20750,
+        "ms": 933.6,
+        "rounds": 8
+      },
+      {
+        "variant": "A",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 17781,
+        "ms": 433.4,
+        "rounds": 7
+      },
+      {
+        "variant": "A",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 24227,
+        "ms": 695.2,
+        "rounds": 9
+      },
+      {
+        "variant": "A",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 21292,
+        "ms": 431.3,
+        "rounds": 9
+      },
+      {
+        "variant": "A",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 18365,
+        "ms": 300.8,
+        "rounds": 7
+      },
+      {
+        "variant": "A",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 22956,
+        "ms": 416.1,
+        "rounds": 9
+      },
+      {
+        "variant": "A",
+        "seed": 17126,
+        "startSide": "CT",
+        "steps": 20365,
+        "ms": 344.5,
+        "rounds": 8
+      },
+      {
+        "variant": "A",
+        "seed": 17127,
+        "startSide": "T",
+        "steps": 19715,
+        "ms": 315.1,
+        "rounds": 7
+      },
+      {
+        "variant": "A",
+        "seed": 17128,
+        "startSide": "CT",
+        "steps": 14185,
+        "ms": 274.6,
+        "rounds": 6
+      },
+      {
+        "variant": "A",
+        "seed": 17129,
+        "startSide": "T",
+        "steps": 16412,
+        "ms": 393.2,
+        "rounds": 6
+      },
+      {
+        "variant": "A",
+        "seed": 17130,
+        "startSide": "CT",
+        "steps": 23112,
+        "ms": 431.4,
+        "rounds": 8
+      },
+      {
+        "variant": "A",
+        "seed": 17131,
+        "startSide": "T",
+        "steps": 17779,
+        "ms": 282.4,
+        "rounds": 7
+      },
+      {
+        "variant": "B",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 17181,
+        "ms": 312.8,
+        "rounds": 7
+      },
+      {
+        "variant": "B",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 27554,
+        "ms": 475.3,
+        "rounds": 9
+      },
+      {
+        "variant": "B",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 23575,
+        "ms": 450.6,
+        "rounds": 9
+      },
+      {
+        "variant": "B",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 20885,
+        "ms": 368.1,
+        "rounds": 8
+      },
+      {
+        "variant": "B",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 18107,
+        "ms": 313.6,
+        "rounds": 7
+      },
+      {
+        "variant": "B",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 18574,
+        "ms": 351,
+        "rounds": 8
+      },
+      {
+        "variant": "B",
+        "seed": 17126,
+        "startSide": "CT",
+        "steps": 15690,
+        "ms": 300.7,
+        "rounds": 8
+      },
+      {
+        "variant": "B",
+        "seed": 17127,
+        "startSide": "T",
+        "steps": 11843,
+        "ms": 231.4,
+        "rounds": 5
+      },
+      {
+        "variant": "B",
+        "seed": 17128,
+        "startSide": "CT",
+        "steps": 13985,
+        "ms": 254.5,
+        "rounds": 6
+      },
+      {
+        "variant": "B",
+        "seed": 17129,
+        "startSide": "T",
+        "steps": 21709,
+        "ms": 378.2,
+        "rounds": 8
+      },
+      {
+        "variant": "B",
+        "seed": 17130,
+        "startSide": "CT",
+        "steps": 13158,
+        "ms": 257.4,
+        "rounds": 6
+      },
+      {
+        "variant": "B",
+        "seed": 17131,
+        "startSide": "T",
+        "steps": 21510,
+        "ms": 372.5,
+        "rounds": 8
+      },
+      {
+        "variant": "C",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 13006,
+        "ms": 286.4,
+        "rounds": 6
+      },
+      {
+        "variant": "C",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 19600,
+        "ms": 657,
+        "rounds": 8
+      },
+      {
+        "variant": "C",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 18796,
+        "ms": 401.1,
+        "rounds": 8
+      },
+      {
+        "variant": "C",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 22465,
+        "ms": 387.6,
+        "rounds": 9
+      },
+      {
+        "variant": "C",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 13931,
+        "ms": 314.8,
+        "rounds": 7
+      },
+      {
+        "variant": "C",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 15115,
+        "ms": 328.3,
+        "rounds": 7
+      },
+      {
+        "variant": "C",
+        "seed": 17126,
+        "startSide": "CT",
+        "steps": 17380,
+        "ms": 385.7,
+        "rounds": 7
+      },
+      {
+        "variant": "C",
+        "seed": 17127,
+        "startSide": "T",
+        "steps": 17590,
+        "ms": 356.9,
+        "rounds": 7
+      },
+      {
+        "variant": "C",
+        "seed": 17128,
+        "startSide": "CT",
+        "steps": 18299,
+        "ms": 369.8,
+        "rounds": 8
+      },
+      {
+        "variant": "C",
+        "seed": 17129,
+        "startSide": "T",
+        "steps": 19213,
+        "ms": 380.6,
+        "rounds": 8
+      },
+      {
+        "variant": "C",
+        "seed": 17130,
+        "startSide": "CT",
+        "steps": 19194,
+        "ms": 433.2,
+        "rounds": 9
+      },
+      {
+        "variant": "C",
+        "seed": 17131,
+        "startSide": "T",
+        "steps": 18018,
+        "ms": 344.1,
+        "rounds": 7
+      },
+      {
+        "variant": "control/B",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 17181,
+        "ms": 312.4,
+        "rounds": 7
+      },
+      {
+        "variant": "control/B",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 27554,
+        "ms": 494,
+        "rounds": 9
+      },
+      {
+        "variant": "control/B",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 23575,
+        "ms": 489.3,
+        "rounds": 9
+      },
+      {
+        "variant": "control/B",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 20885,
+        "ms": 392.8,
+        "rounds": 8
+      },
+      {
+        "variant": "control/B",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 18107,
+        "ms": 337.7,
+        "rounds": 7
+      },
+      {
+        "variant": "control/B",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 18574,
+        "ms": 388.4,
+        "rounds": 8
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 21074,
+        "ms": 447.9,
+        "rounds": 8
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 18548,
+        "ms": 441.3,
+        "rounds": 7
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 23751,
+        "ms": 535.2,
+        "rounds": 9
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 16941,
+        "ms": 333.6,
+        "rounds": 7
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 19910,
+        "ms": 434.9,
+        "rounds": 9
+      },
+      {
+        "variant": "control/speed-A",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 24454,
+        "ms": 448.1,
+        "rounds": 9
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 24891,
+        "ms": 436.9,
+        "rounds": 9
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 18972,
+        "ms": 332.2,
+        "rounds": 7
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 18610,
+        "ms": 330.1,
+        "rounds": 7
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 10077,
+        "ms": 225.8,
+        "rounds": 5
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 18149,
+        "ms": 373.8,
+        "rounds": 8
+      },
+      {
+        "variant": "control/rifle-A",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 23173,
+        "ms": 433.4,
+        "rounds": 9
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 22639,
+        "ms": 462.9,
+        "rounds": 9
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 19504,
+        "ms": 393.8,
+        "rounds": 7
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 19897,
+        "ms": 435.3,
+        "rounds": 8
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 20947,
+        "ms": 486,
+        "rounds": 9
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 20936,
+        "ms": 406.6,
+        "rounds": 8
+      },
+      {
+        "variant": "control/movement-A",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 16408,
+        "ms": 313.3,
+        "rounds": 6
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17120,
+        "startSide": "CT",
+        "steps": 19554,
+        "ms": 390,
+        "rounds": 8
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17121,
+        "startSide": "T",
+        "steps": 13608,
+        "ms": 252.7,
+        "rounds": 6
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17122,
+        "startSide": "CT",
+        "steps": 20649,
+        "ms": 390.3,
+        "rounds": 9
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17123,
+        "startSide": "T",
+        "steps": 21548,
+        "ms": 372.1,
+        "rounds": 8
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17124,
+        "startSide": "CT",
+        "steps": 15801,
+        "ms": 296.3,
+        "rounds": 6
+      },
+      {
+        "variant": "control/ai-A",
+        "seed": 17125,
+        "startSide": "T",
+        "steps": 21488,
+        "ms": 423.2,
+        "rounds": 9
+      }
+    ]
+  }
+}
