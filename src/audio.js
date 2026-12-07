@@ -1,9 +1,10 @@
 import { angle, clamp, dist, wrap } from './geometry.js'
 import { soundBearing } from './intel.js'
+import { PROFILES } from './feedback.js'
 
 const pitch={pistol:128,smg:176,rifle:91,shotgun:52,sniper:39}
 export class Sound {
-  constructor(){this.enabled=true;this.seen=0}
+  constructor({enhanced=false}={}){this.enabled=true;this.seen=0;this.enhanced=enhanced}
   unlock() {
     if(!this.ctx) {
       const Audio=window.AudioContext||window.webkitAudioContext
@@ -66,13 +67,21 @@ export class Sound {
         const pan=own?0:Math.sin(wrap(direction-observer.angle))
         const gain=own?1:hint?.gain??Math.max(.12,1-d/28)*.65
         if(e.type==='shot'){
-          this.burst(pan,gain*.19,.19,pitch[e.weapon])
-          this.burst(pan,gain*.095,.11,pitch[e.weapon],false)
+          const profile=this.enhanced&&PROFILES[e.weapon]
+          if(profile){
+            this.burst(pan,gain*.18,profile.noise,profile.hz)
+            this.burst(pan,gain*.08,profile.body,profile.hz,false)
+            if(own)this.burst(0,.025,.036,260,false)
+          }else{
+            this.burst(pan,gain*.19,.19,pitch[e.weapon])
+            this.burst(pan,gain*.095,.11,pitch[e.weapon],false)
+          }
         } else this.burst(pan,gain*(own?.026:.065),.08,37)
         if(hint&&(e.type==='shot'||this.hint?.type!=='shot'||game.time-this.hint.at>.65))this.hint=hint
       }
       if(e.actor===observer.id&&e.type==='reload')this.burst(0,.055,.14,173)
       if(e.actor===observer.id&&e.type==='dry')this.burst(0,.05,.08,103)
+      if(this.enhanced&&e.actor===observer.id&&e.type==='hit')this.burst(0,.035,.045,425,false)
       if(e.actor===observer.id&&e.type==='kill')this.burst(0,.055,.24,711,false)
       if(e.target===observer.id&&e.type==='hit')this.burst(0,.07,.12,52,false)
       if(e.type==='plant')this.burst(0,.065,.18,510,false)

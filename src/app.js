@@ -2,7 +2,7 @@ import './style.css'
 import './touch.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
-import { camera, dist } from './geometry.js'
+import { camera, dist, visible } from './geometry.js'
 import { range } from './map.js'
 import { SPACES,SPACE_LABELS } from './spaces.js'
 import { canInteract, planted } from './objective.js'
@@ -20,7 +20,10 @@ const play=$('play')
 const stage=$('stage')
 const field=$('field')
 const renderer=new Renderer(field,$('radar'),$('brief-map'))
-const sound=new Sound()
+const query=new URLSearchParams(location.search)
+const p0=query.has('p0')
+const enhanced=!p0&&query.get('feedback')!=='base'
+const sound=new Sound({enhanced})
 const input=new KeyboardMouse(field,()=>Boolean(document.querySelector('dialog[open]'))||!$('commands').hidden||!$('scoreboard').hidden)
 const touchMode=matchMedia('(pointer:coarse)').matches
 const portrait=matchMedia('(orientation:portrait)')
@@ -30,8 +33,6 @@ const debug={omni:false,paths:false,states:false}
 const reasons={defused:'装置已拆除',exploded:'装置已引爆',elimination_planted:'CT 全员阵亡 / 装置已安装',elimination:'敌方全员阵亡',time:'进攻时间耗尽'}
 const bombNames={unplanted:'装置待命',carried:'装置携带中',dropped:'装置掉落',planting:'安装中',planted:'装置已安装',defusing:'拆除中',defused:'已拆除',exploded:'已引爆'}
 let settings=config('B')
-const query=new URLSearchParams(location.search)
-const p0=query.has('p0')
 document.body.classList.toggle('research-p0',p0)
 const requestedSpace=query.get(p0?'p0':'space')
 const defaultSpace='C'
@@ -428,9 +429,10 @@ function repaint(t){
       renderer.resolutionScale=touch.options.renderScale
     }
     const pointer=touch?touch.pointer(game.player,playable&&!paused):{...input.pointer,active:input.pointer.active&&playable}
-    const presentation=touch?{view:camera(a,game.map,mobileZoom,viewOptions),shade:'#10191f88'}:undefined
+    const presentation=touch?{view:camera(a,game.map,mobileZoom,viewOptions),shade:'#10191f88',enhanced}:{enhanced}
     renderer.draw(game,a,debug,pointer,presentation)
-    if(!paused)sound.process(game,a)
+    if(!paused)sound.process(game,a,enhanced?e=>
+      !(e.actor===a.id&&['hit','kill'].includes(e.type)&&e.target!==a.id)||visible(a,e,game.map,game.config.fov,renderer.view):undefined)
     if(t>nextHud||game.time<lastHud){
       refreshHud(a)
       lastHud=game.time
@@ -448,6 +450,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({map:game.map.space??game.map.id,phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
+    state:()=>game&&({map:game.map.space??game.map.id,enhanced,phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
   }
 }

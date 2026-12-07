@@ -3,6 +3,7 @@ import { camera, dist, direction, random, visibilityPolygon, visible } from './g
 import { depot } from './map.js'
 import { planted } from './objective.js'
 import { tracks } from './intel.js'
+import { PROFILES, feedbackSignals, drawFeedback } from './feedback.js'
 
 function pathShape(g,list) {
   g.beginPath()
@@ -29,9 +30,11 @@ function objectiveMarker(g,x,y,time,site){
   if(site){g.fillStyle='#f1a85d';g.fillRect(-.1,-.1,.2,.2)}
   g.restore()
 }
-function eventPaint(g,e,t,sourceAllowed,pointAllowed,bodyAllowed){
+function eventPaint(g,e,t,sourceAllowed,pointAllowed,bodyAllowed,enhanced){
   const age=t-e.t
   if(e.type!=='shot'||age>.23||!sourceAllowed(e)) return
+  const profile=enhanced&&PROFILES[e.weapon]
+  const traceLife=profile?.life??.093
   g.save()
   for(const [i,ray] of e.rays.entries()){
     const concealed=ray.hit&&!bodyAllowed(ray.target)
@@ -39,12 +42,12 @@ function eventPaint(g,e,t,sourceAllowed,pointAllowed,bodyAllowed){
     const ey=concealed?ray.clearY:ray.ey
     const x=concealed?e.muzzle.x:ray.x
     const y=concealed?e.muzzle.y:ray.y
-    if(age<.093){
+    if(age<traceLife){
       const line=g.createLinearGradient(x,y,ex+1e-5,ey)
       line.addColorStop(0,'#ffcf8730')
-      line.addColorStop(.78,'#ffe9a4c7')
+      line.addColorStop(.78,profile?.trace??'#ffe9a4c7')
       line.addColorStop(1,'#fff4cf')
-      g.globalAlpha=(1-age/.095)*(i? .66:1)
+      g.globalAlpha=(1-age/(traceLife+.002))*(profile?(i?.54:.90):(i?.66:1))
       g.strokeStyle=line
       g.lineWidth=i?.023:.048
       g.beginPath();g.moveTo(x,y);g.lineTo(ex,ey);g.stroke()
@@ -62,10 +65,11 @@ function eventPaint(g,e,t,sourceAllowed,pointAllowed,bodyAllowed){
     }
   }
   if(age<.066 && pointAllowed(e.muzzle)){
-    const flash=g.createRadialGradient(e.muzzle.x,e.muzzle.y,0,e.muzzle.x,e.muzzle.y,.66)
+    const flashSize=profile?.flash??.66
+    const flash=g.createRadialGradient(e.muzzle.x,e.muzzle.y,0,e.muzzle.x,e.muzzle.y,flashSize)
     flash.addColorStop(0,'#fffac8');flash.addColorStop(.3,'#ffb75fb8');flash.addColorStop(1,'#ed934100')
     g.globalAlpha=1-age/.067
-    g.fillStyle=flash;g.beginPath();g.arc(e.muzzle.x,e.muzzle.y,.66,0,Math.PI*2);g.fill()
+    g.fillStyle=flash;g.beginPath();g.arc(e.muzzle.x,e.muzzle.y,flashSize,0,Math.PI*2);g.fill()
     g.translate(e.muzzle.x,e.muzzle.y);g.rotate(e.aim)
     g.fillStyle='#fff4b9'
     pathShape(g,[{x:-.15,y:0},{x:.29,y:-.11},{x:.53,y:0},{x:.12,y:.1}]);g.fill()
@@ -180,7 +184,7 @@ export class Renderer {
       eventPaint(g,e,game.time,event=>event.side===observer.side||see(event),see,id=>{
         const a=game.actors[id]
         return a&&(a.side===observer.side||see(a))
-      })
+      },presentation.enhanced)
     }
     g.restore()
     const aim=pointer?.world??sample?.point
@@ -189,7 +193,7 @@ export class Renderer {
       const hit=game.events.some(e=>e.type==='hit'&&e.actor===player.id&&game.time-e.t<.12&&see(e))
       g.strokeStyle=hit?'#ffb678':'#eff4e6'
       g.lineWidth=1.25/scale
-      const gap=pointer.focus?.105:.17
+      const gap=(pointer.focus?.105:.17)+(presentation.enhanced?Math.min(.09,player.recoil*.3):0)
       const length=.17
       g.beginPath()
       for(const v of [[1,0],[-1,0],[0,1],[0,-1]]){
@@ -197,6 +201,7 @@ export class Renderer {
       g.stroke();g.fillStyle=g.strokeStyle;g.fillRect(aim.x-.026,aim.y-.026,.052,.052)
       }
     }
+    if(presentation.enhanced)drawFeedback(g,feedbackSignals(game,observer,see),pointer?.active?aim:null,scale,w,h)
     if(presentation.radar!==false)this.drawRadar(game,observer,debug)
   }
   drawRadar(game,observer,debug){
