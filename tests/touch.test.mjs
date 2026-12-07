@@ -37,3 +37,29 @@ test('analog share scales core movement and leaves keyboard speed and heading in
   for(let i=0;i<30;i++)g.step({x:1,y:1})
   near(dist(next,g.player),4.5*.5)
 })
+
+test('human and AI competing for the same device use one core operator',()=>{
+  for(const side of ['T','CT']){
+    const g=new Game({side})
+    g.startCombat()
+    const pin=g.map.sites.A.pin
+    const [p,ally]=g.actors
+    Object.assign(p,pin)
+    Object.assign(ally,{x:pin.x+.65,y:pin.y})
+    ally.bot.nextSense=Infinity
+    Object.assign(g.bomb,{
+      state:side==='T'?'dropped':'planted',carrier:null,site:'A',position:{x:pin.x+.35,y:pin.y},
+      operator:null,deadline:side==='CT'?35:null
+    })
+    g.step({interact:true})
+    if(side==='T'){
+      assert.equal(ally.bot.mode,'拾取装置')
+      assert.equal(g.bomb.carrier,p.id)
+      assert.equal(g.events.filter(e=>e.type==='pickup').length,1)
+    }else{
+      assert.equal(ally.bot.mode,'拆除装置')
+      assert.equal(g.bomb.operator,p.id)
+      assert.ok(g.bomb.progress>0)
+    }
+  }
+})

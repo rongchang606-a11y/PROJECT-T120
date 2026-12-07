@@ -1,0 +1,12 @@
+
+> project-t120@0.1.0 test:browser
+> node scripts/browser.mjs
+
+pass 菜单、配置与独立射击场
+pass 键鼠移动、挡弹、射击、换弹中断和切枪
+pass 实验场换狙击枪与精确瞄准击杀
+pass 三预设、显式调试、战术指令无误射、战绩和暂停
+pass 浏览器采样时段
+pass 生产构建完整浏览器对局、第四回合换边、完赛与重开
+pass 窄屏菜单与浏览器错误检查
+pass 单文件 HTML 通过 HTTP 运行且无独立资产请求

@@ -14,3 +14,5 @@ npm test
 变更文件为 src/input.js、src/game.js、src/intel.js、src/render.js、src/app.js 与本目录。 [既有测试日志](tests.log)
 
 复验建议是急转时核对权威射线与交火画面，重点关注靠鼠标中心死区和地图夹持的切换感。本卡仍待独立审查及用户体验。
+
+联合构建在 PC Chromium 录制了四次快速点击转向。测试在射击发出时同时采集权威照准快照，后来一帧样本另存，便于区分两次不同的时刻。 [画面](../../r05/p01/evidence/pc-aim.png) · [录屏](../../r05/p01/evidence/pc-aim.webm) · [逐枪数据](../../r05/p01/evidence/combat-browser.json)
