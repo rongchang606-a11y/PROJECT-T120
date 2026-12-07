@@ -86,11 +86,12 @@ export function slide(p, dx, dy, radius, map) {
     }
   }
 }
-export function camera(observer, map, zoom = 1) {
-  const w = 40 / zoom
-  const h = 22.5 / zoom
-  const head = direction(observer.angle)
-  const lead = Math.min(3, h * .19)
+export function camera(observer, map, zoom = 1, options) {
+  const aspect=options?.aspect
+  const h = aspect ? Math.min(22.5/zoom,map.w/aspect,map.h) : 22.5/zoom
+  const w = aspect ? h*aspect : 40/zoom
+  const lead = options?.followHeading===false ? 0 : Math.min(3, h * .19)
+  const head = lead ? direction(observer.angle) : {x:0,y:0}
   const minX = Math.min(w/2, map.w/2)
   const minY = Math.min(h/2, map.h/2)
   const x = clamp(observer.x + head.x * lead,minX,map.w-minX)

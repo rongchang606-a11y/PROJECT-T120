@@ -5,7 +5,8 @@
 .touch-mode .hero-actions button,.touch-mode .nav-item,
 .touch-mode .select-grid button,.touch-mode dialog .square {min-height:44px}
 .touch-mode dialog .square {min-width:44px}
-.touch-mode.playing {overflow:hidden;overscroll-behavior:none;min-width:0}
+html:has(body.touch-mode.playing),.touch-mode.playing {overflow:hidden;overscroll-behavior:none}
+.touch-mode.playing {min-width:0}
 .touch-mode.playing .masthead,.touch-mode #play .game-bottom {display:none}
 .touch-mode.playing .shell {margin:0;padding:0;width:auto}
 .touch-mode #play {
@@ -14,22 +15,27 @@
   --safe-bottom:env(safe-area-inset-bottom,0px);
   --safe-left:env(safe-area-inset-left,0px);
   position:fixed;
-  inset:var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
-  padding-top:38px;
-  display:grid;
-  place-items:center;
+  left:0;
+  top:0;
+  width:var(--mobile-vw,100dvw);
+  height:var(--mobile-vh,100dvh);
+  overflow:hidden;
   overscroll-behavior:none;
   touch-action:none;
   user-select:none;
   background:#0b1114;
 }
 .touch-mode #play .stage {
-  width:min(100%, calc((100dvh - var(--safe-top) - var(--safe-bottom) - 38px)*16 / 9));
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  aspect-ratio:auto;
   border:0;
 }
 .touch-mode .play-top {
   position:absolute;
-  inset:0 8px auto;
+  inset:var(--safe-top) calc(var(--safe-right) + 8px) auto calc(var(--safe-left) + 12px);
   min-height:38px;
   z-index:5;
 }
@@ -42,10 +48,17 @@
   min-height:44px;
   padding:0 5px;
 }
-.touch-mode #play .radar {width:clamp(64px,12cqw,112px)}
+.touch-mode #play .radar {
+  width:clamp(64px,12cqw,112px);
+  top:calc(var(--safe-top) + 47px);
+  left:calc(var(--safe-left) + 10px)
+}
+.touch-mode #play .score {top:calc(var(--safe-top) + 45px)}
+.touch-mode #play .killfeed {top:calc(var(--safe-top) + 48px);right:calc(var(--safe-right) + 10px)}
 .touch-mode #play .radar-bottom span:first-child,.touch-mode #play .slots {display:none}
-.touch-mode #play .health {left:max(1.65%, calc(102px - (100dvw - 100cqw) / 2))}
-.touch-mode #play .ammo {right:max(1.65%, calc(174px - (100dvw - 100cqw) / 2))}
+.touch-mode #play .health {left:calc(var(--safe-left) + 116px);bottom:calc(var(--safe-bottom) + 10px)}
+.touch-mode #play .ammo {right:calc(var(--safe-right) + 177px);bottom:calc(var(--safe-bottom) + 10px)}
+.touch-mode #play .mid-info {bottom:calc(var(--safe-bottom) + 79px)}
 .touch-mode #play .phase-box button {min-height:44px}
 .touch-mode #touch-layer {
   display:block;
@@ -74,8 +87,8 @@
   border-color:#ffd1a1;
 }
 #touch-layer #touch-stick {
-  left:14px;
-  bottom:17px;
+  left:calc(var(--safe-left) + 14px);
+  bottom:calc(var(--safe-bottom) + 17px);
   width:var(--stick-size);
   aspect-ratio:1;
   border-radius:50%;
@@ -88,25 +101,43 @@
   border-radius:50%;
   background:#80abb681;
   border:1px solid #bdd8dd;
-  transform:translate(var(--stick-x,0),var(--stick-y,0));
+  transform:translate(calc(var(--stick-x,0px) * .65),calc(var(--stick-y,0px) * .65));
   pointer-events:none;
 }
 #touch-layer #touch-fire {
-  right:14px;
-  bottom:19px;
+  right:calc(var(--safe-right) + 14px);
+  bottom:calc(var(--safe-bottom) + 19px);
   width:var(--fire-size);
   aspect-ratio:1;
   border-radius:50%;
-  background:#3d2620e8;
+  background:#36241ee8;
   border:2px solid #ffc29e;
+  box-shadow:inset 0 0 0 6px #ffc29e26;
 }
-#touch-layer.firing #touch-fire {background:#995533}
-#touch-focus {right:16px;bottom:calc(27px + var(--fire-size))}
-#touch-reload {right:calc(22px + var(--fire-size));bottom:18px}
-#touch-slot {right:calc(22px + var(--fire-size));bottom:68px}
+#touch-fire i {
+  width:40%;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#99644b;
+  border:1px solid #ffe0c1;
+  transform:translate(var(--fire-x,0px),var(--fire-y,0px));
+  pointer-events:none;
+}
+#touch-fire span {
+  position:absolute;
+  bottom:9%;
+  pointer-events:none;
+  text-shadow:0 1px 4px #150d0b;
+
+}
+#touch-layer.firing #touch-fire {background:#834a34}
+#touch-layer.firing #touch-fire i {background:#f3a777}
+#touch-focus {right:calc(var(--safe-right) + 16px);bottom:calc(var(--safe-bottom) + 27px + var(--fire-size))}
+#touch-reload {right:calc(var(--safe-right) + 22px + var(--fire-size));bottom:calc(var(--safe-bottom) + 18px)}
+#touch-slot {right:calc(var(--safe-right) + 22px + var(--fire-size));bottom:calc(var(--safe-bottom) + 68px)}
 #touch-layer #touch-interact {
-  right:calc(72px + var(--fire-size));
-  bottom:72px;
+  right:calc(var(--safe-right) + 73px + var(--fire-size));
+  bottom:calc(var(--safe-bottom) + 72px);
   color:#ffd5a2;
   border-color:#ffc28f;
 }
@@ -115,14 +146,16 @@
 #touch-options input {grid-column:1/-1;width:100%;min-width:0;accent-color:var(--accent)}
 #touch-options output {font-family:var(--mono);color:var(--accent)}
 #touch-settings p {font-size:13px}
+.fullscreen-row {display:flex;gap:10px;align-items:center;margin:12px 0}
+.fullscreen-row button {flex-shrink:0}
+#fullscreen-status {color:var(--muted);font-size:12px}
 #touch-settings .action-row {display:flex;justify-content:space-between;gap:8px}
 @media (orientation:portrait) {
-  .touch-mode #play {grid-template-rows:1fr}
   .touch-mode #touch-rotate {
     display:grid;
     position:absolute;
     z-index:6;
-    inset:48px 0 0;
+    inset:calc(var(--safe-top) + 48px) 0 0;
     background:#10191aec;
     align-content:center;
     justify-items:center;

@@ -2,14 +2,16 @@ import './style.css'
 import './touch.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
-import { dist } from './geometry.js'
+import { camera, dist } from './geometry.js'
 import { depot,range } from './map.js'
 import { canInteract, planted } from './objective.js'
 import { gunOf } from './combat.js'
 import { Renderer } from './render.js'
 import { Sound } from './audio.js'
 import { KeyboardMouse } from './input.js'
-import { TouchControls, TOUCH_DEFAULTS } from './touch.js'
+import { TOUCH_DEFAULTS } from './touch.js'
+import { CombatTouch, MOBILE_FIRE_DEFAULTS } from './combat-touch.js'
+import { bindMobileViewport } from './mobile-viewport.js'
 
 const $ = id=>document.getElementById(id)
 const menu=$('menu')
@@ -21,7 +23,7 @@ const sound=new Sound()
 const input=new KeyboardMouse(field,()=>Boolean(document.querySelector('dialog[open]'))||!$('commands').hidden||!$('scoreboard').hidden)
 const touchMode=matchMedia('(pointer:coarse)').matches
 const portrait=matchMedia('(orientation:portrait)')
-const touch=touchMode?new TouchControls(play,input.blocked):null
+const touch=touchMode?new CombatTouch(play,input.blocked):null
 document.body.classList.toggle('touch-mode',touchMode)
 const debug={omni:false,paths:false,states:false}
 const reasons={defused:'装置已拆除',exploded:'装置已引爆',elimination_planted:'CT 全员阵亡 / 装置已安装',elimination:'敌方全员阵亡',time:'进攻时间耗尽'}
@@ -316,10 +318,10 @@ $('sound-toggle').onclick=()=>{
 }
 if(touch){
   const controls=[
-    ['sensitivity','转向灵敏度',.45,1.8,.05],['turnDeadZone','转向死区 (px)',0,8,1],
-    ['verticalTurn','纵向转向权重',0,.35,.05],['radius','摇杆半径 (px)',26,49,1],
-    ['moveDeadZone','摇杆死区',.04,.30,.02],['moveSensitivity','摇杆灵敏度',.6,1.6,.05],
-    ['fireSize','射击按钮 (px)',52,80,2],['opacity','控件透明度',.45,1,.01],
+    ['radius','移动摇杆半径 (px)',26,49,1],
+    ['moveDeadZone','移动摇杆死区',.04,.30,.02],['moveSensitivity','移动摇杆灵敏度',.6,1.6,.05],
+    ['fireSize','射击摇杆直径 (px)',72,106,2],['fireThreshold','射击摇杆启动阈值',.16,.44,.01],
+    ['opacity','控件透明度',.45,1,.01],
     ['renderScale','渲染分辨率',.55,1,.05]
   ]
   const options=$('touch-options')
@@ -335,11 +337,12 @@ if(touch){
     e.target.previousElementSibling.value=e.target.value
     touch.updateStyle()
   })
-  $('touch-defaults').onclick=()=>{Object.assign(touch.options,TOUCH_DEFAULTS);touch.updateStyle();drawTouchOptions()}
+  $('touch-defaults').onclick=()=>{Object.assign(touch.options,TOUCH_DEFAULTS,MOBILE_FIRE_DEFAULTS);touch.updateStyle();drawTouchOptions()}
   $('touch-settings-open').onclick=()=>dialog('touch-settings')
   $('touch-range').onclick=()=>dialog('lab')
   $('touch-next').onclick=()=>{focusIndex++;nextHud=0}
   portrait.addEventListener('change',()=>touch.clear())
+  bindMobileViewport(play,()=>touch.clear(),$('touch-fullscreen'),$('fullscreen-status'))
   drawTouchOptions()
 }
 for(const element of document.querySelectorAll('dialog'))element.addEventListener('close',()=>{input.clear();syncSelection()})
@@ -379,6 +382,7 @@ function repaint(t){
   frame=t
   if(game){
     const paused=!!document.querySelector('dialog[open]')||!!touch&&(portrait.matches||document.hidden)
+    const viewOptions=touch?{aspect:Math.max(1,field.clientWidth)/Math.max(1,field.clientHeight),followHeading:false}:undefined
     if(!paused){
       if(delta>.034) qaStats.long++
       qaStats.max=Math.max(qaStats.max,delta)
@@ -387,8 +391,8 @@ function repaint(t){
       while(accumulator+1e-9>=STEP){
         const p=game.player
         const active=p.alive&&game.phase==='live'&&!game.bots
-        const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p)):input.read(active)
-        game.step(action)
+        const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p),STEP):input.read(active)
+        game.step(action,STEP,viewOptions)
         if(touch&&active&&(!game.player.alive||game.phase!=='live'))touch.clear()
         accumulator-=STEP
         qaStats.steps++
@@ -402,7 +406,8 @@ function repaint(t){
       renderer.resolutionScale=touch.options.renderScale
     }
     const pointer=touch?touch.pointer(game.player,playable&&!paused):{...input.pointer,active:input.pointer.active&&playable}
-    renderer.draw(game,a,debug,pointer)
+    const presentation=touch?{view:camera(a,game.map,game.config.zoom,viewOptions),shade:'#10191f88'}:undefined
+    renderer.draw(game,a,debug,pointer,presentation)
     if(!paused)sound.process(game,a)
     if(t>nextHud||game.time<lastHud){
       refreshHud(a)

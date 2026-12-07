@@ -127,7 +127,7 @@ export class Game {
     const point=deadZone?offset(actor,direction(actor.angle),.5):projected
     this.aimSample={view,point,angle:actor.angle,deadZone,t:this.time}
   }
-  step(input={},dt=STEP) {
+  step(input={},dt=STEP,viewOptions) {
     this.time+=dt
     if (this.phase==='prep') {
       if (this.time+1e-7>=this.phaseEnd) this.startCombat()
@@ -184,7 +184,10 @@ export class Game {
       if(action.reload) reload(this,a)
     }
     this.samplePlayerAim(this.player.alive&&!this.bots?input.aimPointer:null)
-    if (this.player.alive&&!this.bots&&!range) observe(this,this.player,this.aimSample?.view)
+    if (this.player.alive&&!this.bots&&!range){
+      const view=this.aimSample?.view??(viewOptions&&camera(this.player,this.map,this.config.zoom,viewOptions))
+      observe(this,this.player,view)
+    }
     const intents=[]
     for (const a of this.actors) {
       if (!a.alive) continue

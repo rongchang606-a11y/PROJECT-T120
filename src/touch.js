@@ -96,11 +96,14 @@ export class TouchControls {
     this.interact.hidden=!context
     this.slotButton.textContent=slot===1?'主武器':'手枪'
   }
+  role(e,button) {
+    const rect=this.root.getBoundingClientRect()
+    return button?.dataset.touch??(!e.target.closest('button')&&e.clientX>=rect.left+rect.width*.5?'look':null)
+  }
   down(e) {
     if(e.pointerType!=='touch'||!this.active||this.blocked())return
     const button=e.target.closest('[data-touch]')
-    const rect=this.root.getBoundingClientRect()
-    const role=button?.dataset.touch??(!e.target.closest('button')&&e.clientX>=rect.left+rect.width*.5?'look':null)
+    const role=this.role(e,button)
     if(!role||this.has(role))return
     if(role==='interact'&&!this.context)return
     e.preventDefault()
@@ -108,6 +111,11 @@ export class TouchControls {
     const p={element,role,x:e.clientX,y:e.clientY,moving:false,pending:0,context:this.context}
     this.pointers.set(e.pointerId,p)
     element.setPointerCapture(e.pointerId)
+    this.press(p,e)
+    this.paint()
+  }
+  press(p,e) {
+    const {role,element}=p
     if(role==='stick'){
       const {left,top,width,height}=element.getBoundingClientRect()
       p.cx=left+width/2
@@ -119,7 +127,6 @@ export class TouchControls {
     if(role==='focus')this.focus=!this.focus
     if(role==='reload')this.reload=true
     if(role==='slot')this.slot=true
-    this.paint()
   }
   dragStick(p,e) {
     const {radius,moveDeadZone,moveSensitivity}=this.options

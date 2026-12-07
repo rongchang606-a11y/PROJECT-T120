@@ -76,7 +76,7 @@
         </div>
         <div id="touch-layer" hidden aria-label="战斗触控">
           <button id="touch-stick" data-touch="stick" aria-label="移动摇杆"><i></i></button>
-          <button id="touch-fire" data-touch="fire" aria-label="射击，支持拖动转向">射击</button>
+          <button id="touch-fire" data-touch="fire" aria-label="射击摇杆，向目标方向拨动"><i></i><span>射击</span></button>
           <button id="touch-reload" data-touch="reload">换弹</button>
           <button id="touch-focus" data-touch="focus" aria-pressed="false">精瞄</button>
           <button id="touch-slot" data-touch="slot">手枪</button>
@@ -116,8 +116,9 @@
     <dialog id="touch-settings"><div class="dialog-content">
       <div class="dialog-top"><span>移动 Web / 触控候选</span><button class="square close" type="button" aria-label="关闭">×</button></div>
       <h2>触控设置</h2>
-      <p>左侧摇杆移动，右侧横拖转向。按住射击键并拖动可同时瞄准和开火。装置按钮出现时轻点拾取，长按安装或拆除。</p>
+      <p>左摇杆移动，视野随行走方向转动。向目标方向拨动右摇杆即可开火，左手仍可侧移或后撤。松开右摇杆停止射击。装置按钮出现时轻点拾取，长按安装或拆除。</p>
       <div id="touch-options"></div>
+      <div class="fullscreen-row"><button type="button" id="touch-fullscreen" class="secondary" aria-pressed="false">进入全屏</button><span id="fullscreen-status" role="status"></span></div>
       <div class="action-row"><button type="button" id="touch-defaults" class="secondary">恢复默认</button><button type="button" class="primary close">返回</button></div>
     </div></dialog>
     <dialog id="pause"><div class="dialog-content narrow">
