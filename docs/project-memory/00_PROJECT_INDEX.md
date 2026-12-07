@@ -9,8 +9,8 @@ PROJECT T120 是 PC Web 2D 横屏俯视角轻战术竞技射击项目。玩家�
 | 有效可玩版本 | V0.1 |
 | 冻结标签 | `v0.1-baseline` |
 | 标签指向的基准提交 | `b96a5646bb394e056c0d875f3818812613cae02f` |
-| R00 范围 | 知识体系、研发规范和交接验证。交付分支 `research/r00-project-foundation` |
-| 后续研究 | 待确认开启，阶段依赖见 [后续路线](11_NEXT_STEPS.md) |
+| R00 范围 | 知识体系、研发规范和交接验证，独立审查通过。交付分支 `research/r00-project-foundation` |
+| 后续研究 | R01-P00 预研已获授权，阶段依赖见 [后续路线](11_NEXT_STEPS.md) |
 
 关键约束为单人加九名 AI 的 5v5、120° 角色朝向视野、建筑遮挡、PC Web 优先。当前产品范围排除主动技能、经济、真实联网、局外成长及商业化功能。原生 Canvas 2D、JavaScript ES Modules、Vite、Web Audio 为本阶段技术基线。 [产品基线](01_PRODUCT_BASELINE.md) [公开试玩](https://project-t120-logistics.rongchang606.chatgpt.site)
 
@@ -24,7 +24,7 @@ PROJECT T120 是 PC Web 2D 横屏俯视角轻战术竞技射击项目。玩家�
 | [04 决策日志](04_DECISION_LOG.md) | 稳定编号和可追溯的决策沿革 |
 | [05 技术地图](05_TECHNICAL_MAP.md) | 模块职责、调用关系、关键交接点 |
 | [06 研究索引](06_RESEARCH_INDEX.md) | 已归档实验、证据等级和候选研究 |
-| [07 用户反馈](07_USER_FEEDBACK.md) | 十条原始体验陈述与分栏登记 |
+| [07 用户反馈](07_USER_FEEDBACK.md) | 十条体验整理陈述与分栏登记 |
 | [08 问题与假设](08_KNOWN_ISSUES.md) | 可证事实、样本观察、待复现风险 |
 | [09 研发工作流](09_PRODUCTION_WORKFLOW.md) | 角色分工、研究至生产各环节 |
 | [10 独立审查规范](10_ACCEPTANCE_PROTOCOL.md) | 材料清单、状态和验收边界 |
@@ -38,4 +38,4 @@ PROJECT T120 是 PC Web 2D 横屏俯视角轻战术竞技射击项目。玩家�
 
 ## 原始证据与缺口
 
-已留档源码及校验、地图与参数、脚本测试、逐回合数据和实机录像。独立审查结论来自用户在 R00 的转达，完整原始报告和条件明细待补。十条用户实机反馈已原文登记，试玩会话参数和原始录制待补。部分技术风险尚待专门对照复现。 [V0.1 冻结校验](../review/v0.1/frozen.sha256) [源码及证据标签](https://github.com/rongchang606-a11y/PROJECT-T120/tree/v0.1-baseline) [录像与截图](../review/v0.1/evidence.md) [历史缺口](03_PROJECT_HISTORY.md#历史证据缺口)
+已留档源码及校验、地图与参数、脚本测试、逐回合数据和实机录像。独立审查结论来自用户在 R00 的转达，完整原始报告和条件明细待补。十条用户实机反馈整理稿已登记，逐字原话、试玩会话参数和原始录制待补。部分技术风险尚待专门对照复现。 [V0.1 冻结校验](../review/v0.1/frozen.sha256) [源码及证据标签](https://github.com/rongchang606-a11y/PROJECT-T120/tree/v0.1-baseline) [录像与截图](../review/v0.1/evidence.md) [历史缺口](03_PROJECT_HISTORY.md#历史证据缺口)
