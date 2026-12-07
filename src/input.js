@@ -1,5 +1,3 @@
-import { angle, dist } from './geometry.js'
-
 export class KeyboardMouse {
   constructor(canvas,blocked) {
     this.canvas=canvas
@@ -47,14 +45,13 @@ export class KeyboardMouse {
     this.reload=false
     this.pointer.focus=false
   }
-  read(actor,view,active) {
+  read(active) {
     if(!active||this.blocked())return {}
     const has=key=>Number(this.keys.has(key))
     const pointer=this.pointer
-    const p=view?{x:view.x+pointer.x*view.w,y:view.y+pointer.y*view.h}:actor
-    const turn=pointer.active&&dist(actor,p)>.16?angle(actor,p):actor.angle
     const result={
-      x:has('KeyD')-has('KeyA'),y:has('KeyS')-has('KeyW'),angle:turn,quiet:has('ShiftLeft')||has('ShiftRight'),
+      x:has('KeyD')-has('KeyA'),y:has('KeyS')-has('KeyW'),
+      aimPointer:pointer.active?{x:pointer.x,y:pointer.y}:null,quiet:has('ShiftLeft')||has('ShiftRight'),
       focus:!!(this.buttons&2),fire:this.firePressed||!!(this.buttons&1),interact:!!has('KeyE'),slot:this.slot,reload:this.reload
     }
     this.slot=undefined

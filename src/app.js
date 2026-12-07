@@ -2,7 +2,7 @@ import './style.css'
 import './touch.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
-import { camera, dist } from './geometry.js'
+import { dist } from './geometry.js'
 import { depot,range } from './map.js'
 import { canInteract, planted } from './objective.js'
 import { gunOf } from './combat.js'
@@ -387,8 +387,7 @@ function repaint(t){
       while(accumulator+1e-9>=STEP){
         const p=game.player
         const active=p.alive&&game.phase==='live'&&!game.bots
-        const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p)):
-          input.read(p,renderer.view??camera(p,game.map,game.config.zoom),active)
+        const action=touch?touch.read(p,active,canInteract(game.map,game.bomb,p)):input.read(active)
         game.step(action)
         if(touch&&active&&(!game.player.alive||game.phase!=='live'))touch.clear()
         accumulator-=STEP
@@ -422,6 +421,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view})
+    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
   }
 }

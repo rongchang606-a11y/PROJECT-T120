@@ -1,6 +1,6 @@
 import { config, PLAYER_RADIUS } from './config.js'
 import { depot } from './map.js'
-import { angle, clamp, dist, random, slide, unit } from './geometry.js'
+import { angle, camera, clamp, direction, dist, offset, random, slide, unit } from './geometry.js'
 import { cool, equip, reload, resolveFire, separate, stock } from './combat.js'
 import { canInteract, dropBomb, newBomb, planted, roundResult, updateBomb } from './objective.js'
 import { observe } from './intel.js'
@@ -47,6 +47,7 @@ export class Game {
     this.roundDeadline=this.time+this.config.limits.round
     this.intel={CT:new Map(),T:new Map()}
     this.actors=[]
+    this.aimSample=null
     this.command=null
     this.result=null
     const count=range?1:5
@@ -115,6 +116,17 @@ export class Game {
     if(this.bomb.state==='unplanted')this.bomb=newBomb(this.initialCarrier)
     this.emit('live',{round:this.round})
   }
+  samplePlayerAim(pointer) {
+    this.aimSample=null
+    if (!pointer || !Number.isFinite(pointer.x) || !Number.isFinite(pointer.y)) return
+    const actor=this.player
+    const view=camera(actor,this.map,this.config.zoom)
+    const projected={x:view.x+pointer.x*view.w,y:view.y+pointer.y*view.h}
+    const deadZone=dist(actor,projected)<=.16
+    if(!deadZone) actor.angle=angle(actor,projected)
+    const point=deadZone?offset(actor,direction(actor.angle),.5):projected
+    this.aimSample={view,point,angle:actor.angle,deadZone,t:this.time}
+  }
   step(input={},dt=STEP) {
     this.time+=dt
     if (this.phase==='prep') {
@@ -171,7 +183,8 @@ export class Game {
       cool(this,a,dt)
       if(action.reload) reload(this,a)
     }
-    if (this.player.alive&&!this.bots&&!range) observe(this,this.player)
+    this.samplePlayerAim(this.player.alive&&!this.bots?input.aimPointer:null)
+    if (this.player.alive&&!this.bots&&!range) observe(this,this.player,this.aimSample?.view)
     const intents=[]
     for (const a of this.actors) {
       if (!a.alive) continue
