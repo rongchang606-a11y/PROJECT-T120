@@ -1,0 +1,1085 @@
+{
+  "cameraHeldSec": 2.5,
+  "rows": [
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 23,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 23,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 20,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 20,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 21.499853816226185,
+      "visibleAlongCenterM": 21.499853816226185,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 21.499853816226185,
+      "visibleAlongCenterM": 21.499853816226185,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 27.346153846153847,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 27.346153846153847,
+      "visibleAlongCenterM": 27.346153846153847,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 24.346153846153847,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 25.846007662380032,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 25.846007662380032,
+      "visibleAlongCenterM": 25.846007662380032,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 28,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 28,
+      "visibleAlongCenterM": 28,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 25,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 26.499853816226185,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 26.499853816226185,
+      "visibleAlongCenterM": 26.499853816226185,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "free",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 23,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 23,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 20,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 20,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 21.499853816226178,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 21.49985381622618,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 27.346153846153847,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 25.846007662380032,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 28,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 25,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 26.499853816226178,
+      "visibleAlongCenterM": 3,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 11.5,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 4,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "corner",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 23,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 23,
+      "visibleAlongCenterM": 23,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 20,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 20,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 21.499853816226185,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 21.499853816226185,
+      "visibleAlongCenterM": 21.499853816226185,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 640,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 27.34615384615384,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 27.346153846153847,
+      "visibleAlongCenterM": 27.346153846153847,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 24.346153846153847,
+      "visibleAlongCenterM": 24.346153846153847,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "东",
+      "edgeM": 25.846007662380032,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "西",
+      "edgeM": 25.846007662380032,
+      "visibleAlongCenterM": 25.846007662380032,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 844,
+      "height": 390,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 28,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 28,
+      "visibleAlongCenterM": 28,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K0",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 14.25,
+      "visibleAlongCenterM": 14.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 25,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 25,
+      "visibleAlongCenterM": 25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K1",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 11.25,
+      "visibleAlongCenterM": 11.25,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "东",
+      "edgeM": 26.499853816226192,
+      "visibleAlongCenterM": 20,
+      "stoppedByWall": true
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "南",
+      "edgeM": 12.749853816226178,
+      "visibleAlongCenterM": 12.749853816226178,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "西",
+      "edgeM": 26.499853816226185,
+      "visibleAlongCenterM": 26.499853816226185,
+      "stoppedByWall": false
+    },
+    {
+      "scene": "still",
+      "mode": "K2",
+      "width": 800,
+      "height": 360,
+      "heading": "北",
+      "edgeM": 12.749853816226182,
+      "visibleAlongCenterM": 12.749853816226182,
+      "stoppedByWall": false
+    }
+  ]
+}
