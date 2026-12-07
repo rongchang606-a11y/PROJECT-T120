@@ -1,7 +1,7 @@
 import './style.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
-import { camera, dist } from './geometry.js'
+import { dist } from './geometry.js'
 import { depot,range } from './map.js'
 import { canInteract, planted } from './objective.js'
 import { gunOf } from './combat.js'
@@ -346,7 +346,7 @@ function repaint(t){
       qaStats.frames++
       accumulator+=delta*speed
       while(accumulator+1e-9>=STEP){
-        const action=input.read(game.player,renderer.view??camera(game.player,game.map,game.config.zoom),game.player.alive&&game.phase==='live'&&!game.bots)
+        const action=input.read(game.player.alive&&game.phase==='live'&&!game.bots)
         game.step(action)
         accumulator-=STEP
         qaStats.steps++
@@ -373,6 +373,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view})
+    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
   }
 }

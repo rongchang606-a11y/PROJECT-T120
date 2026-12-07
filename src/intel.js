@@ -1,7 +1,6 @@
 import { angle, camera, clamp, clearLine, dist, visible, wrap } from './geometry.js'
 
-export function observe(game, actor) {
-  const view = camera(actor,game.map,game.config.zoom)
+export function observe(game, actor, view = camera(actor,game.map,game.config.zoom)) {
   const seen = []
   for (const enemy of game.actors) {
     if (!enemy.alive || enemy.side === actor.side || !visible(actor,enemy,game.map,game.config.fov,view)) continue

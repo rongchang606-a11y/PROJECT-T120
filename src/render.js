@@ -132,7 +132,8 @@ export class Renderer {
   draw(game,observer,debug={},pointer=null) {
     const [w,h]=size(this.field)
     const g=this.field.getContext('2d')
-    const view=camera(observer,game.map,game.config.zoom)
+    const sample=observer===game.player&&observer.alive?game.aimSample:null
+    const view=sample?.view??camera(observer,game.map,game.config.zoom)
     this.view=view
     this.drawnActors=[]
     const scale=w/view.w
@@ -182,8 +183,8 @@ export class Renderer {
       })
     }
     g.restore()
-    if(pointer?.active) {
-      const aim={x:view.x+pointer.x*view.w,y:view.y+pointer.y*view.h}
+    if(pointer?.active&&sample) {
+      const aim=sample.point
       const player=game.player
       const hit=game.events.some(e=>e.type==='hit'&&e.actor===player.id&&game.time-e.t<.12&&see(e))
       g.strokeStyle=hit?'#ffb678':'#eff4e6'
@@ -193,8 +194,8 @@ export class Renderer {
       g.beginPath()
       for(const v of [[1,0],[-1,0],[0,1],[0,-1]]){
         g.moveTo(aim.x+v[0]*gap,aim.y+v[1]*gap);g.lineTo(aim.x+v[0]*(gap+length),aim.y+v[1]*(gap+length))
-      }
       g.stroke();g.fillStyle=g.strokeStyle;g.fillRect(aim.x-.026,aim.y-.026,.052,.052)
+      }
     }
     this.drawRadar(game,observer,debug)
   }
