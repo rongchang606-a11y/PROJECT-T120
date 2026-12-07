@@ -1,0 +1,961 @@
+{
+  "base": "01d58164185504fbcd1fe610120c86057d3f8122",
+  "runtimeCommit": "a5715c392dc3d9dfa5d2b5e817e7ab163fdfd72f",
+  "art": {
+    "width": 2736,
+    "height": 2432
+  },
+  "calibration": [
+    {
+      "profile": "16:9",
+      "css": [
+        704,
+        396
+      ],
+      "backing": [
+        1408,
+        792
+      ],
+      "dpr": 2,
+      "pixelsPerMeter": 17.6,
+      "backingPixelsPerMeter": 35.2,
+      "view": {
+        "x": 16,
+        "y": 0,
+        "w": 40,
+        "h": 22.5
+      },
+      "actor": {
+        "x": 36,
+        "y": 8,
+        "side": "CT"
+      },
+      "preset": "B",
+      "cfg": {
+        "label": "均衡",
+        "speed": 4.5,
+        "movePenalty": 0.142,
+        "aiReaction": 0.35,
+        "fov": 120,
+        "rifle": [
+          21,
+          7.5
+        ],
+        "preset": "B",
+        "zoom": 1,
+        "spreadScale": 1,
+        "aiDifficulty": 1,
+        "guns": {
+          "pistol": {
+            "name": "手枪",
+            "model": "P12",
+            "damage": 25,
+            "rate": 4,
+            "mag": 12,
+            "reserve": 48,
+            "reload": 1.4,
+            "range": 23,
+            "falloff": 9,
+            "floor": 0.56,
+            "spread": 0.024,
+            "bloom": 0.021,
+            "recoil": 0.1,
+            "pellets": 1
+          },
+          "smg": {
+            "name": "冲锋枪",
+            "model": "VX-9",
+            "damage": 18,
+            "rate": 11,
+            "mag": 30,
+            "reserve": 120,
+            "reload": 1.8,
+            "range": 23,
+            "falloff": 8,
+            "floor": 0.42,
+            "spread": 0.043,
+            "bloom": 0.014,
+            "recoil": 0.08,
+            "pellets": 1
+          },
+          "rifle": {
+            "name": "步枪",
+            "model": "AR-34",
+            "damage": 21,
+            "rate": 7.5,
+            "mag": 25,
+            "reserve": 100,
+            "reload": 2.2,
+            "range": 36,
+            "falloff": 17,
+            "floor": 0.68,
+            "spread": 0.019,
+            "bloom": 0.021,
+            "recoil": 0.18,
+            "pellets": 1
+          },
+          "shotgun": {
+            "name": "霰弹枪",
+            "model": "SG-8",
+            "damage": 14,
+            "rate": 1.5,
+            "mag": 6,
+            "reserve": 24,
+            "reload": 2.5,
+            "range": 14,
+            "falloff": 3,
+            "floor": 0.26,
+            "spread": 0.14,
+            "bloom": 0.022,
+            "recoil": 0.26,
+            "pellets": 8
+          },
+          "sniper": {
+            "name": "狙击枪",
+            "model": "SR-100",
+            "damage": 100,
+            "rate": 0.8,
+            "mag": 5,
+            "reserve": 20,
+            "reload": 2.8,
+            "range": 52,
+            "falloff": 33,
+            "floor": 0.85,
+            "spread": 0.005,
+            "bloom": 0.035,
+            "recoil": 0.32,
+            "pellets": 1
+          }
+        },
+        "limits": {
+          "round": 90,
+          "plant": 3,
+          "defuse": 5,
+          "fuse": 35,
+          "win": 5,
+          "swap": 4,
+          "prep": 4,
+          "result": 3,
+          "intel": 5
+        }
+      },
+      "sprite": {
+        "pistol": {
+          "meters": [
+            1.0078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 36,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              90,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 45,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              92,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            18,
+            15.5
+          ],
+          "ratio": [
+            0.02556818181818182,
+            0.039141414141414144
+          ]
+        },
+        "smg": {
+          "meters": [
+            1.1015625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 39,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              93,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 46,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              93,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            19.5,
+            15.5
+          ],
+          "ratio": [
+            0.027698863636363636,
+            0.039141414141414144
+          ]
+        },
+        "rifle": {
+          "meters": [
+            1.30078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 46,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              100,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 53,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              100,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            23,
+            15.5
+          ],
+          "ratio": [
+            0.032670454545454544,
+            0.039141414141414144
+          ]
+        },
+        "shotgun": {
+          "meters": [
+            1.3515625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 48,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              102,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 55,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              102,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            24,
+            15.5
+          ],
+          "ratio": [
+            0.03409090909090909,
+            0.039141414141414144
+          ]
+        },
+        "sniper": {
+          "meters": [
+            1.5078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 54,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              108,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 61,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              108,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            27,
+            15.5
+          ],
+          "ratio": [
+            0.03835227272727273,
+            0.039141414141414144
+          ]
+        }
+      },
+      "source": "same pawn() Canvas renderer, stationary facing east, RGBA alpha >= 128"
+    },
+    {
+      "profile": "19.5:9",
+      "css": [
+        858,
+        396
+      ],
+      "backing": [
+        1716,
+        792
+      ],
+      "dpr": 2,
+      "pixelsPerMeter": 17.6,
+      "backingPixelsPerMeter": 35.2,
+      "view": {
+        "x": 11.625,
+        "y": 0,
+        "w": 48.75,
+        "h": 22.5
+      },
+      "actor": {
+        "x": 36,
+        "y": 8,
+        "side": "CT"
+      },
+      "preset": "B",
+      "cfg": {
+        "label": "均衡",
+        "speed": 4.5,
+        "movePenalty": 0.142,
+        "aiReaction": 0.35,
+        "fov": 120,
+        "rifle": [
+          21,
+          7.5
+        ],
+        "preset": "B",
+        "zoom": 1,
+        "spreadScale": 1,
+        "aiDifficulty": 1,
+        "guns": {
+          "pistol": {
+            "name": "手枪",
+            "model": "P12",
+            "damage": 25,
+            "rate": 4,
+            "mag": 12,
+            "reserve": 48,
+            "reload": 1.4,
+            "range": 23,
+            "falloff": 9,
+            "floor": 0.56,
+            "spread": 0.024,
+            "bloom": 0.021,
+            "recoil": 0.1,
+            "pellets": 1
+          },
+          "smg": {
+            "name": "冲锋枪",
+            "model": "VX-9",
+            "damage": 18,
+            "rate": 11,
+            "mag": 30,
+            "reserve": 120,
+            "reload": 1.8,
+            "range": 23,
+            "falloff": 8,
+            "floor": 0.42,
+            "spread": 0.043,
+            "bloom": 0.014,
+            "recoil": 0.08,
+            "pellets": 1
+          },
+          "rifle": {
+            "name": "步枪",
+            "model": "AR-34",
+            "damage": 21,
+            "rate": 7.5,
+            "mag": 25,
+            "reserve": 100,
+            "reload": 2.2,
+            "range": 36,
+            "falloff": 17,
+            "floor": 0.68,
+            "spread": 0.019,
+            "bloom": 0.021,
+            "recoil": 0.18,
+            "pellets": 1
+          },
+          "shotgun": {
+            "name": "霰弹枪",
+            "model": "SG-8",
+            "damage": 14,
+            "rate": 1.5,
+            "mag": 6,
+            "reserve": 24,
+            "reload": 2.5,
+            "range": 14,
+            "falloff": 3,
+            "floor": 0.26,
+            "spread": 0.14,
+            "bloom": 0.022,
+            "recoil": 0.26,
+            "pellets": 8
+          },
+          "sniper": {
+            "name": "狙击枪",
+            "model": "SR-100",
+            "damage": 100,
+            "rate": 0.8,
+            "mag": 5,
+            "reserve": 20,
+            "reload": 2.8,
+            "range": 52,
+            "falloff": 33,
+            "floor": 0.85,
+            "spread": 0.005,
+            "bloom": 0.035,
+            "recoil": 0.32,
+            "pellets": 1
+          }
+        },
+        "limits": {
+          "round": 90,
+          "plant": 3,
+          "defuse": 5,
+          "fuse": 35,
+          "win": 5,
+          "swap": 4,
+          "prep": 4,
+          "result": 3,
+          "intel": 5
+        }
+      },
+      "sprite": {
+        "pistol": {
+          "meters": [
+            1.0078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 36,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              90,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 45,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              92,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            18,
+            15.5
+          ],
+          "ratio": [
+            0.02097902097902098,
+            0.039141414141414144
+          ]
+        },
+        "smg": {
+          "meters": [
+            1.1015625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 39,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              93,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 46,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              93,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            19.5,
+            15.5
+          ],
+          "ratio": [
+            0.022727272727272728,
+            0.039141414141414144
+          ]
+        },
+        "rifle": {
+          "meters": [
+            1.30078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 46,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              100,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 53,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              100,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            23,
+            15.5
+          ],
+          "ratio": [
+            0.026806526806526808,
+            0.039141414141414144
+          ]
+        },
+        "shotgun": {
+          "meters": [
+            1.3515625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 48,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              102,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 55,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              102,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            24,
+            15.5
+          ],
+          "ratio": [
+            0.027972027972027972,
+            0.039141414141414144
+          ]
+        },
+        "sniper": {
+          "meters": [
+            1.5078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 54,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              108,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 61,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              108,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            27,
+            15.5
+          ],
+          "ratio": [
+            0.03146853146853147,
+            0.039141414141414144
+          ]
+        }
+      },
+      "source": "same pawn() Canvas renderer, stationary facing east, RGBA alpha >= 128"
+    },
+    {
+      "profile": "20:9",
+      "css": [
+        880,
+        396
+      ],
+      "backing": [
+        1760,
+        792
+      ],
+      "dpr": 2,
+      "pixelsPerMeter": 17.6,
+      "backingPixelsPerMeter": 35.2,
+      "view": {
+        "x": 11,
+        "y": 0,
+        "w": 50,
+        "h": 22.5
+      },
+      "actor": {
+        "x": 36,
+        "y": 8,
+        "side": "CT"
+      },
+      "preset": "B",
+      "cfg": {
+        "label": "均衡",
+        "speed": 4.5,
+        "movePenalty": 0.142,
+        "aiReaction": 0.35,
+        "fov": 120,
+        "rifle": [
+          21,
+          7.5
+        ],
+        "preset": "B",
+        "zoom": 1,
+        "spreadScale": 1,
+        "aiDifficulty": 1,
+        "guns": {
+          "pistol": {
+            "name": "手枪",
+            "model": "P12",
+            "damage": 25,
+            "rate": 4,
+            "mag": 12,
+            "reserve": 48,
+            "reload": 1.4,
+            "range": 23,
+            "falloff": 9,
+            "floor": 0.56,
+            "spread": 0.024,
+            "bloom": 0.021,
+            "recoil": 0.1,
+            "pellets": 1
+          },
+          "smg": {
+            "name": "冲锋枪",
+            "model": "VX-9",
+            "damage": 18,
+            "rate": 11,
+            "mag": 30,
+            "reserve": 120,
+            "reload": 1.8,
+            "range": 23,
+            "falloff": 8,
+            "floor": 0.42,
+            "spread": 0.043,
+            "bloom": 0.014,
+            "recoil": 0.08,
+            "pellets": 1
+          },
+          "rifle": {
+            "name": "步枪",
+            "model": "AR-34",
+            "damage": 21,
+            "rate": 7.5,
+            "mag": 25,
+            "reserve": 100,
+            "reload": 2.2,
+            "range": 36,
+            "falloff": 17,
+            "floor": 0.68,
+            "spread": 0.019,
+            "bloom": 0.021,
+            "recoil": 0.18,
+            "pellets": 1
+          },
+          "shotgun": {
+            "name": "霰弹枪",
+            "model": "SG-8",
+            "damage": 14,
+            "rate": 1.5,
+            "mag": 6,
+            "reserve": 24,
+            "reload": 2.5,
+            "range": 14,
+            "falloff": 3,
+            "floor": 0.26,
+            "spread": 0.14,
+            "bloom": 0.022,
+            "recoil": 0.26,
+            "pellets": 8
+          },
+          "sniper": {
+            "name": "狙击枪",
+            "model": "SR-100",
+            "damage": 100,
+            "rate": 0.8,
+            "mag": 5,
+            "reserve": 20,
+            "reload": 2.8,
+            "range": 52,
+            "falloff": 33,
+            "floor": 0.85,
+            "spread": 0.005,
+            "bloom": 0.035,
+            "recoil": 0.32,
+            "pellets": 1
+          }
+        },
+        "limits": {
+          "round": 90,
+          "plant": 3,
+          "defuse": 5,
+          "fuse": 35,
+          "win": 5,
+          "swap": 4,
+          "prep": 4,
+          "result": 3,
+          "intel": 5
+        }
+      },
+      "sprite": {
+        "pistol": {
+          "meters": [
+            1.0078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 36,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              90,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 45,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              92,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            18,
+            15.5
+          ],
+          "ratio": [
+            0.020454545454545454,
+            0.039141414141414144
+          ]
+        },
+        "smg": {
+          "meters": [
+            1.1015625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 39,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              93,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 46,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              93,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            19.5,
+            15.5
+          ],
+          "ratio": [
+            0.02215909090909091,
+            0.039141414141414144
+          ]
+        },
+        "rifle": {
+          "meters": [
+            1.30078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 46,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              100,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 53,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              100,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            23,
+            15.5
+          ],
+          "ratio": [
+            0.026136363636363635,
+            0.039141414141414144
+          ]
+        },
+        "shotgun": {
+          "meters": [
+            1.3515625,
+            0.87109375
+          ],
+          "backing": {
+            "w": 48,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              102,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 55,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              102,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            24,
+            15.5
+          ],
+          "ratio": [
+            0.02727272727272727,
+            0.039141414141414144
+          ]
+        },
+        "sniper": {
+          "meters": [
+            1.5078125,
+            0.87109375
+          ],
+          "backing": {
+            "w": 54,
+            "h": 31,
+            "bounds": [
+              55,
+              57,
+              108,
+              87
+            ],
+            "alphaCutoff": 128
+          },
+          "withRing": {
+            "w": 61,
+            "h": 45,
+            "bounds": [
+              48,
+              48,
+              108,
+              92
+            ],
+            "alphaCutoff": 128
+          },
+          "css": [
+            27,
+            15.5
+          ],
+          "ratio": [
+            0.03068181818181818,
+            0.039141414141414144
+          ]
+        }
+      },
+      "source": "same pawn() Canvas renderer, stationary facing east, RGBA alpha >= 128"
+    }
+  ]
+}

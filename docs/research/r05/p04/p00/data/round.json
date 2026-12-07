@@ -1,0 +1,65 @@
+{
+  "chromium": "156.0.8078.79",
+  "seed": 120,
+  "preset": "B",
+  "side": "T",
+  "speed": 1,
+  "startedAt": 3.9999999999999907,
+  "finishedAt": 46.34999999999865,
+  "round": {
+    "seed": 120,
+    "preset": "B",
+    "round": 1,
+    "winner": "CT",
+    "team": 1,
+    "reason": "defused",
+    "duration": 42.25,
+    "contact": 7.217,
+    "plant": "B",
+    "survivors": [
+      5
+    ],
+    "stalls": 0,
+    "tactics": "B"
+  },
+  "ownShots": 6,
+  "initialActors": 10,
+  "scriptedTouch": [
+    {
+      "time": 4.016666666666658,
+      "mode": "advance",
+      "x": 36.5,
+      "y": 57,
+      "bomb": "carried"
+    },
+    {
+      "time": 7.433333333333312,
+      "mode": "hold",
+      "x": 47.14666437859594,
+      "y": 48.89081126881588,
+      "bomb": "carried"
+    },
+    {
+      "time": 7.616666666666645,
+      "mode": "advance",
+      "x": 47.33910319993842,
+      "y": 48.56895369155491,
+      "bomb": "carried"
+    },
+    {
+      "time": 11.783333333333498,
+      "mode": "fight",
+      "x": 57.46138386781757,
+      "y": 36.16814145084697,
+      "bomb": "carried"
+    },
+    {
+      "time": 12.750000000000213,
+      "mode": "spectate",
+      "x": 57.83210779168716,
+      "y": 33.29801787832772,
+      "bomb": "carried"
+    }
+  ],
+  "faults": []
+}

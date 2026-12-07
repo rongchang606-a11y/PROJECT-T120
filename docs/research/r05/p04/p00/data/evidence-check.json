@@ -1,0 +1,51 @@
+{
+  "maps": 6,
+  "pairedScenes": 8,
+  "screenshots": 16,
+  "profiles": 3,
+  "stations": 12,
+  "areaSamples": 36,
+  "headingSamples": 288,
+  "routes": 60,
+  "transfers": 6,
+  "videos": [
+    {
+      "file": "01-traversal.mp4",
+      "seconds": 11.56,
+      "width": 858,
+      "height": 396,
+      "codec": "h264",
+      "audio": false,
+      "frameRate": "25/1"
+    },
+    {
+      "file": "02-moving-contact.mp4",
+      "seconds": 9.8,
+      "width": 858,
+      "height": 396,
+      "codec": "h264",
+      "audio": false,
+      "frameRate": "25/1"
+    },
+    {
+      "file": "03-full-round.mp4",
+      "seconds": 49.84,
+      "width": 858,
+      "height": 396,
+      "codec": "h264",
+      "audio": false,
+      "frameRate": "25/1"
+    }
+  ],
+  "gallery": {
+    "verifyProtocol": "local HTTP",
+    "images": 22,
+    "videos": 3,
+    "runtimeVideoSeconds": [
+      11.56,
+      9.8,
+      49.84
+    ],
+    "tables": 9
+  }
+}
