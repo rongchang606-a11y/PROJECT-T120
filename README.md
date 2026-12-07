@@ -2,6 +2,10 @@
 
 《物流枢纽》是 PC Web 单人俯视角战术射击原型。选择 CT 或 T、主武器和战斗预设，即可进入一局由玩家与九名 AI 组成的双爆破点对抗。默认预设为 B 均衡。
 
+## 项目知识体系
+
+长期研发的产品基线、工程现状、用户原始反馈、研究路线与审查规范由项目总入口集中导航。 [项目总入口](docs/project-memory/00_PROJECT_INDEX.md)
+
 ## 运行游戏
 
 公开试玩入口，使用桌面浏览器。 [启动 PROJECT T120](https://project-t120-logistics.rongchang606.chatgpt.site)
