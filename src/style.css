@@ -221,3 +221,6 @@ legend small{color:var(--muted);margin-left:9px;font-size:10px}
   body.playing .shell{width:calc(100% - 12px)}
   .game-bottom>div{gap:6px}
 }
+
+.space-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;font-size:13px}
+.space-field select{font:inherit;color:var(--paper);background:#1a2528;border:1px solid #52666a;padding:5px 9px;min-height:44px}

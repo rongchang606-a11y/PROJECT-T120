@@ -26,14 +26,14 @@
           <div class="hero-content">
             <div class="eyebrow"><i></i> 单人战术演习 <span>//</span> OFFLINE</div>
             <h1><span>PROJECT</span><strong>T120<span class="title-dot">.</span></strong></h1>
-            <p class="hero-sub">双点爆破<span> / </span>物流枢纽</p>
+            <p class="hero-sub">双点爆破<span id="hero-map-name"> / 物流枢纽</span></p>
             <p class="hero-copy">占领路线，掌握视野。与 AI 小队协同，完成攻防任务。</p>
             <div class="hero-actions">
               <button class="primary" id="deploy">开始行动 <b aria-hidden="true">↗</b></button>
               <button class="secondary" id="range-start">战斗实验场 <b aria-hidden="true">→</b></button>
             </div>
           </div>
-          <div class="map-label"><span>作战地图 <i></i> SECTOR 01</span><strong>物流枢纽</strong><small>LOGISTICS HUB <i></i> 72 × 64 M</small></div>
+          <div class="map-label"><span>作战地图 <i></i> SECTOR 01</span><strong id="menu-map-name">物流枢纽</strong><small id="menu-map-size">72 × 64 M</small></div>
         </div>
         <div class="brief-strip" aria-label="任务参数">
           <div class="brief-stat"><span class="stat-icon cross-icon" aria-hidden="true">⌖</span><div><span>任务模式</span><strong>5v5 双点爆破</strong></div></div>
@@ -89,8 +89,9 @@
 
     <dialog id="setup">
       <form class="dialog-content" id="setup-form">
-        <div class="dialog-top"><span>物流枢纽 / 5V5</span><button class="square close" type="button" aria-label="关闭">×</button></div>
+        <div class="dialog-top"><span id="setup-map-name">物流枢纽 / 5V5</span><button class="square close" type="button" aria-label="关闭">×</button></div>
         <h2>行动配置</h2>
+        <label class="space-field">战斗空间 <select id="space-select"></select></label>
         <fieldset><legend>初始阵营</legend><div class="select-grid sides" id="side-select">
           <button type="button" data-side="CT" class="selected"><b>CT</b><span>防守方</span></button>
           <button type="button" data-side="T"><b>T</b><span>进攻方</span></button>

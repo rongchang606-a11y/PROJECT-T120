@@ -172,7 +172,7 @@ export function bakedMap(map) {
       outline(g,x-.25,y-.2,.5,.42,.08,'#bac3ab66')
       for(let k=0;k<4;k++){g.fillStyle='#81827377';g.fillRect(x-.21+k*.118,y-.15,.045,.31)}
     }
-  } else {
+  } else if(map.id==='range') {
     for(const x of [14,19,24,29,34,39]) {
       g.fillStyle='#e4c38966';g.fillRect(x,10,.04,5.4)
       mark(g,String(x-9),x,9.1,.42,'#dbc99ca0')

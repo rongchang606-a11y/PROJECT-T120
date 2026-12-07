@@ -3,7 +3,8 @@ import './touch.css'
 import { Game,STEP,CALLS } from './game.js'
 import { config,PRESETS,WEAPONS,ttk } from './config.js'
 import { camera, dist } from './geometry.js'
-import { depot,range } from './map.js'
+import { range } from './map.js'
+import { SPACES,SPACE_LABELS } from './spaces.js'
 import { canInteract, planted } from './objective.js'
 import { gunOf } from './combat.js'
 import { Renderer } from './render.js'
@@ -29,6 +30,12 @@ const debug={omni:false,paths:false,states:false}
 const reasons={defused:'装置已拆除',exploded:'装置已引爆',elimination_planted:'CT 全员阵亡 / 装置已安装',elimination:'敌方全员阵亡',time:'进攻时间耗尽'}
 const bombNames={unplanted:'装置待命',carried:'装置携带中',dropped:'装置掉落',planting:'安装中',planted:'装置已安装',defusing:'拆除中',defused:'已拆除',exploded:'已引爆'}
 let settings=config('B')
+const query=new URLSearchParams(location.search)
+const p0=query.has('p0')
+document.body.classList.toggle('research-p0',p0)
+const requestedSpace=query.get(p0?'p0':'space')
+const defaultSpace='C'
+let activeSpace=Object.hasOwn(SPACES,requestedSpace)?requestedSpace:defaultSpace
 let selection={side:'CT',weapon:'rifle',seed:120}
 let game=null
 let focusIndex=0
@@ -82,8 +89,22 @@ for(const id of ['weapon-select','lab-weapons','prep-weapons'])$(id).innerHTML=w
 for(const id of ['setup-presets','debug-presets'])$(id).innerHTML=presetsHtml()
 $('command-list').innerHTML=Object.entries(CALLS).map(([key,name],i)=>'<button type="button" data-call="'+key+'"><kbd>'+[1,2,3,4,5,6][i]+'</kbd>'+name+'</button>').join('')
 syncSelection()
+const spaceSelect=$('space-select')
+for(const [id,text] of Object.entries(SPACE_LABELS))spaceSelect.add(new Option(text,id))
+spaceSelect.value=activeSpace
+function changeMap(){
+  const map=SPACES[activeSpace]
+  set('hero-map-name',' / '+map.name)
+  set('menu-map-name',map.name)
+  set('menu-map-size',Number(map.w.toFixed(2))+' × '+Number(map.h.toFixed(2))+' M')
+  set('setup-map-name',map.name+' / 5V5')
+  document.title='PROJECT T120 · '+map.name
+  briefingDirty=true
+}
+spaceSelect.onchange=()=>{activeSpace=spaceSelect.value;changeMap()}
+changeMap()
 
-function start(map=depot,{bots=false,preserveDebug=false}={}){
+function start(map=SPACES[activeSpace],{bots=false,preserveDebug=false}={}){
   for(const d of document.querySelectorAll('dialog[open]'))d.close()
   if(!preserveDebug)Object.assign(debug,{omni:false,paths:false,states:false})
   game=new Game({map,settings:structuredClone(settings),side:map.id==='range'?'CT':selection.side,weapon:selection.weapon,seed:selection.seed,bots})
@@ -292,7 +313,7 @@ $('debug-reset').onclick=()=>{
   selection.seed=Number($('seed').value)||0
   for(const id of ['omni','paths','states'])debug[id]=$(id).checked
   const bots=$('autoplay').checked
-  start(game?.map??depot,{bots,preserveDebug:true})
+  start(game?.map??SPACES[activeSpace],{bots,preserveDebug:true})
 }
 $('deploy').onclick=()=>dialog('setup')
 $('preset-open').onclick=()=>dialog('setup')
@@ -382,7 +403,8 @@ function repaint(t){
   frame=t
   if(game){
     const paused=!!document.querySelector('dialog[open]')||!!touch&&(portrait.matches||document.hidden)
-    const viewOptions=touch?{aspect:Math.max(1,field.clientWidth)/Math.max(1,field.clientHeight),followHeading:false}:undefined
+    const mobileZoom=game.config.zoom*(game.map.mobileZoom??1)
+    const viewOptions=touch?{aspect:Math.max(1,field.clientWidth)/Math.max(1,field.clientHeight),followHeading:false,zoom:mobileZoom}:undefined
     if(!paused){
       if(delta>.034) qaStats.long++
       qaStats.max=Math.max(qaStats.max,delta)
@@ -406,7 +428,7 @@ function repaint(t){
       renderer.resolutionScale=touch.options.renderScale
     }
     const pointer=touch?touch.pointer(game.player,playable&&!paused):{...input.pointer,active:input.pointer.active&&playable}
-    const presentation=touch?{view:camera(a,game.map,game.config.zoom,viewOptions),shade:'#10191f88'}:undefined
+    const presentation=touch?{view:camera(a,game.map,mobileZoom,viewOptions),shade:'#10191f88'}:undefined
     renderer.draw(game,a,debug,pointer,presentation)
     if(!paused)sound.process(game,a)
     if(t>nextHud||game.time<lastHud){
@@ -415,7 +437,7 @@ function repaint(t){
       nextHud=t+75
     }
   } else if(briefingDirty){
-    renderer.drawBriefing()
+    renderer.drawBriefing(SPACES[activeSpace])
     briefingDirty=false
   }
   requestAnimationFrame(repaint)
@@ -426,6 +448,6 @@ if(['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(lo
   window.t120={
     speed:value=>{speed=Math.max(1,Math.min(8,value))},
     stats:()=>({...qaStats}),
-    state:()=>game&&({phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
+    state:()=>game&&({map:game.map.space??game.map.id,phase:game.phase,time:game.time,round:game.round,bomb:game.bomb,scores:game.scores,settings:game.config,player:game.player,actors:game.actors,history:game.history,events:game.events,observer:observer().id,touch:touch&&{options:{...touch.options},held:[...touch.pointers.values()].map(p=>p.role)},drawnActors:renderer.drawnActors,debug:{...debug},view:renderer.view,aimSample:game.aimSample})
   }
 }

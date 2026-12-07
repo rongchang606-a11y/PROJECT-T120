@@ -185,7 +185,7 @@ export class Game {
     }
     this.samplePlayerAim(this.player.alive&&!this.bots?input.aimPointer:null)
     if (this.player.alive&&!this.bots&&!range){
-      const view=this.aimSample?.view??(viewOptions&&camera(this.player,this.map,this.config.zoom,viewOptions))
+      const view=this.aimSample?.view??(viewOptions&&camera(this.player,this.map,viewOptions.zoom??this.config.zoom,viewOptions))
       observe(this,this.player,view)
     }
     const intents=[]

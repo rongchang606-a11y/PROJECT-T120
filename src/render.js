@@ -80,25 +80,25 @@ export class Renderer {
     this.intelTick=-1
     this.intel=[]
   }
-  drawBriefing(){
+  drawBriefing(map=depot){
     const canvas=this.briefing
     const [w,h]=size(canvas)
     if(w<2||h<2) return
     const g=canvas.getContext('2d')
     g.clearRect(0,0,w,h)
-    const map=bakedMap(depot)
+    const texture=bakedMap(map)
     const s=Math.max(h/54,w/101)
-    const x=w*.746-depot.w*s/2
-    const y=h*.51-depot.h*s/2
+    const x=w*.746-map.w*s/2
+    const y=h*.51-map.h*s/2
     g.save()
-    g.translate(x+depot.w*s/2,y+depot.h*s/2)
+    g.translate(x+map.w*s/2,y+map.h*s/2)
     g.rotate(-.105)
-    g.translate(-depot.w*s/2,-depot.h*s/2)
-    g.fillStyle='#070b0d';g.fillRect(-s*.35,-s*.35,(depot.w+.7)*s,(depot.h+.7)*s)
-    g.drawImage(map,0,0,depot.w*s,depot.h*s)
-    g.strokeStyle='#96aa9c2e';g.lineWidth=1;g.strokeRect(.5,.5,depot.w*s-1,depot.h*s-1)
+    g.translate(-map.w*s/2,-map.h*s/2)
+    g.fillStyle='#070b0d';g.fillRect(-s*.35,-s*.35,(map.w+.7)*s,(map.h+.7)*s)
+    g.drawImage(texture,0,0,map.w*s,map.h*s)
+    g.strokeStyle='#96aa9c2e';g.lineWidth=1;g.strokeRect(.5,.5,map.w*s-1,map.h*s-1)
     g.scale(s,s)
-    const route=[{x:38.5,y:56.3},{x:46,y:48.3},{x:57.5,y:48.3},{x:57.5,y:33},{x:56,y:26}]
+    const route=[map.spawn.T[1],...map.routes.B[0],map.sites.B.pin]
     g.strokeStyle='#ffb668aa'
     g.lineWidth=.13
     g.setLineDash([.45,.31])
@@ -106,7 +106,7 @@ export class Renderer {
     for(const p of route){
       g.fillStyle='#edb479';g.beginPath();g.arc(p.x,p.y,.16,0,6.29);g.fill()
     }
-    for(const [id,site] of Object.entries(depot.sites)){
+    for(const [id,site] of Object.entries(map.sites)){
       const {x,y}=site.pin
       const halo=g.createRadialGradient(x,y,0,x,y,7)
       halo.addColorStop(0,'#f58e4260');halo.addColorStop(1,'#f58e4200')
