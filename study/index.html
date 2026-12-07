@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11191b">
+  <meta name="description" content="PROJECT T120 移动操作实验场，对照四种触控和三种相机">
+  <title>PROJECT T120 · 移动操作实验场</title>
+</head>
+<body>
+  <main id="study" data-mode="M0">
+    <canvas id="field" aria-label="实验场"></canvas>
+    <canvas id="radar" hidden></canvas>
+    <header class="study-header">
+      <div class="identity">
+        <div class="wordmark"><span class="signal" aria-hidden="true"></span> PROJECT <strong>T120</strong></div>
+        <div class="current"><span id="scene-label">自由移动</span><span class="variant" id="variant">M0 / K0</span></div>
+      </div>
+      <nav aria-label="实验操作">
+        <button id="configure" type="button" class="highlight">对照设置</button>
+        <button id="reset" type="button">重置</button>
+        <button id="fullscreen" type="button">全屏</button>
+      </nav>
+    </header>
+    <aside class="scene-hint" id="scene-hint"></aside>
+    <footer class="readout" aria-label="武器状态">
+      <span class="weapon">AR-34</span>
+      <button id="reload" type="button" aria-label="换弹"><b id="ammo">25</b><span id="reserve">/ 100</span><span class="reload-text" id="reload-label">换弹</span></button>
+      <output id="aim-state" aria-live="off"></output>
+    </footer>
+    <div id="touch-layer" aria-label="移动与瞄准">
+      <button id="move-stick" class="joystick" data-touch="stick" aria-label="移动摇杆"><i></i><span>移动</span></button>
+      <button id="aim-stick" class="joystick" data-touch="aim" aria-label="方向射击摇杆"><i></i><span id="aim-label">瞄准</span></button>
+      <button id="fire-button" data-touch="fire" aria-label="射击按钮，支持拖动"><span>射击</span></button>
+      <button id="touch-focus" hidden></button><button id="touch-slot" hidden></button>
+      <button id="touch-next" hidden></button><button id="touch-interact" hidden></button>
+    </div>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <div class="rotate" id="rotate">
+      <p>PROJECT T120</p>
+      <h1>请横屏体验</h1>
+      <span>旋转手机即可进入操作实验场。</span>
+      <button type="button" id="portrait-settings">选择实验组</button>
+    </div>
+  </main>
+  <dialog id="options" aria-labelledby="options-title">
+    <form method="dialog" class="options-content">
+      <header class="options-header">
+        <div><span>PROJECT T120 / R05-P02</span><h1 id="options-title">对照设置</h1></div>
+        <button class="highlight" type="submit">返回实验场</button>
+      </header>
+      <div class="options-grid">
+        <label>操作方案<select id="mode">
+          <option value="M0">M0 · 相对滑动</option>
+          <option value="M1">M1 · 独立摇杆／分段开火</option>
+          <option value="M3-A">M3-A · 行走朝向／直接开火</option>
+          <option value="M3-B">M3-B · 行走朝向／分段开火</option>
+        </select></label>
+        <label>相机<select id="camera">
+          <option value="K0">K0 · 跟随朝向前移</option>
+          <option value="K1">K1 · 稳定跟随</option>
+          <option value="K2">K2 · 稳定跟随／柔和前移</option>
+        </select></label>
+        <label class="wide">场景<select id="scenario"></select></label>
+      </div>
+      <p class="instructions" id="mode-help"></p>
+      <details>
+        <summary>触控与相机参数</summary>
+        <div class="controls-grid">
+          <label data-group="m0">M0 转向灵敏度<input type="range" data-option="sensitivity" min=".45" max="1.8" step=".05"><output></output></label>
+          <label data-group="m0">M0 转向死区（px）<input type="range" data-option="turnDeadZone" min="0" max="8" step="1"><output></output></label>
+          <label>移动摇杆死区<input type="range" data-option="moveDeadZone" min=".04" max=".32" step=".01"><output></output></label>
+          <label>移动摇杆半径（px）<input type="range" data-option="moveRadius" min="30" max="55" step="1"><output></output></label>
+          <label data-group="direction">右摇杆半径（px）<input type="range" data-option="radius" min="32" max="62" step="1"><output></output></label>
+          <label data-group="direction">右摇杆死区<input type="range" data-option="dead" min=".04" max=".35" step=".01"><output></output></label>
+          <label data-group="stages">分段开火阈值<input type="range" data-option="fire" min=".44" max=".94" step=".01"><output></output></label>
+          <label data-group="direct">直接开火阈值<input type="range" data-option="direct" min=".14" max=".55" step=".01"><output></output></label>
+          <label data-group="walk">M3 松手接管<select id="hold"><option value="0">立即恢复行走朝向</option><option value=".18" selected>瞄准方向保持 180 ms</option></select></label>
+          <label data-group="k2">K2 最大前移（m）<input type="range" data-option="lead" min=".5" max="2.5" step=".1"><output></output></label>
+          <label data-group="k2">K2 稳定触发（s）<input type="range" data-option="delay" min=".15" max=".55" step=".01"><output></output></label>
+          <label data-group="k2">K2 渐进时间常数（s）<input type="range" data-option="response" min=".12" max=".55" step=".01"><output></output></label>
+        </div>
+      </details>
+      <p class="options-note">每次切换或重置从同一位置和种子开始。先固定相机比较操作，再固定操作比较相机。</p>
+    </form>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -40,7 +40,7 @@ export class Sound {
     node.connect(filter).connect(gain).connect(stereo).connect(c.destination)
     node.start(t);node.stop(t+duration+.01)
   }
-  process(game,observer) {
+  process(game,observer,allowEvent) {
     if(this.game!==game){this.game=game;this.seen=0;this.hint=null;this.beep=-10}
     if(game.phase==='live' && ['planted','defusing'].includes(game.bomb.state)) {
       const left=game.bomb.deadline-game.time
@@ -55,7 +55,7 @@ export class Sound {
     for(const e of game.events) {
       if(e.n<=this.seen)continue
       this.seen=e.n
-      if(game.time-e.t>.15)continue
+      if(game.time-e.t>.15 || allowEvent&&!allowEvent(e))continue
       if(e.type==='shot'||e.type==='step'){
         const own=e.actor===observer.id
         const hint=soundBearing(game,observer,e)

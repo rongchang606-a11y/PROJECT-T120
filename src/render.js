@@ -129,11 +129,11 @@ export class Renderer {
     vignette.addColorStop(1,'#111719ed')
     g.fillStyle=vignette;g.fillRect(0,0,w,h)
   }
-  draw(game,observer,debug={},pointer=null) {
+  draw(game,observer,debug={},pointer=null,presentation={}) {
     const [w,h]=size(this.field,this.resolutionScale)
     const g=this.field.getContext('2d')
     const sample=observer===game.player&&observer.alive?game.aimSample:null
-    const view=sample?.view??camera(observer,game.map,game.config.zoom)
+    const view=presentation.view??sample?.view??camera(observer,game.map,game.config.zoom)
     this.view=view
     this.drawnActors=[]
     const scale=w/view.w
@@ -144,10 +144,10 @@ export class Renderer {
     g.drawImage(picture,0,0,game.map.w,game.map.h)
     const fan=debug.omni||!observer.alive?null:visibilityPolygon(observer,game.map,game.config.fov,view)
     if(!debug.omni&&!observer.alive){
-      g.fillStyle='#10191f9e';g.fillRect(view.x,view.y,view.w,view.h)
+      g.fillStyle=presentation.shade??'#10191f9e';g.fillRect(view.x,view.y,view.w,view.h)
     }
     if(fan) {
-      g.fillStyle='#10191f9e';g.fillRect(view.x,view.y,view.w,view.h)
+      g.fillStyle=presentation.shade??'#10191f9e';g.fillRect(view.x,view.y,view.w,view.h)
       g.save();pathShape(g,fan);g.clip();g.drawImage(picture,0,0,game.map.w,game.map.h);g.restore()
       g.strokeStyle='#bacfbc42';g.lineWidth=.028
       for(const i of [1,fan.length-1]){
@@ -197,7 +197,7 @@ export class Renderer {
       g.stroke();g.fillStyle=g.strokeStyle;g.fillRect(aim.x-.026,aim.y-.026,.052,.052)
       }
     }
-    this.drawRadar(game,observer,debug)
+    if(presentation.radar!==false)this.drawRadar(game,observer,debug)
   }
   drawRadar(game,observer,debug){
     const c=this.radar
