@@ -26,7 +26,7 @@ const p0=query.has('p0')
 const enhanced=!p0&&query.get('feedback')!=='base'
 const tacticOption=query.get('tactics')
 const tactical=!p0&&tacticOption!=='base'
-const defaultTactics='alternating'
+const defaultTactics='lanes'
 const tacticProfile=Object.hasOwn(TACTIC_PROFILES,tacticOption)?tacticOption:defaultTactics
 const scope=new SniperView()
 const sound=new Sound({enhanced})

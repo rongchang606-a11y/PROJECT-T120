@@ -119,7 +119,8 @@ function goto(game,a,goal,dt,mode,look=null) {
   if (b.breakUntil>game.time) movement=unit(movement.x-movement.y*b.breakSign,movement.y+movement.x*b.breakSign)
   const facing=look ? angle(a,look) : angle(a,next)
   b.guardAngle=facing
-  const moveScale=game.teamProfile?.spacing?trailSpacing(game,a,movement):undefined
+  const spacing=game.teamProfile?.spacing
+  const moveScale=spacing===true||spacing===a.side?trailSpacing(game,a,movement):undefined
   return {...movement,moveScale,angle:aimTo(a,facing,dt,5.0)}
 }
 function destination(game,a) {

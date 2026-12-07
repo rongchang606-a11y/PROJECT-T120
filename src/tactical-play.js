@@ -2,6 +2,9 @@ import { clamp, clearLine, wrap } from './geometry.js'
 
 export const TACTIC_PROFILES=Object.freeze({
   spacing:Object.freeze({spacing:true}),
+  lanes:Object.freeze({alternate:true}),
+  't-lanes':Object.freeze({alternate:true,spacing:'T'}),
+  'ct-lanes':Object.freeze({alternate:true,spacing:'CT'}),
   alternating:Object.freeze({spacing:true,alternate:true}),
   cover:Object.freeze({cover:true}),
   support:Object.freeze({spacing:true,cover:true}),
