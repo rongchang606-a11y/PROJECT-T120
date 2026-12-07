@@ -1,0 +1,6777 @@
+[
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17120,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17121,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17122,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17123,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17124,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17125,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17126,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17127,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17128,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17129,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17130,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17131,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17132,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17133,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17134,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17135,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17136,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17137,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17138,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17139,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17140,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17141,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17142,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17143,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17144,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17145,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17146,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17147,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17148,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17149,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17150,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17151,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17152,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17153,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17154,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17155,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17156,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17157,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17158,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": false,
+    "seed": 17159,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17120,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 6.0309,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17121,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 1500,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17122,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17123,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17124,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 51.0361,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17125,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 5.2521,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17126,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 52.6949,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17127,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 4.7676,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17128,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 3.606,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17129,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 5.3293,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17130,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 7,
+    "hitEvents": 5,
+    "ttkMs": 1500,
+    "firstHitToKillMs": 1500,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17131,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 8,
+    "hitEvents": 5,
+    "ttkMs": 1750,
+    "firstHitToKillMs": 1750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17132,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 54.4397,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17133,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 25,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17134,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 6,
+    "hitEvents": 5,
+    "ttkMs": 1250,
+    "firstHitToKillMs": 1250,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17135,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 4.0789,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17136,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 54.1705,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17137,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 51.9699,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17138,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 1,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 75,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17139,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 1,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 75,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17140,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 32.0193,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17141,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 52.9264,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17142,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 8,
+    "hitEvents": 5,
+    "ttkMs": 1750,
+    "firstHitToKillMs": 1750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17143,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 0.4056,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17144,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 2.5741,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17145,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 54.762,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17146,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 750,
+    "firstHitToKillMs": 750,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17147,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 50.5411,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17148,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 54.3403,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17149,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 27.2095,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17150,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 52.9117,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17151,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 7.6929,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17152,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 3.3233,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17153,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 9.0256,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17154,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17155,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 2,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 52.0182,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17156,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 35.3468,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17157,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 30.6352,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17158,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 12,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 29.2485,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "pistol",
+    "moving": true,
+    "seed": 17159,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 25,
+    "shots": 11,
+    "hitEvents": 5,
+    "ttkMs": 2500,
+    "firstHitToKillMs": 2500,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17120,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17121,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17122,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17123,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17124,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17125,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17126,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 8,
+    "hitEvents": 6,
+    "ttkMs": 650,
+    "firstHitToKillMs": 650,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17127,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17128,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17129,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17130,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17131,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17132,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17133,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17134,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17135,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17136,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17137,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17138,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17139,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 9,
+    "hitEvents": 6,
+    "ttkMs": 733.333,
+    "firstHitToKillMs": 733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17140,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17141,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17142,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17143,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17144,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17145,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17146,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17147,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17148,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17149,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17150,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 8,
+    "hitEvents": 6,
+    "ttkMs": 650,
+    "firstHitToKillMs": 650,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17151,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17152,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17153,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17154,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17155,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 8,
+    "hitEvents": 6,
+    "ttkMs": 650,
+    "firstHitToKillMs": 650,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17156,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17157,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17158,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": false,
+    "seed": 17159,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 6,
+    "hitEvents": 6,
+    "ttkMs": 466.667,
+    "firstHitToKillMs": 466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17120,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 22,
+    "hitEvents": 6,
+    "ttkMs": 1916.667,
+    "firstHitToKillMs": 1816.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17121,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 10,
+    "hitEvents": 6,
+    "ttkMs": 833.333,
+    "firstHitToKillMs": 650,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17122,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 16,
+    "hitEvents": 6,
+    "ttkMs": 1366.667,
+    "firstHitToKillMs": 1366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17123,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 11,
+    "hitEvents": 6,
+    "ttkMs": 916.667,
+    "firstHitToKillMs": 916.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17124,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 26,
+    "hitEvents": 7,
+    "ttkMs": 2283.333,
+    "firstHitToKillMs": 2283.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17125,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 17,
+    "hitEvents": 6,
+    "ttkMs": 1466.667,
+    "firstHitToKillMs": 1283.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17126,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 6,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 0.3533,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17127,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 21,
+    "hitEvents": 6,
+    "ttkMs": 1833.333,
+    "firstHitToKillMs": 1833.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17128,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 13.3672,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17129,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 28.7304,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17130,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 9,
+    "hitEvents": 6,
+    "ttkMs": 733.333,
+    "firstHitToKillMs": 733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17131,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 9,
+    "hitEvents": 6,
+    "ttkMs": 733.333,
+    "firstHitToKillMs": 733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17132,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 30,
+    "hitEvents": 6,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 2.8858,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17133,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 15,
+    "hitEvents": 6,
+    "ttkMs": 1283.333,
+    "firstHitToKillMs": 1283.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17134,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 7,
+    "hitEvents": 6,
+    "ttkMs": 550,
+    "firstHitToKillMs": 550,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17135,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 24,
+    "hitEvents": 6,
+    "ttkMs": 2100,
+    "firstHitToKillMs": 2100,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17136,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 15.4684,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17137,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 24,
+    "hitEvents": 6,
+    "ttkMs": 2100,
+    "firstHitToKillMs": 1633.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17138,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 14.6635,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17139,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 27,
+    "hitEvents": 7,
+    "ttkMs": 2366.667,
+    "firstHitToKillMs": 2366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17140,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 27,
+    "hitEvents": 6,
+    "ttkMs": 2366.667,
+    "firstHitToKillMs": 1900,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17141,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 26,
+    "hitEvents": 6,
+    "ttkMs": 2283.333,
+    "firstHitToKillMs": 2283.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17142,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 11,
+    "hitEvents": 6,
+    "ttkMs": 916.667,
+    "firstHitToKillMs": 916.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17143,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 6,
+    "ttkMs": 1283.333,
+    "firstHitToKillMs": 1000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17144,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 13,
+    "hitEvents": 6,
+    "ttkMs": 1100,
+    "firstHitToKillMs": 916.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17145,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 18.7912,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17146,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 13.8832,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17147,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 17,
+    "hitEvents": 6,
+    "ttkMs": 1466.667,
+    "firstHitToKillMs": 1466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17148,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 18.8217,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17149,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 34.5118,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17150,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 20,
+    "hitEvents": 6,
+    "ttkMs": 1733.333,
+    "firstHitToKillMs": 1366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17151,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 16,
+    "hitEvents": 6,
+    "ttkMs": 1366.667,
+    "firstHitToKillMs": 1266.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17152,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 16,
+    "hitEvents": 6,
+    "ttkMs": 1366.667,
+    "firstHitToKillMs": 1183.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17153,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 6,
+    "ttkMs": 1283.333,
+    "firstHitToKillMs": 733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17154,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 12,
+    "hitEvents": 6,
+    "ttkMs": 1000,
+    "firstHitToKillMs": 1000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17155,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 5,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 16.7339,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17156,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 30,
+    "hitEvents": 7,
+    "ttkMs": 2650,
+    "firstHitToKillMs": 1916.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17157,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 21,
+    "hitEvents": 6,
+    "ttkMs": 1833.333,
+    "firstHitToKillMs": 1366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17158,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 19,
+    "hitEvents": 6,
+    "ttkMs": 1650,
+    "firstHitToKillMs": 1366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "smg",
+    "moving": true,
+    "seed": 17159,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 18,
+    "shots": 16,
+    "hitEvents": 6,
+    "ttkMs": 1366.667,
+    "firstHitToKillMs": 1366.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17120,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17121,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17122,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17123,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17124,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17125,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17126,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17127,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17128,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17129,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17130,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17131,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17132,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17133,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17134,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17135,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17136,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17137,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17138,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17139,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17140,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17141,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17142,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17143,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17144,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17145,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17146,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17147,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17148,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17149,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17150,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17151,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17152,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17153,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17154,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17155,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17156,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17157,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17158,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": false,
+    "seed": 17159,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17120,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 18,
+    "hitEvents": 5,
+    "ttkMs": 2266.667,
+    "firstHitToKillMs": 2133.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17121,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 1066.667,
+    "firstHitToKillMs": 800,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17122,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 1066.667,
+    "firstHitToKillMs": 1066.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17123,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 533.333,
+    "firstHitToKillMs": 533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17124,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 25,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 16,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17125,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 17,
+    "hitEvents": 5,
+    "ttkMs": 2133.333,
+    "firstHitToKillMs": 1866.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17126,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 24,
+    "hitEvents": 5,
+    "ttkMs": 3066.667,
+    "firstHitToKillMs": 2400,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17127,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 20,
+    "hitEvents": 5,
+    "ttkMs": 2533.333,
+    "firstHitToKillMs": 2533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17128,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 5,
+    "ttkMs": 1866.667,
+    "firstHitToKillMs": 1733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17129,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 25,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 16,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17130,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 7,
+    "hitEvents": 5,
+    "ttkMs": 800,
+    "firstHitToKillMs": 800,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17131,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 8,
+    "hitEvents": 5,
+    "ttkMs": 933.333,
+    "firstHitToKillMs": 933.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17132,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 24,
+    "hitEvents": 5,
+    "ttkMs": 3066.667,
+    "firstHitToKillMs": 3066.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17133,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 15,
+    "hitEvents": 5,
+    "ttkMs": 1866.667,
+    "firstHitToKillMs": 1866.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17134,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 6,
+    "hitEvents": 5,
+    "ttkMs": 666.667,
+    "firstHitToKillMs": 666.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17135,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 16,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17136,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 25,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17137,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 5,
+    "ttkMs": 1866.667,
+    "firstHitToKillMs": 1200,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17138,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 24,
+    "hitEvents": 5,
+    "ttkMs": 3066.667,
+    "firstHitToKillMs": 2533.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17139,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 25,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 16,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17140,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 16,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17141,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 17,
+    "hitEvents": 5,
+    "ttkMs": 2133.333,
+    "firstHitToKillMs": 2133.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17142,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 8,
+    "hitEvents": 5,
+    "ttkMs": 933.333,
+    "firstHitToKillMs": 933.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17143,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 1066.667,
+    "firstHitToKillMs": 1066.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17144,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 10,
+    "hitEvents": 5,
+    "ttkMs": 1200,
+    "firstHitToKillMs": 933.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17145,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 25,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17146,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 19,
+    "hitEvents": 5,
+    "ttkMs": 2400,
+    "firstHitToKillMs": 2400,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17147,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 16,
+    "hitEvents": 5,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17148,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 25,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17149,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 25,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 16,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17150,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 20,
+    "hitEvents": 5,
+    "ttkMs": 2533.333,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17151,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 5,
+    "ttkMs": 1866.667,
+    "firstHitToKillMs": 1733.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17152,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 14,
+    "hitEvents": 5,
+    "ttkMs": 1733.333,
+    "firstHitToKillMs": 1466.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17153,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 10,
+    "hitEvents": 5,
+    "ttkMs": 1200,
+    "firstHitToKillMs": 1200,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17154,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 9,
+    "hitEvents": 5,
+    "ttkMs": 1066.667,
+    "firstHitToKillMs": 1066.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17155,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 25,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17156,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 21,
+    "hitEvents": 5,
+    "ttkMs": 2666.667,
+    "firstHitToKillMs": 1600,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17157,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 15,
+    "hitEvents": 5,
+    "ttkMs": 1866.667,
+    "firstHitToKillMs": 1200,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17158,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 13,
+    "hitEvents": 5,
+    "ttkMs": 1600,
+    "firstHitToKillMs": 1200,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "rifle",
+    "moving": true,
+    "seed": 17159,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 21,
+    "shots": 11,
+    "hitEvents": 5,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17120,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.633,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17121,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.7004,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17122,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.7112,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17123,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 6,
+    "firstDamage": 57.1928,
+    "shots": 2,
+    "hitEvents": 2,
+    "ttkMs": 666.667,
+    "firstHitToKillMs": 666.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17124,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6445,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17125,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6152,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17126,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0659,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17127,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.684,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17128,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.0674,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17129,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.1494,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17130,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.7662,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17131,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 6,
+    "firstDamage": 57.1886,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17132,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.8873,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17133,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.1533,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17134,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 6,
+    "firstDamage": 57.388,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17135,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.7006,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 2666.667,
+    "firstHitToKillMs": 2666.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17136,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.7878,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17137,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.5937,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17138,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.454,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17139,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5692,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17140,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.9415,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17141,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5829,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17142,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.7557,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17143,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.5842,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17144,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.6341,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17145,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0428,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 2666.667,
+    "firstHitToKillMs": 2666.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17146,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.6384,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17147,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0727,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17148,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5706,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17149,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0525,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17150,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5203,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17151,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.1239,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17152,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.7097,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17153,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.9395,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17154,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.2363,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17155,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.1313,
+    "shots": 5,
+    "hitEvents": 5,
+    "ttkMs": 2666.667,
+    "firstHitToKillMs": 2666.667,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17156,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.9248,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17157,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.506,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17158,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0988,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": false,
+    "seed": 17159,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6237,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17120,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.1637,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 32.4006,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17121,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.7028,
+    "shots": 4,
+    "hitEvents": 4,
+    "ttkMs": 2000,
+    "firstHitToKillMs": 2000,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17122,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.2839,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 19.422,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17123,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.9489,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 5.2917,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17124,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.998,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 40.0047,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17125,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.9203,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 25.9612,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17126,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5422,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 42.6693,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17127,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.506,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 24.4778,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17128,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0934,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 55.2509,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17129,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.5531,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 43.6428,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17130,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.9847,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 28.4379,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17131,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.0971,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 32.1127,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17132,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5208,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 41.8448,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17133,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0535,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 19.8952,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17134,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 5,
+    "firstDamage": 47.722,
+    "shots": 3,
+    "hitEvents": 3,
+    "ttkMs": 1333.333,
+    "firstHitToKillMs": 1333.333,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17135,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.5756,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 45.7503,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17136,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.4228,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 43.1293,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17137,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.1281,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 40.557,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17138,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5708,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 73.8715,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17139,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5356,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 45.4238,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17140,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5583,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 48.9471,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17141,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5825,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 59.098,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17142,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 38.1405,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 17.3448,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17143,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6498,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 32.6461,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17144,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.9894,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 25.3111,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17145,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5811,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 61.085,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17146,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6477,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 50.3274,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17147,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.4596,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 30.7738,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17148,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5408,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 54.9262,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17149,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5707,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 68.0959,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17150,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 47.3395,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17151,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 18.991,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37.3192,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17152,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 3,
+    "firstDamage": 28.6043,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 36.8779,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17153,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.1328,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 46.2361,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17154,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 4,
+    "firstDamage": 37.9296,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 38.3512,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17155,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0369,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 58.7378,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17156,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 37.6495,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17157,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 2,
+    "firstDamage": 19.0073,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 27.4317,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17158,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.575,
+    "shots": 6,
+    "hitEvents": 4,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 30.8208,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "shotgun",
+    "moving": true,
+    "seed": 17159,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 9.5058,
+    "shots": 6,
+    "hitEvents": 3,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 33.2334,
+    "firstEventTypes": [
+      "shot",
+      "hit"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17120,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17121,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17122,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17123,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17124,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17125,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17126,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17127,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17128,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17129,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17130,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17131,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17132,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17133,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17134,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17135,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17136,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17137,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17138,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17139,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17140,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17141,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17142,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17143,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17144,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17145,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17146,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17147,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17148,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17149,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17150,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17151,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17152,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17153,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17154,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17155,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17156,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17157,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17158,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": false,
+    "seed": 17159,
+    "firstDistanceM": 8,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17120,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 2,
+    "hitEvents": 1,
+    "ttkMs": 1250,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17121,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 4,
+    "hitEvents": 1,
+    "ttkMs": 3750,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17122,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17123,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17124,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17125,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 3,
+    "hitEvents": 1,
+    "ttkMs": 2500,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17126,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17127,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17128,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 2,
+    "hitEvents": 1,
+    "ttkMs": 1250,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17129,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 2,
+    "hitEvents": 1,
+    "ttkMs": 1250,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17130,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17131,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17132,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17133,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17134,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17135,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17136,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17137,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17138,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 1,
+    "ttkMs": 5000,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17139,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17140,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17141,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17142,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17143,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17144,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 3,
+    "hitEvents": 1,
+    "ttkMs": 2500,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17145,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17146,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17147,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17148,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17149,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 1,
+    "ttkMs": 5000,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17150,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17151,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 2,
+    "hitEvents": 1,
+    "ttkMs": 1250,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17152,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 3,
+    "hitEvents": 1,
+    "ttkMs": 2500,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17153,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17154,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17155,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17156,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17157,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 5,
+    "hitEvents": 0,
+    "ttkMs": null,
+    "firstHitToKillMs": null,
+    "healthLeft": 100,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17158,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 0,
+    "firstDamage": 0,
+    "shots": 4,
+    "hitEvents": 1,
+    "ttkMs": 3750,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot"
+    ]
+  },
+  {
+    "weapon": "sniper",
+    "moving": true,
+    "seed": 17159,
+    "firstDistanceM": 8.0004,
+    "firstPelletsHit": 1,
+    "firstDamage": 100,
+    "shots": 1,
+    "hitEvents": 1,
+    "ttkMs": 0,
+    "firstHitToKillMs": 0,
+    "healthLeft": 0,
+    "firstEventTypes": [
+      "shot",
+      "hit",
+      "kill"
+    ]
+  }
+]

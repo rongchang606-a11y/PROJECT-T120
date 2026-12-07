@@ -1,0 +1,43 @@
+{
+  "channels": {
+    "audioState": "running",
+    "audioRate": 44100,
+    "channelCount": 2
+  },
+  "marks": [
+    {
+      "weapon": "pistol",
+      "t": 0.2,
+      "shots": 3
+    },
+    {
+      "weapon": "smg",
+      "t": 2.36,
+      "shots": 7
+    },
+    {
+      "weapon": "rifle",
+      "t": 4.27,
+      "shots": 5
+    },
+    {
+      "weapon": "shotgun",
+      "t": 6.27,
+      "shots": 1
+    },
+    {
+      "weapon": "sniper",
+      "t": 8.25,
+      "shots": 1
+    }
+  ],
+  "peak16bit": 3506,
+  "durationS": 9.195102040816327,
+  "chromium": "156.0.8078.79",
+  "build": {
+    "index.html": "52599794c325c47fa3dd33fdc4dcd06fe36cd1ac0be89571d2fa80fb98d0cf93",
+    "assets/index-C6W_TYJM.js": "11274366d8d4bc84b2f7e0b28cf908e65fdc7f3ca9d94a6b7920bac199ceaee7",
+    "assets/index-BNDJLiEC.css": "5abfb38e095eba4877bd46b096e4d83f1526f4bee39ec4653f78eee2bbea612c"
+  },
+  "method": "Isolated Web Audio stereo output tap to a ScriptProcessor QA recorder. Original destination retained. Separate run without physical speaker or sample-level video synchronization."
+}

@@ -1,0 +1,498 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "node": "v24.22.3",
+  "platform": "linux",
+  "seed": 120,
+  "preset": "B",
+  "build": {
+    "index.html": "52599794c325c47fa3dd33fdc4dcd06fe36cd1ac0be89571d2fa80fb98d0cf93",
+    "assets/index-C6W_TYJM.js": "11274366d8d4bc84b2f7e0b28cf908e65fdc7f3ca9d94a6b7920bac199ceaee7",
+    "assets/index-BNDJLiEC.css": "5abfb38e095eba4877bd46b096e4d83f1526f4bee39ec4653f78eee2bbea612c"
+  },
+  "samples": [
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 10.299999999813735,
+      "changed": true,
+      "simDeltaMs": 16.66666666666669,
+      "moveM": 0.07499999999999929,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 9.400000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666664,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 10.400000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666664,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 5.5,
+      "changed": true,
+      "simDeltaMs": 16.666666666666664,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 11.100000000558794,
+      "changed": true,
+      "simDeltaMs": 16.666666666666718,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 10.400000000372529,
+      "changed": true,
+      "simDeltaMs": 33.333333333333435,
+      "moveM": 0.15000000000000036,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 5.7999999998137355,
+      "changed": true,
+      "simDeltaMs": 33.333333333333435,
+      "moveM": 0.15000000000000036,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 25.600000000558794,
+      "changed": true,
+      "simDeltaMs": 16.666666666666718,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 3.5,
+      "changed": true,
+      "simDeltaMs": 16.666666666666718,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 8.899999999441206,
+      "changed": true,
+      "simDeltaMs": 16.666666666666718,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyD",
+      "elapsedMs": 8.800000000745058,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "move",
+      "code": "KeyA",
+      "elapsedMs": 3.400000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0.07500000000000018,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 1.2000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -21.785160285031765,
+      "aimErrorDeg": 3.525237295980799,
+      "cameraShiftM": 1.1133820305490723,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.7000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.130898336257154,
+      "aimErrorDeg": -6.561019769089788,
+      "cameraShiftM": 1.8431779077107677,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.7000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -36.84065476755281,
+      "aimErrorDeg": 6.155428045947094,
+      "cameraShiftM": 1.8958938998200043,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.7000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.13089487787202,
+      "aimErrorDeg": -6.561019178862377,
+      "cameraShiftM": 1.8431777480267346,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.39999999944120646,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -36.840788489773075,
+      "aimErrorDeg": 6.155450938236688,
+      "cameraShiftM": 1.895900556981161,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.599999999627471,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.13084789197038,
+      "aimErrorDeg": -6.561011159982378,
+      "cameraShiftM": 1.843175578545793,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.6000000005587935,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -36.84065476777143,
+      "aimErrorDeg": 6.155428045984528,
+      "cameraShiftM": 1.8958938998308899,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.6000000005587935,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.130520714609155,
+      "aimErrorDeg": -6.560955321926503,
+      "cameraShiftM": 1.8431604717437153,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.599999999627471,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -36.84065476918944,
+      "aimErrorDeg": 6.155428046227275,
+      "cameraShiftM": 1.8958938999014823,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.7000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.130847892183986,
+      "aimErrorDeg": -6.561011160018832,
+      "cameraShiftM": 1.8431755785556536,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 0.8000000007450581,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": -36.84065476777143,
+      "aimErrorDeg": 6.155428045984528,
+      "cameraShiftM": 1.8958938998308899,
+      "shotEvents": []
+    },
+    {
+      "kind": "aim",
+      "code": null,
+      "elapsedMs": 1,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 36.13084789218399,
+      "aimErrorDeg": -6.561011160018832,
+      "cameraShiftM": 1.8431755785556536,
+      "shotEvents": []
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 18.799999999813735,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0.9859126954934259,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0.05162000713569981,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 4.7000000001862645,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 7.840067289807569e-13,
+      "aimErrorDeg": null,
+      "cameraShiftM": 4.085620730620576e-14,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 7,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 7.2999999998137355,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 5.8999999994412065,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 2.599999999627471,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 8.600000000558794,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 7.900000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 3.2999999998137355,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 11.900000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 1.800000000745058,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    },
+    {
+      "kind": "shot",
+      "code": null,
+      "elapsedMs": 11.900000000372529,
+      "changed": true,
+      "simDeltaMs": 16.666666666666607,
+      "moveM": 0,
+      "turnDeg": 0,
+      "aimErrorDeg": null,
+      "cameraShiftM": 0,
+      "shotEvents": [
+        "shot"
+      ]
+    }
+  ],
+  "settledAim": [
+    0.0015434970079435918,
+    0.0009518540758252325,
+    0.0003949570972754419,
+    0.0009518539874121733,
+    0.00039495863550936637,
+    0.000951852786310684,
+    0.0003949570972754419,
+    0.0009518444225682464,
+    0.00039495709728498354,
+    0.000951852786310684,
+    0.0003949570972754419,
+    0.000951852786310684
+  ],
+  "recording": {
+    "aim": 1.02,
+    "stationaryRifle": 2.23,
+    "movingRifle": 3.47,
+    "obstructed": 5.31,
+    "peek": 9.35,
+    "sniper": 10.64,
+    "killSimTick": 11.666666666666826
+  },
+  "clock": "DOM event to first post-game-rAF observation; no display scanout or physical device timing"
+}

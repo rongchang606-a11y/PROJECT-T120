@@ -1,0 +1,609 @@
+{
+  "kit": {
+    "preset": "B",
+    "ticksPerSecond": 60,
+    "shotCollisionRadiusM": 0.31,
+    "bodyMapCollisionRadiusM": 0.3,
+    "weaponLimits": {
+      "pistol": {
+        "name": "手枪",
+        "model": "P12",
+        "damage": 25,
+        "rate": 4,
+        "mag": 12,
+        "reserve": 48,
+        "reload": 1.4,
+        "range": 23,
+        "falloff": 9,
+        "floor": 0.56,
+        "spread": 0.024,
+        "bloom": 0.021,
+        "recoil": 0.1,
+        "pellets": 1
+      },
+      "smg": {
+        "name": "冲锋枪",
+        "model": "VX-9",
+        "damage": 18,
+        "rate": 11,
+        "mag": 30,
+        "reserve": 120,
+        "reload": 1.8,
+        "range": 23,
+        "falloff": 8,
+        "floor": 0.42,
+        "spread": 0.043,
+        "bloom": 0.014,
+        "recoil": 0.08,
+        "pellets": 1
+      },
+      "rifle": {
+        "name": "步枪",
+        "model": "AR-34",
+        "damage": 21,
+        "rate": 7.5,
+        "mag": 25,
+        "reserve": 100,
+        "reload": 2.2,
+        "range": 36,
+        "falloff": 17,
+        "floor": 0.68,
+        "spread": 0.019,
+        "bloom": 0.021,
+        "recoil": 0.18,
+        "pellets": 1
+      },
+      "shotgun": {
+        "name": "霰弹枪",
+        "model": "SG-8",
+        "damage": 14,
+        "rate": 1.5,
+        "mag": 6,
+        "reserve": 24,
+        "reload": 2.5,
+        "range": 14,
+        "falloff": 3,
+        "floor": 0.26,
+        "spread": 0.14,
+        "bloom": 0.022,
+        "recoil": 0.26,
+        "pellets": 8
+      },
+      "sniper": {
+        "name": "狙击枪",
+        "model": "SR-100",
+        "damage": 100,
+        "rate": 0.8,
+        "mag": 5,
+        "reserve": 20,
+        "reload": 2.8,
+        "range": 52,
+        "falloff": 33,
+        "floor": 0.85,
+        "spread": 0.005,
+        "bloom": 0.035,
+        "recoil": 0.32,
+        "pellets": 1
+      }
+    }
+  },
+  "rate": [
+    {
+      "weapon": "pistol",
+      "nominalMs": 250,
+      "measuredMeanMs": 250,
+      "gaps": {
+        "n": 11,
+        "min": 250,
+        "p10": 250,
+        "median": 250,
+        "p90": 250,
+        "max": 250
+      },
+      "shotTimesMs": [
+        16.667,
+        266.667,
+        516.667,
+        766.667,
+        1016.667,
+        1266.667,
+        1516.667,
+        1766.667,
+        2016.667,
+        2266.667,
+        2516.667,
+        2766.667
+      ]
+    },
+    {
+      "weapon": "smg",
+      "nominalMs": 90.909,
+      "measuredMeanMs": 91.379,
+      "gaps": {
+        "n": 29,
+        "min": 83.333,
+        "p10": 83.333,
+        "median": 83.333,
+        "p90": 100,
+        "max": 100
+      },
+      "shotTimesMs": [
+        16.667,
+        116.667,
+        200,
+        300,
+        383.333,
+        483.333,
+        566.667,
+        666.667,
+        750,
+        850,
+        933.333,
+        1016.667,
+        1116.667,
+        1200,
+        1300,
+        1383.333,
+        1483.333,
+        1566.667,
+        1666.667,
+        1750,
+        1850,
+        1933.333,
+        2016.667,
+        2116.667,
+        2200,
+        2300,
+        2383.333,
+        2483.333,
+        2566.667,
+        2666.667
+      ]
+    },
+    {
+      "weapon": "rifle",
+      "nominalMs": 133.333,
+      "measuredMeanMs": 133.333,
+      "gaps": {
+        "n": 24,
+        "min": 133.333,
+        "p10": 133.333,
+        "median": 133.333,
+        "p90": 133.333,
+        "max": 133.333
+      },
+      "shotTimesMs": [
+        16.667,
+        150,
+        283.333,
+        416.667,
+        550,
+        683.333,
+        816.667,
+        950,
+        1083.333,
+        1216.667,
+        1350,
+        1483.333,
+        1616.667,
+        1750,
+        1883.333,
+        2016.667,
+        2150,
+        2283.333,
+        2416.667,
+        2550,
+        2683.333,
+        2816.667,
+        2950,
+        3083.333,
+        3216.667
+      ]
+    },
+    {
+      "weapon": "shotgun",
+      "nominalMs": 666.667,
+      "measuredMeanMs": 666.667,
+      "gaps": {
+        "n": 5,
+        "min": 666.667,
+        "p10": 666.667,
+        "median": 666.667,
+        "p90": 666.667,
+        "max": 666.667
+      },
+      "shotTimesMs": [
+        16.667,
+        683.333,
+        1350,
+        2016.667,
+        2683.333,
+        3350
+      ]
+    },
+    {
+      "weapon": "sniper",
+      "nominalMs": 1250,
+      "measuredMeanMs": 1250,
+      "gaps": {
+        "n": 4,
+        "min": 1250,
+        "p10": 1250,
+        "median": 1250,
+        "p90": 1250,
+        "max": 1250
+      },
+      "shotTimesMs": [
+        16.667,
+        1266.667,
+        2516.667,
+        3766.667,
+        5016.667
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "weapon": "pistol",
+      "allPelletsNominalTtkMs": 750,
+      "cases": [
+        {
+          "moving": false,
+          "n": 40,
+          "firstShotWithDamage": 40,
+          "firstShotMeanDamage": 25,
+          "kills": 40,
+          "ttkMs": {
+            "n": 40,
+            "min": 750,
+            "p10": 750,
+            "median": 750,
+            "p90": 750,
+            "max": 750
+          }
+        },
+        {
+          "moving": true,
+          "n": 40,
+          "firstShotWithDamage": 19,
+          "firstShotMeanDamage": 11.88,
+          "kills": 10,
+          "ttkMs": {
+            "n": 10,
+            "min": 750,
+            "p10": 750,
+            "median": 1750,
+            "p90": 2000,
+            "max": 2500
+          }
+        }
+      ]
+    },
+    {
+      "weapon": "smg",
+      "allPelletsNominalTtkMs": 454.545,
+      "cases": [
+        {
+          "moving": false,
+          "n": 40,
+          "firstShotWithDamage": 40,
+          "firstShotMeanDamage": 18,
+          "kills": 40,
+          "ttkMs": {
+            "n": 40,
+            "min": 466.667,
+            "p10": 466.667,
+            "median": 466.667,
+            "p90": 550,
+            "max": 733.333
+          }
+        },
+        {
+          "moving": true,
+          "n": 40,
+          "firstShotWithDamage": 18,
+          "firstShotMeanDamage": 8.1,
+          "kills": 29,
+          "ttkMs": {
+            "n": 29,
+            "min": 550,
+            "p10": 833.333,
+            "median": 1366.667,
+            "p90": 2283.333,
+            "max": 2650
+          }
+        }
+      ]
+    },
+    {
+      "weapon": "rifle",
+      "allPelletsNominalTtkMs": 533.333,
+      "cases": [
+        {
+          "moving": false,
+          "n": 40,
+          "firstShotWithDamage": 40,
+          "firstShotMeanDamage": 21,
+          "kills": 40,
+          "ttkMs": {
+            "n": 40,
+            "min": 533.333,
+            "p10": 533.333,
+            "median": 533.333,
+            "p90": 533.333,
+            "max": 533.333
+          }
+        },
+        {
+          "moving": true,
+          "n": 40,
+          "firstShotWithDamage": 20,
+          "firstShotMeanDamage": 10.5,
+          "kills": 32,
+          "ttkMs": {
+            "n": 32,
+            "min": 533.333,
+            "p10": 933.333,
+            "median": 1866.667,
+            "p90": 2666.667,
+            "max": 3066.667
+          }
+        }
+      ]
+    },
+    {
+      "weapon": "shotgun",
+      "allPelletsNominalTtkMs": 0,
+      "cases": [
+        {
+          "moving": false,
+          "n": 40,
+          "firstShotWithDamage": 40,
+          "firstShotMeanDamage": 31.22,
+          "kills": 40,
+          "ttkMs": {
+            "n": 40,
+            "min": 666.667,
+            "p10": 1333.333,
+            "median": 1333.333,
+            "p90": 2000,
+            "max": 2666.667
+          }
+        },
+        {
+          "moving": true,
+          "n": 40,
+          "firstShotWithDamage": 38,
+          "firstShotMeanDamage": 20.72,
+          "kills": 2,
+          "ttkMs": {
+            "n": 2,
+            "min": 1333.333,
+            "p10": 1333.333,
+            "median": 2000,
+            "p90": 2000,
+            "max": 2000
+          }
+        }
+      ]
+    },
+    {
+      "weapon": "sniper",
+      "allPelletsNominalTtkMs": 0,
+      "cases": [
+        {
+          "moving": false,
+          "n": 40,
+          "firstShotWithDamage": 40,
+          "firstShotMeanDamage": 100,
+          "kills": 40,
+          "ttkMs": {
+            "n": 40,
+            "min": 0,
+            "p10": 0,
+            "median": 0,
+            "p90": 0,
+            "max": 0
+          }
+        },
+        {
+          "moving": true,
+          "n": 40,
+          "firstShotWithDamage": 20,
+          "firstShotMeanDamage": 50,
+          "kills": 31,
+          "ttkMs": {
+            "n": 31,
+            "min": 0,
+            "p10": 0,
+            "median": 0,
+            "p90": 3750,
+            "max": 5000
+          }
+        }
+      ]
+    }
+  ],
+  "duels": {
+    "n": 48,
+    "firedEarlierSlot": 48
+  },
+  "observation": {
+    "开阔试验中心": {
+      "clear": {
+        "n": 10,
+        "min": 14.25,
+        "p10": 14.25,
+        "median": 18.9,
+        "p90": 25.5,
+        "max": 25.5
+      },
+      "visible": {
+        "n": 10,
+        "min": 14.25,
+        "p10": 14.25,
+        "median": 18.9,
+        "p90": 25.5,
+        "max": 25.5
+      }
+    },
+    "CT 起点": {
+      "clear": {
+        "n": 10,
+        "min": 8,
+        "p10": 11.3,
+        "median": 20.5,
+        "p90": 23,
+        "max": 26.05
+      },
+      "visible": {
+        "n": 10,
+        "min": 6,
+        "p10": 6.7,
+        "median": 8.45,
+        "p90": 14.1,
+        "max": 20.75
+      }
+    },
+    "T 起点": {
+      "clear": {
+        "n": 10,
+        "min": 7,
+        "p10": 9.85,
+        "median": 21.9,
+        "p90": 23,
+        "max": 26.05
+      },
+      "visible": {
+        "n": 10,
+        "min": 3.2,
+        "p10": 3.5,
+        "median": 6.4,
+        "p90": 17.5,
+        "max": 23
+      }
+    },
+    "A 点标记": {
+      "clear": {
+        "n": 10,
+        "min": 14.25,
+        "p10": 14.25,
+        "median": 18.9,
+        "p90": 24,
+        "max": 25.5
+      },
+      "visible": {
+        "n": 10,
+        "min": 2.8,
+        "p10": 7,
+        "median": 11.3,
+        "p90": 16.95,
+        "max": 25.5
+      }
+    },
+    "B 点标记": {
+      "clear": {
+        "n": 10,
+        "min": 14.25,
+        "p10": 14.25,
+        "median": 18.9,
+        "p90": 23.5,
+        "max": 25.45
+      },
+      "visible": {
+        "n": 10,
+        "min": 1.6,
+        "p10": 2.1,
+        "median": 6.35,
+        "p90": 15.2,
+        "max": 18.9
+      }
+    }
+  },
+  "engagement": {
+    "matches": [
+      {
+        "seed": 17120,
+        "rounds": 7
+      },
+      {
+        "seed": 17121,
+        "rounds": 9
+      },
+      {
+        "seed": 17122,
+        "rounds": 9
+      },
+      {
+        "seed": 17123,
+        "rounds": 8
+      },
+      {
+        "seed": 17124,
+        "rounds": 7
+      },
+      {
+        "seed": 17125,
+        "rounds": 8
+      },
+      {
+        "seed": 17126,
+        "rounds": 8
+      },
+      {
+        "seed": 17127,
+        "rounds": 5
+      }
+    ],
+    "all": {
+      "n": 2678,
+      "min": 0.255,
+      "p10": 9.386,
+      "median": 13.215,
+      "p90": 15.429,
+      "max": 30.457
+    },
+    "byWeapon": {
+      "pistol": {
+        "n": 0,
+        "min": null,
+        "p10": null,
+        "median": null,
+        "p90": null,
+        "max": null
+      },
+      "smg": {
+        "n": 797,
+        "min": 0.255,
+        "p10": 10.312,
+        "median": 12.446,
+        "p90": 14.709,
+        "max": 21.445
+      },
+      "rifle": {
+        "n": 1397,
+        "min": 3.663,
+        "p10": 9.386,
+        "median": 13.893,
+        "p90": 16.71,
+        "max": 30.457
+      },
+      "shotgun": {
+        "n": 341,
+        "min": 5.806,
+        "p10": 9.016,
+        "median": 10.911,
+        "p90": 13.911,
+        "max": 14.306
+      },
+      "sniper": {
+        "n": 143,
+        "min": 3.599,
+        "p10": 8.192,
+        "median": 13.948,
+        "p90": 18.706,
+        "max": 23.941
+      }
+    }
+  }
+}

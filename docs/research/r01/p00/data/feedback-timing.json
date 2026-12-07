@@ -1,0 +1,293 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "preset": "B",
+  "seed": 120,
+  "build": {
+    "index.html": "52599794c325c47fa3dd33fdc4dcd06fe36cd1ac0be89571d2fa80fb98d0cf93",
+    "assets/index-C6W_TYJM.js": "11274366d8d4bc84b2f7e0b28cf908e65fdc7f3ca9d94a6b7920bac199ceaee7",
+    "assets/index-BNDJLiEC.css": "5abfb38e095eba4877bd46b096e4d83f1526f4bee39ec4653f78eee2bbea612c"
+  },
+  "condition": "Same visible stationary range target; right button held; one SR-100 click in each fresh round. DOM callback and HUD mutation are not screen pixels.",
+  "trials": [
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 20.700000000186265,
+      "domEventToFeedMutationMs": 60,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.5833333333333335,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.5833333333333335,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.5833333333333335,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 8.200000000186265,
+      "domEventToFeedMutationMs": 8.200000000186265,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.4666666666666666,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.4666666666666666,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.4666666666666666,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 11.299999999813735,
+      "domEventToFeedMutationMs": 32.700000000186265,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.3833333333333333,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.3833333333333333,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.3833333333333333,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 11.600000000558794,
+      "domEventToFeedMutationMs": 11.600000000558794,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.39999999999999997,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.39999999999999997,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.39999999999999997,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 7.099999999627471,
+      "domEventToFeedMutationMs": 21.700000000186265,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.3833333333333333,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.3833333333333333,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.3833333333333333,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 9.700000000186265,
+      "domEventToFeedMutationMs": 42.40000000037253,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.4333333333333333,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.4333333333333333,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.4333333333333333,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 12.600000000558794,
+      "domEventToFeedMutationMs": 62,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.35,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.35,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.35,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 5.099999999627471,
+      "domEventToFeedMutationMs": 55.299999999813735,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.35,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.35,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.35,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 10.200000000186265,
+      "domEventToFeedMutationMs": 10.200000000186265,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.36666666666666664,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.36666666666666664,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.36666666666666664,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 2,
+      "domEventToFeedMutationMs": 18,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.3333333333333333,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.3333333333333333,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.3333333333333333,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 6.900000000372529,
+      "domEventToFeedMutationMs": 56.80000000074506,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.35,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.35,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.35,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    },
+    {
+      "distance": 19.6468827043885,
+      "domEventToEventObservationMs": 10.100000000558794,
+      "domEventToFeedMutationMs": 43.299999999813735,
+      "events": [
+        {
+          "type": "shot",
+          "t": 0.3833333333333333,
+          "n": 2
+        },
+        {
+          "type": "hit",
+          "t": 0.3833333333333333,
+          "n": 3
+        },
+        {
+          "type": "kill",
+          "t": 0.3833333333333333,
+          "n": 4
+        }
+      ],
+      "feed": "你 SR-100 01"
+    }
+  ]
+}

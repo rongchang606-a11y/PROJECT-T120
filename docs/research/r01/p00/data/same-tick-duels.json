@@ -1,0 +1,1010 @@
+[
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17120,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17121,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17122,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17123,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17124,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17125,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17126,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17127,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17128,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17129,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17130,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": true,
+    "seed": 17131,
+    "left": {
+      "id": 0,
+      "side": "CT"
+    },
+    "right": {
+      "id": 5,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17120,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17121,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17122,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17123,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17124,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17125,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17126,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17127,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17128,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17129,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17130,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "CT",
+    "earlyLeft": false,
+    "seed": 17131,
+    "left": {
+      "id": 5,
+      "side": "T"
+    },
+    "right": {
+      "id": 0,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "CT",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17120,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17121,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17122,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17123,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17124,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17125,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17126,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17127,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17128,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17129,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17130,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": true,
+    "seed": 17131,
+    "left": {
+      "id": 0,
+      "side": "T"
+    },
+    "right": {
+      "id": 5,
+      "side": "CT"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17120,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17121,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17122,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17123,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17124,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17125,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17126,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17127,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17128,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17129,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17130,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  },
+  {
+    "earlySide": "T",
+    "earlyLeft": false,
+    "seed": 17131,
+    "left": {
+      "id": 5,
+      "side": "CT"
+    },
+    "right": {
+      "id": 0,
+      "side": "T"
+    },
+    "bothReady": true,
+    "shotIds": [
+      0
+    ],
+    "damage": 100,
+    "winner": "T",
+    "killer": 0,
+    "target": 5
+  }
+]

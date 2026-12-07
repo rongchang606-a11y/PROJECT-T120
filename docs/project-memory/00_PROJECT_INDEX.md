@@ -10,7 +10,7 @@ PROJECT T120 是 PC Web 2D 横屏俯视角轻战术竞技射击项目。玩家�
 | 冻结标签 | `v0.1-baseline` |
 | 标签指向的基准提交 | `b96a5646bb394e056c0d875f3818812613cae02f` |
 | R00 范围 | 知识体系、研发规范和交接验证，独立审查通过。交付分支 `research/r00-project-foundation` |
-| 后续研究 | R01-P00 预研已获授权，阶段依赖见 [后续路线](11_NEXT_STEPS.md) |
+| 后续研究 | R01-P00 系统预研已交付待独立审查。 [研究入口](../research/r01/p00/README.md) [后续路线](11_NEXT_STEPS.md) |
 
 关键约束为单人加九名 AI 的 5v5、120° 角色朝向视野、建筑遮挡、PC Web 优先。当前产品范围排除主动技能、经济、真实联网、局外成长及商业化功能。原生 Canvas 2D、JavaScript ES Modules、Vite、Web Audio 为本阶段技术基线。 [产品基线](01_PRODUCT_BASELINE.md) [公开试玩](https://project-t120-logistics.rongchang606.chatgpt.site)
 
